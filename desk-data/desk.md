@@ -1,8 +1,21 @@
 # PumpGrok Desk Record
+
+## AMENDMENT 2026-12-05 A-3 (lös) - SUPERSEDES older A thresholds in this file (Hevar t445s1894; sizing per Hevar 2026-12-05)
+- Main paper strategy is now **A-3 (lös)**, effective 2026-12-05 13:20 Stockholm (CET), PAPER ONLY. Full cycle text: runbook-hourly-cycle.md "AMENDMENT 2026-12-05 A-3 (lös)" (top of file). Tools: `disc.py --profile a3`, `a3_gate.py`, `paperfill.py` (rules_version "A-3 (lös) 2026-12-05 ...").
+- New clean ledger epoch: positions/ledger.json = epoch A-3, **equity start 3 SOL**, **0.1 SOL per buy**, **max 10 open**, **daily loss limit 5 %** (0.15 SOL) on paper. Sized for Hevar's planned later live budget of 2-3 SOL; **live sizing is decided later**. **All limits must be tightened again before any live mode.**
+- History: the old A epoch (28 Oct-26 Nov, 7 closed, 2 wins / 5 losses, -0.161842 SOL on a 10 SOL / 0.2 SOL basis) is archived in positions/archive-A1-20261205/ and is not mixed into A-3 numbers or the live goals.
+- Hard kills kept: mint authority, freeze authority, honeypot / sell blocked / extreme sell tax, LP measurably removable/unlocked, launch-factory deployer, deployer with prior rugs (>= 2 dead earlier launches), extreme bundling (top-10 ex-pool > 60 % or <= 10 wallets >= 60 % of tradable supply in the launch/migration window), Rule 2, hidden/pass-through/sybil funding (t39u), liquidity < 5k USD.
+- Loosened: top-10 limit 50 % (was 35/40 %), liquidity minimum 8k USD (was 25k), age 5 min-48 h (was 30 min-24 h), no volume/momentum requirement, Momentum-undantag no longer needed, Rule 1 / Rule 11 (below extreme) / Rule 12 / soft flag informational only, untraced or hub funding allowed and tagged (no longer AVOID; the 2026-11-23 check 8 tightening does not apply to A-3).
+- Exits: TP0 +40 % sells 30 % then break-even stop; TP1 +100 % sells 50 % of the original; TP2 +1000 % sells the rest; stop -30 % with fastwatch; time stop 6 h without TP1 (24 h for a remainder after TP1).
+- Pings: A-3 buys and exits, at most ONE combined message per cycle.
+- Go-live criteria unchanged, counted on A-3 trades only: >= 20 closed buys, win rate > 50 %, positive PnL, independent review, Hevar's explicit yes, first live 0.02 SOL. Live OFF: no keys, no wallets, no real money.
+- Shadows B, C, D unchanged as comparisons. D is now largely redundant (A-3 is looser than D-2, runs first, and D never buys a mint A holds); left running.
+
+
 Date: 2026-10-26T19:29Z
 Engagement: paper          # research | paper (set by Hevar 2026-10-26 22:35 UTC+1; simulated fills only, no wallet, no keys, no real money)
 Throwaway wallet: not connected (no keys handled; none will be stored)
-Daily loss limit: 2 %
+Daily loss limit: 5 % on paper for A-3 (3 SOL epoch, 0.1 SOL per buy, max 10 open; set 2026-12-05; tighten again before any live mode; live sizing decided later)
 Bots created: none (setup step 5 deferred - needs owner decision; skills/agents available in /workspace/pumpgrok)
 Trading Floor: not created (step 6 deferred)
 Skills installed: not installed as bot skills (step 4 deferred); available at /workspace/pumpgrok/skills

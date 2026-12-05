@@ -3,17 +3,22 @@
  "strategy": "D",
  "name_sv": "Skugga D · lösare A",
  "equity_start_sol": 10.0,
- "realised_pnl_sol": 0.0,
- "daily": {},
+ "realised_pnl_sol": -0.062618957,
+ "daily": {
+  "2026-11-26": {
+   "realised_pnl_sol": -0.062618957,
+   "trades_closed": 1
+  }
+ },
  "equity_day_start": {
   "2026-11-26": 10.0
  },
  "halted_dates": [],
- "trades_closed": 0,
+ "trades_closed": 1,
  "wins": 0,
- "losses": 0,
+ "losses": 1,
  "breakeven": 0,
- "loss_streak": 0,
+ "loss_streak": 1,
  "pause_until_utc": null,
  "by_category": {
   "a": {
@@ -38,10 +43,10 @@
    "label": "c-liq-15-25k",
    "label_sv": "Likviditet 15–25k",
    "bought": 1,
-   "closed": 0,
+   "closed": 1,
    "wins": 0,
-   "losses": 0,
-   "realised_pnl_sol": 0.0
+   "losses": 1,
+   "realised_pnl_sol": -0.062618957
   },
   "f": {
    "label": "f-bundle-softflag",
@@ -56,7 +61,7 @@
  "counts_toward_live_goals": false,
  "pings_user": false,
  "created_utc": "2026-11-23T09:05:28Z",
- "updated_utc": "2026-11-26T09:37:27Z",
+ "updated_utc": "2026-12-05T12:36:35Z",
  "rules": {
   "entry": "D-2: A rejected for ONE or TWO soft reasons (a Rule 1 near-miss top15<=40 % k30>=2 / b funding ends at >=1000-tx hub / c liquidity 15-25k / f scout soft flag 'Misstänkt bundling' with a fully resolved funding walk); untraced/unresolved funding allowed and tagged; everything else as A; hard kills unchanged",
   "exit": "A exits: SL -30 %, TP1 +100 % sells 50 % then break-even stop, TP2 +1000 %",

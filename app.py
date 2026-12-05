@@ -302,6 +302,8 @@ def load_strategy_stats(desk: Path, kind: str) -> dict[str, Any]:
         pos_glob = str(root / "positions" / "B-*.json")
     if not isinstance(led, dict) or not led:
         return out
+    if kind == "A" and led.get("strategy_label"):
+        out["label"] = str(led.get("strategy_label"))   # A-3 (lös) epoch from 2026-12-05
     try:
         eq0 = float(led.get("equity_start_sol") or 0)
         pnl = float(led.get("realised_pnl_sol") or 0)
@@ -898,7 +900,7 @@ def agent_circle_figure(window: dict[str, Any], strategy: dict[str, Any]) -> "go
         {"id": "upptackt", "label": "Upptäckt", "sub": "DexScreener och GeckoTerminal", "angle": 90, "color": "#3ddeb0", "count": new_n},
         {"id": "scout", "label": "SCOUT", "sub": "Regel 1, 2 och 11", "angle": 30, "color": "#6b9bff", "count": scout_u},
         {"id": "risk", "label": "RISK", "sub": "Fabrik, finans, övriga", "angle": 330, "color": "#d291ff", "count": (None if fac is None and fund is None and risk_other_val is None else (fac or 0) + (fund or 0) + (risk_other_val or 0))},
-        {"id": "a", "label": "Strategi A", "sub": "paper-köp", "angle": 270, "color": "#00e676", "count": buys},
+        {"id": "a", "label": ("Strategi " + str(sa.get("label"))) if sa.get("label") and sa.get("label") != "A" else "Strategi A", "sub": "paper-köp", "angle": 270, "color": "#00e676", "count": buys},
         {"id": "d", "label": "Skugga D", "sub": "lösare A", "angle": 235, "color": "#ff9f6b", "count": None},
         {"id": "b", "label": "Skugga B", "sub": "följer trenden", "angle": 200, "color": "#ffd166", "count": None},
         {"id": "c", "label": "Skugga C", "sub": "följer valar", "angle": 150, "color": "#4dd0e1", "count": None},
@@ -1457,7 +1459,7 @@ st.markdown(
 <div class="card">
   <h3>Jämförelse A, B, C och D <span class="meta">paper</span></h3>
   <div class="cmp-grid">
-    {_cmp_col("A · desk", stats_a)}
+    {_cmp_col((str(stats_a.get("label")) if stats_a.get("label") not in (None, "A") else "A") + " · desk", stats_a)}
     {_cmp_col("B · shadow", stats_b)}
     {_cmp_col("C · valar", stats_c)}
     {_cmp_col("D · lösare A", stats_d)}

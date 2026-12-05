@@ -3,7 +3,7 @@
  "strategy": "D",
  "mint": "3jAB5ksB13Kgm2Q39NU6d2USUxBy2f9LaTvyay6Gpump",
  "symbol": "ccat",
- "status": "OPEN",
+ "status": "CLOSED",
  "label": "SHADOW-D SIMULATED (Jupiter quote, desk-side) - PAPER, inte riktiga pengar",
  "paper": true,
  "counts_toward_live_goals": false,
@@ -47,8 +47,8 @@
  "entry_fee_sol": 1e-05,
  "cost_sol": 0.20001,
  "decimals": 6,
- "tokens_raw": 356889454983,
- "tokens_ui": 356889.454983,
+ "tokens_raw": 0,
+ "tokens_ui": 0.0,
  "tokens_raw_initial": 356889454983,
  "tokens_ui_initial": 356889.454983,
  "entry_price_sol_per_token": 5.604256365869012e-07,
@@ -60,9 +60,28 @@
  "rules_version": "D-2.1 2026-11-25 (1-2 soft reasons; R1 top15<=40 % k30>=2; liq 15-25k; f PASS-FLAG with resolved walk; untraced funding tagged; auto walk; A exits: SL -30 %, TP1 +100 % sells 50 % then BE, TP2 +1000 %)",
  "tp1_done": false,
  "tp2_done": false,
- "partial_exits": [],
- "realised_partial_pnl_sol": 0.0,
- "proceeds_so_far_sol": 0.0,
+ "partial_exits": [
+  {
+   "leg": "SL",
+   "utc": "2026-11-26T15:40:59Z",
+   "stockholm": "2026-11-26 16:40:59",
+   "reason": "STOP-LOSS -30 % vs entry (d-watch, 0.6869x)",
+   "tokens_sold_raw": 356889454983,
+   "proceeds_sol": 0.137391043,
+   "cost_basis_sol": 0.20001,
+   "realised_pnl_sol": -0.062618957,
+   "multiple": 0.6869,
+   "route": [
+    "Pump.fun Amm",
+    "Scorch",
+    "Byreal"
+   ],
+   "label": "SHADOW-D SIMULATED (Jupiter quote, desk-side) - PAPER, inte riktiga pengar",
+   "events": []
+  }
+ ],
+ "realised_partial_pnl_sol": -0.062618957,
+ "proceeds_so_far_sol": 0.137391043,
  "entry_quote": {
   "quote_utc": "2026-11-26T04:36:13Z",
   "route": [
@@ -164,16 +183,37 @@
    "multiple": 0.8523,
    "pct": -14.771,
    "trigger": "cycle"
+  },
+  {
+   "utc": "2026-11-26T15:40:59Z",
+   "exit_value_sol": 0.137391043,
+   "remaining_cost_basis_sol": 0.20001,
+   "unrealised_pnl_sol": -0.062618957,
+   "multiple": 0.6869,
+   "pct": -31.308,
+   "trigger": "d-watch"
   }
  ],
  "last_mark": {
-  "utc": "2026-11-26T09:37:26Z",
-  "exit_value_sol": 0.170465552,
+  "utc": "2026-11-26T15:40:59Z",
+  "exit_value_sol": 0.137391043,
   "remaining_cost_basis_sol": 0.20001,
-  "unrealised_pnl_sol": -0.029544448,
-  "multiple": 0.8523,
-  "pct": -14.771,
-  "trigger": "cycle"
+  "unrealised_pnl_sol": -0.062618957,
+  "multiple": 0.6869,
+  "pct": -31.308,
+  "trigger": "d-watch"
  },
- "exit": null
+ "exit": {
+  "utc": "2026-11-26T15:40:59Z",
+  "stockholm": "2026-11-26 16:40:59",
+  "reason": "STOP-LOSS -30 % vs entry (d-watch, 0.6869x)",
+  "final_leg": "SL",
+  "proceeds_sol": 0.137391043,
+  "legs": 1,
+  "realised_pnl_sol": -0.062618957,
+  "realised_pnl_pct": -31.308,
+  "multiple": 0.6869,
+  "label": "SHADOW-D SIMULATED (Jupiter quote, desk-side) - PAPER, inte riktiga pengar",
+  "max_loss_breached": false
+ }
 }

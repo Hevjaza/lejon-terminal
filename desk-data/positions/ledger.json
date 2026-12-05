@@ -1,43 +1,21 @@
 {
  "label": "PAPER ledger - SIMULATED (Jupiter quote, desk-side)",
- "equity_start_sol": 10.0,
- "realised_pnl_sol": -0.161841701,
- "daily": {
-  "2026-10-29": {
-   "realised_pnl_sol": -0.0622403,
-   "trades_closed": 1
-  },
-  "2026-11-07": {
-   "realised_pnl_sol": 0.115204591,
-   "trades_closed": 1
-  },
-  "2026-11-10": {
-   "realised_pnl_sol": -0.068124495,
-   "trades_closed": 1
-  },
-  "2026-11-11": {
-   "realised_pnl_sol": -0.097377689,
-   "trades_closed": 1
-  },
-  "2026-11-13": {
-   "realised_pnl_sol": 0.109951222,
-   "trades_closed": 1
-  },
-  "2026-11-18": {
-   "realised_pnl_sol": -0.077566572,
-   "trades_closed": 1
-  },
-  "2026-11-20": {
-   "realised_pnl_sol": -0.081688458,
-   "trades_closed": 1
-  }
- },
- "loss_streak": 2,
+ "epoch": "A-3",
+ "strategy_label": "A-3 (l\u00f6s)",
+ "rules_version": "A-3 (l\u00f6s) 2026-12-05 (TP0 +40 % sells 30 % then BE stop; TP1 +100 % sells 50 %; TP2 +1000 % sells rest; SL -30 %; time stop 6 h / 24 h after TP1)",
+ "size_sol": 0.1,
+ "max_open": 10,
+ "daily_loss_frac": 0.05,
+ "equity_start_sol": 3.0,
+ "realised_pnl_sol": 0.0,
+ "daily": {},
+ "loss_streak": 0,
  "pause_until_utc": null,
  "halted_dates": [],
- "trades_closed": 7,
- "wins": 2,
- "losses": 5,
- "created_utc": "2026-10-28T06:09:21Z",
- "updated_utc": "2026-11-26T09:37:25Z"
+ "trades_closed": 0,
+ "wins": 0,
+ "losses": 0,
+ "created_utc": "2026-12-05T12:20:41Z",
+ "updated_utc": "2026-12-05T12:31:20Z",
+ "note": "A-3 (l\u00f6s) epoch started 2026-12-05 (Hevar t445s1894; sizing for a later 2-3 SOL live budget, live sizing decided later). PAPER only. Old A epoch: positions/archive-A1-20261205/."
 }
