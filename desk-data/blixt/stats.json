@@ -4,107 +4,109 @@
  "started_utc": "2026-12-05T13:35:57Z",
  "pid": 709969,
  "lifetime": {
-  "watch_added": 2502,
-  "pairs_refreshed": 73455,
-  "near_miss": 2130,
-  "candidates": 88,
-  "gated": 76,
-  "kills": 71,
+  "watch_added": 3740,
+  "pairs_refreshed": 134220,
+  "near_miss": 3821,
+  "candidates": 133,
+  "gated": 121,
+  "kills": 114,
   "kills_cached": 12,
-  "gate_pass": 1,
-  "buys": 1,
+  "gate_pass": 2,
+  "buys": 2,
   "partials": 1,
-  "exits": 1
+  "exits": 2
  },
  "session": {
-  "watch_added": 633,
-  "pairs_refreshed": 24541,
-  "near_miss": 827,
-  "candidates": 34,
-  "gated": 33,
-  "kills": 31,
+  "watch_added": 1871,
+  "pairs_refreshed": 85306,
+  "near_miss": 2518,
+  "candidates": 79,
+  "gated": 78,
+  "kills": 74,
   "kills_cached": 1,
-  "gate_pass": 1,
-  "buys": 1,
+  "gate_pass": 2,
+  "buys": 2,
   "partials": 1,
-  "exits": 1
+  "exits": 2
  },
  "kills_by_reason": {
-  "Rule #": 2,
-  "extreme launch bundle": 2,
-  "LP measurably removable/unlocked": 28,
-  "top-# ex-pool # % > # %": 2,
+  "Rule #": 5,
+  "extreme launch bundle": 10,
+  "LP measurably removable/unlocked": 62,
+  "top-# ex-pool # % > # %": 7,
   "launch factory": 2,
   "deployer has # prior launches now dead": 2,
-  "desk notes show hidden/pass-through/sybil/factory/honeypot e": 1
+  "desk notes show hidden/pass-through/sybil/factory/honeypot e": 3,
+  "liquidity # USD < #": 2,
+  "no sell route for the bought amount": 1
  },
  "skips_by_reason": {
   "cooldown per mint": 38
  },
  "sources": {
   "ds_boost_latest": {
-   "ok": 20,
+   "ok": 61,
    "err": 0,
-   "last_ok": "2026-12-05T14:01:21Z",
-   "note": "14 solana tokens"
+   "last_ok": "2026-12-05T17:03:45Z",
+   "note": "15 solana tokens"
   },
   "ds_boost_top": {
-   "ok": 20,
+   "ok": 61,
    "err": 0,
-   "last_ok": "2026-12-05T14:01:22Z",
+   "last_ok": "2026-12-05T17:03:45Z",
    "note": "14 solana tokens"
   },
   "ds_profiles": {
-   "ok": 20,
+   "ok": 61,
    "err": 0,
-   "last_ok": "2026-12-05T14:01:22Z",
-   "note": "26 solana tokens"
+   "last_ok": "2026-12-05T17:03:45Z",
+   "note": "23 solana tokens"
   },
   "ds_search": {
-   "ok": 20,
+   "ok": 61,
    "err": 0,
-   "last_ok": "2026-12-05T14:01:22Z",
-   "note": "q=SOL 15 pairs"
+   "last_ok": "2026-12-05T17:04:00Z",
+   "note": "q=pump 19 pairs"
   },
   "gt_trending": {
-   "ok": 42,
+   "ok": 128,
    "err": 0,
-   "last_ok": "2026-12-05T14:01:24Z",
+   "last_ok": "2026-12-05T17:03:47Z",
    "note": "20 pools"
   },
   "gt_new": {
-   "ok": 42,
+   "ok": 128,
    "err": 0,
-   "last_ok": "2026-12-05T14:01:29Z",
+   "last_ok": "2026-12-05T17:03:52Z",
    "note": "20 pools"
   },
   "ds_tokens": {
-   "ok": 869,
+   "ok": 3018,
    "err": 0,
-   "last_ok": "2026-12-05T14:01:33Z"
+   "last_ok": "2026-12-05T17:04:03Z"
   },
   "jup_price": {
-   "ok": 10,
+   "ok": 36,
    "err": 0,
-   "last_ok": "2026-12-05T13:43:16Z"
+   "last_ok": "2026-12-05T16:16:07Z"
   }
  },
  "last_events": [
-  "2026-12-05 15:01:33 kandidat QUANTONK 5m +211 %",
-  "2026-12-05 15:00:40 KILL Hustamp LP measurably removable/unlocked (RugCheck lpLockedPct 6.221695453336305e-07; PumpSwap LP mint HvCp2UgY.. supply 7356515",
-  "2026-12-05 15:00:32 kandidat Hustamp 5m +31 %",
-  "2026-12-05 15:00:32 KILL Fluffball LP measurably removable/unlocked (RugCheck lpLockedPct 0; lpLockedPct 0)",
-  "2026-12-05 15:00:32 KILL Christmas LP measurably removable/unlocked (RugCheck lpLockedPct 7.141778489984105e-10; PumpSwap LP mint 86d98sz8.. supply 1414213",
-  "2026-12-05 15:00:20 kandidat Fluffball 5m +52 %",
-  "2026-12-05 15:00:20 kandidat Christmas 5m +17 %",
-  "2026-12-05 14:53:16 KILL CATE LP measurably removable/unlocked (RugCheck lpLockedPct 1.1292143286372877e-09; PumpSwap LP mint 2Zmd7q9Q.. supply 894427",
-  "2026-12-05 14:53:08 kandidat CATE 5m +26 %",
-  "2026-12-05 14:52:16 KILL OPCAT LP measurably removable/unlocked (RugCheck lpLockedPct 0; lpLockedPct 0)",
-  "2026-12-05 14:52:16 KILL QRL LP measurably removable/unlocked (RugCheck lpLockedPct 7.141957041141989e-10; PumpSwap LP mint F35NwC7S.. supply 1414178",
-  "2026-12-05 14:52:08 kandidat OPCAT 5m +39 %",
-  "2026-12-05 14:52:08 kandidat QRL 5m +17 %",
-  "2026-12-05 14:51:16 KILL Cuck LP measurably removable/unlocked (RugCheck lpLockedPct 0; lpLockedPct 0)",
-  "2026-12-05 14:51:08 kandidat Cuck 5m +29 %"
+  "2026-12-05 18:03:56 kandidat Dashbag 5m +44 %",
+  "2026-12-05 18:03:10 kandidat BTC 5m +24 %",
+  "2026-12-05 18:00:48 KILL WAGIE liquidity 2 USD < 5,000; LP measurably removable/unlocked (RugCheck lpLockedPct 0; lpLockedPct 0); top-10 ex-pool 85.58 ",
+  "2026-12-05 18:00:48 KILL ORANGE LP measurably removable/unlocked (RugCheck lpLockedPct 0; lpLockedPct 0)",
+  "2026-12-05 18:00:48 KILL BRUH extreme launch bundle: <= 10 wallets bought 66.9 % of tradable supply (Rule 1 window slot0) >= 60 %",
+  "2026-12-05 18:00:42 kandidat WAGIE 5m +57 %",
+  "2026-12-05 18:00:42 kandidat ORANGE 5m +40 %",
+  "2026-12-05 18:00:42 kandidat BRUH 5m +24 %",
+  "2026-12-05 17:41:08 KILL Satoshi desk notes show hidden/pass-through/sybil/factory/honeypot evidence: leads/KILLED-A3-SATOSHI-4p8H.md: 'launch factory'; ",
+  "2026-12-05 17:40:54 kandidat Satoshi 5m +17 %",
+  "2026-12-05 17:38:08 KILL OTF LP measurably removable/unlocked (RugCheck lpLockedPct 3.817441177393181e-10; PumpSwap LP mint CACQhhDo.. supply 2645751",
+  "2026-12-05 17:37:54 KILL Apple LP measurably removable/unlocked (RugCheck lpLockedPct 0; lpLockedPct 0)",
+  "2026-12-05 17:37:46 kandidat Apple 5m +26 %",
+  "2026-12-05 17:37:46 kandidat OTF 5m +46 %",
+  "2026-12-05 17:35:46 KILL CLAUDIA LP measurably removable/unlocked (RugCheck lpLockedPct 1.009999999999899e-09; PumpSwap LP mint 4fnWasgT.. supply 9999999"
  ],
  "rules_version": "Blixt-2 extrem 2026-12-05 (m5 >= +15 %, vol5 >= 2x prior 30-min avg, liq >= 8k, buys5 >= 10 rising 1.2x; A-3 hard kills; 0.05 SOL, max 20 open, daily 10 %; SL -15 %, TP +30 % sells 50 %, trail 18 %, time 50 min)",
  "thresholds": {
@@ -123,32 +125,32 @@
   "max_open": 20,
   "daily_loss_pct": 10.0
  },
- "heartbeat_utc": "2026-12-05T14:01:33Z",
- "heartbeat_stockholm": "2026-12-05 15:01:33",
- "session_minutes": 25.6,
+ "heartbeat_utc": "2026-12-05T17:04:03Z",
+ "heartbeat_stockholm": "2026-12-05 18:04:03",
+ "session_minutes": 208.1,
  "per_minute": {
-  "watch_added": 24.72,
-  "pairs_refreshed": 958.48,
-  "near_miss": 32.3,
-  "candidates": 1.33,
-  "gated": 1.29,
-  "kills": 1.21,
-  "kills_cached": 0.04,
-  "gate_pass": 0.04,
-  "buys": 0.04,
-  "partials": 0.04,
-  "exits": 0.04
+  "watch_added": 8.99,
+  "pairs_refreshed": 409.92,
+  "near_miss": 12.1,
+  "candidates": 0.38,
+  "gated": 0.37,
+  "kills": 0.36,
+  "kills_cached": 0.0,
+  "gate_pass": 0.01,
+  "buys": 0.01,
+  "partials": 0.0,
+  "exits": 0.01
  },
  "http_429": 0,
  "watchlist": 400,
- "gt_pools": 197,
- "pending_gates": 1,
+ "gt_pools": 150,
+ "pending_gates": 2,
  "open": 0,
- "equity_sol": 3.003351,
+ "equity_sol": 2.993507,
  "daily": {
   "date": "2026-12-05",
   "start_equity_sol": 3.0,
-  "realised_sol": 0.003351421,
+  "realised_sol": -0.006493129,
   "halted": false
  }
 }

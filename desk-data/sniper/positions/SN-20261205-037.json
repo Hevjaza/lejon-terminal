@@ -3,7 +3,7 @@
  "strategy": "Sniper",
  "mint": "4ZdQa3Kak4An7DrxkqWbYcZmYhkhFmF5CvMsVV6Qpump",
  "symbol": "COUGAR ",
- "status": "OPEN",
+ "status": "CLOSED",
  "paper": true,
  "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
  "entry_utc": "2026-12-05T13:45:34Z",
@@ -11,14 +11,24 @@
  "size_sol": 0.05,
  "cost_sol": 0.0505,
  "tokens_raw": 1683498606770,
- "tokens_left_raw": 1683498606770,
+ "tokens_left_raw": 0,
  "entry_px": 2.9700054279184212e-05,
  "peak_px": 2.9700054279184212e-05,
  "tp_done": false,
- "proceeds_sol": 0.0,
- "legs": [],
+ "proceeds_sol": 0.045536091,
+ "legs": [
+  {
+   "utc": "2026-12-05T14:05:36Z",
+   "stockholm": "2026-12-05 15:05:36",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1683498606770,
+   "proceeds_sol": 0.045536091,
+   "px": 2.825676856963261e-05,
+   "multiple_vs_entry_px": 0.9514
+  }
+ ],
  "last_mark": {
-  "utc": "2026-12-05T14:01:32Z",
+  "utc": "2026-12-05T14:05:36Z",
   "multiple": 0.9514,
   "peak_multiple": 1.0,
   "migrated": false
@@ -40,5 +50,12 @@
   }
  },
  "fees_sol": 0.0005,
- "mark_px_ref": 2.840256006726466e-05
+ "mark_px_ref": 2.840256006726466e-05,
+ "exit": {
+  "utc": "2026-12-05T14:05:36Z",
+  "stockholm": "2026-12-05 15:05:36",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.004963909,
+  "realised_pnl_pct": -9.83
+ }
 }

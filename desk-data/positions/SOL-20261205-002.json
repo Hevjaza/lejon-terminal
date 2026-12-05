@@ -177,23 +177,39 @@
     "Pump.fun Amm"
    ],
    "context_slot": 477802923
+  },
+  {
+   "utc": "2026-12-05T17:01:55Z",
+   "exit_value_sol": 0.092744142,
+   "remaining_cost_basis_sol": 0.10001,
+   "unrealised_pnl_sol": -0.007265858,
+   "realised_partial_pnl_sol": 0.0,
+   "trade_total_pnl_sol": -0.007265858,
+   "pct": -7.265,
+   "multiple": 0.9273,
+   "tokens_held_frac": 1.0,
+   "price_sol_per_token": 3.354879122847757e-06,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 477853847
   }
  ],
  "last_mark": {
-  "utc": "2026-12-05T14:00:33Z",
-  "exit_value_sol": 0.093303605,
+  "utc": "2026-12-05T17:01:55Z",
+  "exit_value_sol": 0.092744142,
   "remaining_cost_basis_sol": 0.10001,
-  "unrealised_pnl_sol": -0.006706395,
+  "unrealised_pnl_sol": -0.007265858,
   "realised_partial_pnl_sol": 0.0,
-  "trade_total_pnl_sol": -0.006706395,
-  "pct": -6.706,
-  "multiple": 0.9329,
+  "trade_total_pnl_sol": -0.007265858,
+  "pct": -7.265,
+  "multiple": 0.9273,
   "tokens_held_frac": 1.0,
-  "price_sol_per_token": 3.3751168510560333e-06,
+  "price_sol_per_token": 3.354879122847757e-06,
   "route": [
    "Pump.fun Amm"
   ],
-  "context_slot": 477802923
+  "context_slot": 477853847
  },
  "exit": null,
  "notes": "",
