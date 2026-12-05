@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-002",
+ "strategy": "Sniper",
+ "mint": "BDx47F7K1GWacwoFsztQyAorSeXBYG1eT6xYK8QKpump",
+ "symbol": "Sitoshi",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T12:39:42Z",
+ "entry_stockholm": "2026-12-05 13:39:42",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1661800469131,
+ "tokens_left_raw": 0,
+ "entry_px": 3.0087848047212517e-05,
+ "peak_px": 3.0087848047212517e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.045269493,
+ "legs": [
+  {
+   "utc": "2026-12-05T12:59:44Z",
+   "stockholm": "2026-12-05 13:59:44",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1661800469131,
+   "proceeds_sol": 0.045269493,
+   "px": 2.838807585966557e-05,
+   "multiple_vs_entry_px": 0.9435
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T12:59:44Z",
+  "multiple": 0.9435,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "9kuv7F6fN2mZ3F1XWMqskD2ARa5Se6YnHs7Ctx84UiLA",
+ "creator": "2FzwodfixXQp8USc9MC24zS1XPjEeMGAjYoEeg77RLxG",
+ "name": "Sitoshi",
+ "source": "pumpportal",
+ "why": "delay 3.9s, others 0.37 SOL, dev 0.4 %, top10ex 1.7 %, same-slot 0",
+ "fill": {
+  "delay_s": 3.93,
+  "curve_px": 2.8846501666360245e-05,
+  "fee": 0.01,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1056364778247473,
+   "vs": 30472428336,
+   "rs": 472428336
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8846501666360245e-05,
+ "exit": {
+  "utc": "2026-12-05T12:59:44Z",
+  "stockholm": "2026-12-05 13:59:44",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005230507,
+  "realised_pnl_pct": -10.36
+ }
+}

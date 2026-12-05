@@ -1,0 +1,96 @@
+{
+ "strategy": "Sniper",
+ "paper": true,
+ "started_utc": "2026-12-05T12:55:23Z",
+ "pid": 678050,
+ "lifetime": {
+  "events": 70,
+  "events_pump": 69,
+  "candidates": 54,
+  "checked_full": 15,
+  "kills": 18,
+  "skips": 43,
+  "buys": 7,
+  "non_pump_ignored": 1,
+  "exits": 4
+ },
+ "session": {
+  "events": 20,
+  "events_pump": 19,
+  "candidates": 14,
+  "skips": 14,
+  "kills": 5,
+  "non_pump_ignored": 1,
+  "exits": 4
+ },
+ "kills_by_reason": {
+  "launch factory (creator stream count)": 2,
+  "dev buy share": 2,
+  "name/symbol blacklist": 1
+ },
+ "skips_by_reason": {
+  "no slot: max 8 buys/hour": 14
+ },
+ "sources": {
+  "pumpportal": {
+   "ok": 1,
+   "err": 0,
+   "last_ok": "2026-12-05T12:55:24Z",
+   "note": "connected"
+  }
+ },
+ "last_events": [
+  "2026-12-05 14:01:10 PAPER EXIT SN-20261205-004 BTU TIME-STOP 20 min 0.94x",
+  "2026-12-05 14:00:42 PAPER EXIT SN-20261205-003 Condom TIME-STOP 20 min 0.92x",
+  "2026-12-05 13:59:44 PAPER EXIT SN-20261205-002 Sitoshi TIME-STOP 20 min 0.94x",
+  "2026-12-05 13:59:41 PAPER EXIT SN-20261205-001 PLEASE TIME-STOP 20 min 0.94x"
+ ],
+ "rules_version": "Sniper-1 2026-12-05 (delay 3-10 s, fee 1 %, slip 3 %, TP +50 % sells half, trail 20 %, SL -25 %, time 20 min, max 8 buys/h)",
+ "thresholds": {
+  "delay_s": [
+   3.0,
+   10.0
+  ],
+  "fee_pct": 1.0,
+  "buy_slip_pct": 3.0,
+  "tp_pct": 50.0,
+  "tp_sell_frac": 0.5,
+  "trail_pct": 20.0,
+  "stop_pct": -25.0,
+  "time_stop_min": 20,
+  "max_buys_per_hour": 8,
+  "size_sol": 0.05,
+  "max_open": 10,
+  "daily_loss_pct": 5.0,
+  "dev_buy_kill_pct": 15.0,
+  "top10_ex_curve_kill_pct": 30.0,
+  "traction_sol": 0.2
+ },
+ "heartbeat_utc": "2026-12-05T13:02:25Z",
+ "heartbeat_stockholm": "2026-12-05 14:02:25",
+ "session_minutes": 7.0,
+ "per_minute": {
+  "events": 2.84,
+  "events_pump": 2.7,
+  "candidates": 1.99,
+  "skips": 1.99,
+  "kills": 0.71,
+  "non_pump_ignored": 0.14,
+  "exits": 0.57
+ },
+ "http_429": 10,
+ "source_active": "pumpportal",
+ "pumpportal_up": true,
+ "rpc_logs_up": false,
+ "queue": 0,
+ "creates_db_rows": 77,
+ "open": 4,
+ "buys_last_hour": 8,
+ "equity_sol": 2.977537,
+ "daily": {
+  "date": "2026-12-05",
+  "start_equity_sol": 3.0,
+  "realised_sol": -0.022463069,
+  "halted": false
+ }
+}

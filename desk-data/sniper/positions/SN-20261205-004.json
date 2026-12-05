@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-004",
+ "strategy": "Sniper",
+ "mint": "GATsdv7n88ykQLNwonh4J8WbWdpsDuU2NKhJg1tupump",
+ "symbol": "BTU",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T12:41:09Z",
+ "entry_stockholm": "2026-12-05 13:41:09",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1688855867665,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9605842012515632e-05,
+ "peak_px": 2.9605842012515632e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0452396,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:01:10Z",
+   "stockholm": "2026-12-05 14:01:10",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1688855867665,
+   "proceeds_sol": 0.0452396,
+   "px": 2.7915056381393027e-05,
+   "multiple_vs_entry_px": 0.9429
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:01:10Z",
+  "multiple": 0.9429,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "H2Um1SjdgVqqNWmPWU9pwmz9GGUtXEftowdhKkVnHvqS",
+ "creator": "2Y6BMKci44mnTDKXBotftB2Z2AvLWFFCvzhMZDRZQYDE",
+ "name": "BTCUP",
+ "source": "pumpportal",
+ "why": "delay 8.1s, others 0.22 SOL, dev 0.0 %, top10ex None %, same-slot None",
+ "fill": {
+  "delay_s": 8.13,
+  "curve_px": 2.838400843053427e-05,
+  "fee": 0.01,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1064936285020369,
+   "vs": 30227160492,
+   "rs": 227160492
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.838400843053427e-05,
+ "exit": {
+  "utc": "2026-12-05T13:01:10Z",
+  "stockholm": "2026-12-05 14:01:10",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.0052604,
+  "realised_pnl_pct": -10.42
+ }
+}

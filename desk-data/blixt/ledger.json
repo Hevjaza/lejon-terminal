@@ -1,0 +1,23 @@
+{
+ "strategy": "Blixt",
+ "strategy_label": "Blixt",
+ "label_sv": "Blixt – jagar coins som plötsligt rusar (paper)",
+ "paper": true,
+ "counts_toward_live_goals": false,
+ "rules_version": "Blixt-1 2026-12-05 (m5 >= +25 %, vol5 >= 3x prior 30-min avg, liq >= 10k, buys rising; A-3 hard kills; SL -15 %, TP +30 % sells 50 %, trail 18 %, time 50 min)",
+ "created_utc": "2026-12-05T12:35:35Z",
+ "equity_start_sol": 3.0,
+ "size_sol": 0.1,
+ "max_open": 5,
+ "daily_loss_frac": 0.05,
+ "realised_pnl_sol": 0.0,
+ "trades_closed": 0,
+ "wins": 0,
+ "losses": 0,
+ "buys": 0,
+ "partial_exits": 0,
+ "fees_sol": 0.0,
+ "day": {},
+ "note": "SIMULATED / PAPER only. No wallet, no keys, no real money. Not counted toward go-live.",
+ "updated_utc": "2026-12-05T12:55:56Z"
+}

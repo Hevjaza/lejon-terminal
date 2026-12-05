@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-001",
+ "strategy": "Sniper",
+ "mint": "EKkCAZa2v3TPuSweMYjy62kEAJcQC37kmN3hziX5pump",
+ "symbol": "PLEASE",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T12:39:40Z",
+ "entry_stockholm": "2026-12-05 13:39:40",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1678974735864,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9780078837380488e-05,
+ "peak_px": 3.58690127332416e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.045072587,
+ "legs": [
+  {
+   "utc": "2026-12-05T12:59:41Z",
+   "stockholm": "2026-12-05 13:59:41",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1678974735864,
+   "proceeds_sol": 0.045072587,
+   "px": 2.7976813577268432e-05,
+   "multiple_vs_entry_px": 0.9394
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T12:59:41Z",
+  "multiple": 0.9394,
+  "peak_multiple": 1.2045,
+  "migrated": false
+ },
+ "curve": "FGhDQU9cbQYqa3vR2PM6XBKiTNZ8orXMEZdSuzzhNxoJ",
+ "creator": "6nPXo8s6zwnFWqPLY2vhxdtADvmTHbXAbLTqH3wsmAMW",
+ "name": "BUY THIS COIN",
+ "source": "pumpportal",
+ "why": "delay 8.7s, others 0.22 SOL, dev 0.4 %, top10ex 1.1 %, same-slot 0",
+ "fill": {
+  "delay_s": 8.68,
+  "curve_px": 2.8551191365048568e-05,
+  "fee": 0.01,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1061813813419776,
+   "vs": 30316049381,
+   "rs": 316049381
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8551191365048568e-05,
+ "exit": {
+  "utc": "2026-12-05T12:59:41Z",
+  "stockholm": "2026-12-05 13:59:41",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005427413,
+  "realised_pnl_pct": -10.75
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "strategy": "Sniper",
+ "strategy_label": "Sniper",
+ "label_sv": "Sniper – köper nya pump.fun-coins inom sekunder (paper)",
+ "paper": true,
+ "counts_toward_live_goals": false,
+ "rules_version": "Sniper-1 2026-12-05 (delay 3-10 s, fee 1 %, slip 3 %, TP +50 % sells half, trail 20 %, SL -25 %, time 20 min, max 8 buys/h)",
+ "created_utc": "2026-12-05T12:39:14Z",
+ "equity_start_sol": 3.0,
+ "size_sol": 0.05,
+ "max_open": 10,
+ "daily_loss_frac": 0.05,
+ "realised_pnl_sol": -0.022463069,
+ "trades_closed": 4,
+ "wins": 0,
+ "losses": 4,
+ "buys": 8,
+ "partial_exits": 0,
+ "fees_sol": 0.006,
+ "day": {
+  "date": "2026-12-05",
+  "start_equity_sol": 3.0,
+  "realised_sol": -0.022463069,
+  "halted": false
+ },
+ "note": "SIMULATED / PAPER only. No wallet, no keys, no real money. Not counted toward go-live.",
+ "updated_utc": "2026-12-05T13:01:10Z"
+}

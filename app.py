@@ -296,6 +296,10 @@ def load_strategy_stats(desk: Path, kind: str) -> dict[str, Any]:
         root = _shadow_dir(desk, "shadow-d")
         led = load_json(root / "ledger.json") or {}
         pos_glob = str(root / "positions" / "D-*.json")
+    elif kind in ("BLIXT", "SNIPER"):   # continuous PAPER strategies added 2026-12-05 (not counted toward live goals)
+        root = _shadow_dir(desk, kind.lower())
+        led = load_json(root / "ledger.json") or {}
+        pos_glob = str(root / "positions" / ("BX-*.json" if kind == "BLIXT" else "SN-*.json"))
     else:
         root = _shadow_dir(desk, "shadow-b")
         led = load_json(root / "ledger.json") or {}
@@ -1376,6 +1380,8 @@ else:
         + f'<div class="cmp-kv"><span>Skugga B nu</span><b>{_eq(_sb)}</b></div>'
         + f'<div class="cmp-kv"><span>Skugga C nu</span><b>{_eq(_sc)}</b></div>'
         + f'<div class="cmp-kv"><span>Skugga D nu (paper)</span><b>{_eq(_sd)}</b></div>'
+        + f'<div class="cmp-kv"><span>Blixt nu (paper)</span><b>{_eq((_strat or {}).get("Blixt") or {})}</b></div>'
+        + f'<div class="cmp-kv"><span>Sniper nu (paper)</span><b>{_eq((_strat or {}).get("Sniper") or {})}</b></div>'
         + "</div>",
         unsafe_allow_html=True,
     )
@@ -1431,6 +1437,8 @@ stats_a = load_strategy_stats(DESK, "A")
 stats_b = load_strategy_stats(DESK, "B")
 stats_c = load_strategy_stats(DESK, "C")
 stats_d = load_strategy_stats(DESK, "D")
+stats_blixt = load_strategy_stats(DESK, "BLIXT")
+stats_sniper = load_strategy_stats(DESK, "SNIPER")
 
 def _cmp_val(v, kind="num"):
     if v is None:
@@ -1457,12 +1465,14 @@ def _cmp_col(title: str, stt: dict) -> str:
 st.markdown(
     f"""
 <div class="card">
-  <h3>Jämförelse A, B, C och D <span class="meta">paper</span></h3>
+  <h3>Jämförelse A, B, C, D, Blixt och Sniper <span class="meta">paper</span></h3>
   <div class="cmp-grid">
     {_cmp_col((str(stats_a.get("label")) if stats_a.get("label") not in (None, "A") else "A") + " · desk", stats_a)}
     {_cmp_col("B · shadow", stats_b)}
     {_cmp_col("C · valar", stats_c)}
     {_cmp_col("D · lösare A", stats_d)}
+    {_cmp_col("Blixt · raketer", stats_blixt)}
+    {_cmp_col("Sniper · nya coins", stats_sniper)}
   </div>
 </div>
 """,
@@ -1531,6 +1541,87 @@ st.markdown(
 """,
     unsafe_allow_html=True,
 )
+
+# ----- Blixt + Sniper (continuous PAPER strategies, 2026-12-05) -----
+_BS_KILL_SV = {"metadata missing": "saknar namn/metadata", "name/symbol blacklist": "svartlistat namn",
+               "launch factory (creator stream count)": "fabrik (skaparen släpper många)",
+               "launch factory (factory_check cache)": "fabrik (fabrikskoll)", "dev buy share": "skaparen köpte för mycket",
+               "prior rugs (creator)": "skaparen har ruggat förut", "extreme early bundle (top-10 ex-curve)": "extrem bundling i början",
+               "first-block bundle": "bundling i första blocket", "mint authority active": "mint-behörighet aktiv",
+               "freeze authority active": "frys-behörighet aktiv", "LP measurably removable/unlocked": "likviditeten kan dras ur"}
+
+
+def _bs_card(kind: str, title: str, sub: str, stt: dict, start_txt: str, max_open: int, foot: str) -> None:
+    root = _shadow_dir(DESK, kind)
+    led = load_json(root / "ledger.json") or {}
+    stx = load_json(root / "stats.json") or {}
+    pref = "BX" if kind == "blixt" else "SN"
+    pos = []
+    for _p in sorted(glob.glob(str(root / "positions" / f"{pref}-*.json"))):
+        _x = load_json(Path(_p))
+        if isinstance(_x, dict):
+            pos.append(_x)
+    eq = stt.get("equity")
+    head = f"{float(eq):.4f} SOL" if eq is not None else "väntar på start"
+    wl = f"{fmt_known(led.get('wins') if isinstance(led, dict) else None)}/{fmt_known(led.get('losses') if isinstance(led, dict) else None)}"
+    alive = "okänt"
+    try:
+        _hb = dt.datetime.strptime(str(stx.get("heartbeat_utc")), "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+        _age = (dt.datetime.now(dt.timezone.utc) - _hb).total_seconds()
+        alive = ("🟢 igång" if _age < 300 else "🔴 stannad") + f" · senast {stx.get('heartbeat_stockholm') or '–'}"
+    except Exception:
+        pass
+    lt = stx.get("lifetime") or {}
+    pm = stx.get("per_minute") or {}
+    ev_key = "events" if kind == "sniper" else "pairs_refreshed"
+    ev_lbl = "Nya coins per minut" if kind == "sniper" else "Par som kollas per minut"
+    kills = stx.get("kills_by_reason") or {}
+    top_k = sorted(kills.items(), key=lambda kv: -kv[1])[:4]
+    k_html = "".join(f'<div class="d-pos">⛔ {_BS_KILL_SV.get(k, k)} · {v}</div>' for k, v in top_k)
+    rows = []
+    for _x in sorted(pos, key=lambda z: str(z.get("entry_utc") or ""), reverse=True)[:8]:
+        _sym = _x.get("symbol") or str(_x.get("mint") or "")[:6]
+        if str(_x.get("status", "")).upper() == "OPEN":
+            _m = (_x.get("last_mark") or {}).get("multiple")
+            rows.append(f'<div class="d-pos">🟡 {_x.get("ticket")} · {_sym} · {(str(_m) + "x") if _m is not None else "–"} · köpt {str(_x.get("entry_stockholm") or "–")[11:16]}</div>')
+        else:
+            _ex = _x.get("exit") or {}
+            try:
+                _r = float(_ex.get("realised_pnl_sol"))
+                _icon = "🟢" if _r > 0 else ("🔴" if _r < 0 else "⚪")
+                _rs = f"{_r:+.4f} SOL ({float(_ex.get('realised_pnl_pct') or 0):+.1f} %)"
+            except Exception:
+                _icon, _rs = "⚪", "–"
+            rows.append(f'<div class="d-pos">{_icon} {_x.get("ticket")} · {_sym} · {_rs} · {str(_ex.get("reason") or "")[:28]}</div>')
+    st.markdown(
+        f"""
+<div class="card">
+  <h3>{title} · {sub} <span class="d-paper">PAPER – inte riktiga pengar</span></h3>
+  <div class="cmp-kv"><span>Status</span><b>{alive}</b></div>
+  <div class="cmp-kv"><span>Saldo ({start_txt})</span><b>{head}</b></div>
+  <div class="cmp-kv"><span>Öppna / max</span><b>{fmt_known(stt.get('open'))} / {max_open}</b></div>
+  <div class="cmp-kv"><span>Köp · stängda · vinst/förlust</span><b>{fmt_known(led.get('buys') if isinstance(led, dict) else None)} · {fmt_known(stt.get('closed'))} · {wl}</b></div>
+  <div class="cmp-kv"><span>{ev_lbl}</span><b>{fmt_known(pm.get(ev_key))}</b></div>
+  <div class="cmp-kv"><span>Kandidater · stoppade (totalt)</span><b>{fmt_known(lt.get('candidates'))} · {fmt_known((lt.get('kills') or 0) + (lt.get('kills_cached') or 0) if lt else None)}</b></div>
+  <div style="margin-top:6px">{k_html}</div>
+  <div style="margin-top:6px">{''.join(rows) or '<div class="d-pos">Inga köp än.</div>'}</div>
+  <div class="goal-foot">{foot}</div>
+</div>
+""",
+        unsafe_allow_html=True,
+    )
+
+
+_bs_card("blixt", "Blixt", "jagar raketer", stats_blixt, "start 3 SOL", 5,
+         "Blixt kollar marknaden var 15:e sekund och köper (på låtsas) när en coin plötsligt rusar: minst +25 % på 5 minuter, "
+         "3 gånger mer handel än vanligt, minst 10 000 $ likviditet och fler köpare. Samma hårda bluffskydd som A-3. "
+         "0,1 SOL per köp, max 5 öppna. Stopp −15 %, säljer halva på +30 %, följande stopp 18 % under toppen, säljer allt efter 50 min. "
+         "Räknas inte i \"Mål innan live\" och skickar inga notiser per affär. Bara låtsaspengar.")
+_bs_card("sniper", "Sniper", "köper nya coins", stats_sniper, "start 3 SOL", 10,
+         "Sniper lyssnar på varje ny coin på pump.fun och köper (på låtsas) 3–10 sekunder efter skapandet, om skaparen inte är en "
+         "fabrik eller tidigare bluffare och coinen inte är bundlad. 0,05 SOL per köp, max 10 öppna och max 8 köp i timmen. "
+         "Säljer halva på +50 %, följande stopp 20 % på resten, stopp −25 %, säljer allt efter 20 min. Ingen säljväg = total förlust. "
+         "Räknas inte i \"Mål innan live\". Bara låtsaspengar.")
 
 # ----- Valar (C) -----
 _wh_root = _shadow_dir(DESK, "shadow-c")

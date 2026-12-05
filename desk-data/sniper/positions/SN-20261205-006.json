@@ -1,0 +1,44 @@
+{
+ "ticket": "SN-20261205-006",
+ "strategy": "Sniper",
+ "mint": "9w9cRzRg4N5dGj7K4a4Na8TuznJyX5r2LUo5S9LJpump",
+ "symbol": "Qrog",
+ "status": "OPEN",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T12:44:54Z",
+ "entry_stockholm": "2026-12-05 13:44:54",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1646656480428,
+ "tokens_left_raw": 1646656480428,
+ "entry_px": 3.036456030404348e-05,
+ "peak_px": 3.036456030404348e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0,
+ "legs": [],
+ "last_mark": {
+  "utc": "2026-12-05T13:02:27Z",
+  "multiple": 0.9194,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "DxBATfh7iALvwRarz74Bznir3Vsg76uuxXVHgpYiLVZF",
+ "creator": "CC81offRVvndw9Er4Dn2nw6cykyTpJ8fPWoxwFbpL6bq",
+ "name": "Quantum Security Agent",
+ "source": "pumpportal",
+ "why": "delay 4.9s, others 0.22 SOL, dev 1.4 %, top10ex 2.1 %, same-slot 0",
+ "fill": {
+  "delay_s": 4.92,
+  "curve_px": 2.9112013289428265e-05,
+  "fee": 0.01,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1051536538289386,
+   "vs": 30612345677,
+   "rs": 612345677
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.9112013289428265e-05
+}

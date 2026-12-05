@@ -11,6 +11,10 @@
 - Go-live criteria unchanged, counted on A-3 trades only: >= 20 closed buys, win rate > 50 %, positive PnL, independent review, Hevar's explicit yes, first live 0.02 SOL. Live OFF: no keys, no wallets, no real money.
 - Shadows B, C, D unchanged as comparisons. D is now largely redundant (A-3 is looser than D-2, runs first, and D never buys a mint A holds); left running.
 
+## ADDITION 2026-12-05 Blixt + Sniper (Hevar t447u, t453s1931) - continuous PAPER strategies, additive only
+- **Blixt** (blixt.py, momentum hunter) and **Sniper** (sniper.py, pump.fun new-launch sniper) run as long-lived background processes supervised by start_bs.sh + bs_watchdog.sh. Ledgers blixt/ledger.json (3 SOL, 0.1 SOL/buy, max 5 open) and sniper/ledger.json (3 SOL, 0.05 SOL/buy, max 10 open, max 8 buys/h); 5 % daily loss limit each. PAPER ONLY, no keys, no wallets.
+- They reuse the A-3 hard kills read-only (Blixt calls a3_gate.evaluate; Sniper runs its own fast launch checks); A-3's ledger, rules and files are unchanged. Not counted toward the go-live goals, no per-trade pings. Lejon shows them as separate cards. Restart/details: runbook-blixt-sniper.md.
+
 
 Date: 2026-10-26T19:29Z
 Engagement: paper          # research | paper (set by Hevar 2026-10-26 22:35 UTC+1; simulated fills only, no wallet, no keys, no real money)

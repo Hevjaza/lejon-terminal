@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-003",
+ "strategy": "Sniper",
+ "mint": "FG2rgCi6Rfq9EhGaLWgbARzkpDqEaeCeeDiSbdcDpump",
+ "symbol": "Condom",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T12:40:40Z",
+ "entry_stockholm": "2026-12-05 13:40:40",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1641360923781,
+ "tokens_left_raw": 0,
+ "entry_px": 3.0462526112063878e-05,
+ "peak_px": 3.0462526112063878e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.043955251,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:00:42Z",
+   "stockholm": "2026-12-05 14:00:42",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1641360923781,
+   "proceeds_sol": 0.043955251,
+   "px": 2.7916290116742148e-05,
+   "multiple_vs_entry_px": 0.9164
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:00:42Z",
+  "multiple": 0.9164,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "DZ7GU3yxYncwMxnSTh38ekkQxDtkXuXJey1c6xo2mQUJ",
+ "creator": "CC81offRVvndw9Er4Dn2nw6cykyTpJ8fPWoxwFbpL6bq",
+ "name": "Quantum Condom",
+ "source": "pumpportal",
+ "why": "delay 3.6s, others 0.22 SOL, dev 1.6 %, top10ex 2.3 %, same-slot 0",
+ "fill": {
+  "delay_s": 3.59,
+  "curve_px": 2.9206013916885955e-05,
+  "fee": 0.01,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1049842970021746,
+   "vs": 30661728393,
+   "rs": 661728393
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.9206013916885955e-05,
+ "exit": {
+  "utc": "2026-12-05T13:00:42Z",
+  "stockholm": "2026-12-05 14:00:42",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.006544749,
+  "realised_pnl_pct": -12.96
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "ticket": "SN-20261205-007",
+ "strategy": "Sniper",
+ "mint": "GUB5bNiQMrwnrvsMkf3V5hAc9Kjt1oSmhEcVXf7k6JYg",
+ "symbol": "nic51983676",
+ "status": "OPEN",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T12:46:34Z",
+ "entry_stockholm": "2026-12-05 13:46:34",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1689959152638,
+ "tokens_left_raw": 1689959152638,
+ "entry_px": 2.9586513923695007e-05,
+ "peak_px": 2.9586513923695007e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0,
+ "legs": [],
+ "last_mark": {
+  "utc": "2026-12-05T13:02:27Z",
+  "multiple": 0.9435,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "GerpPxb2rt55StDmSemyUfgjJjCcexBNpRonptnexFVX",
+ "creator": "Cf1u4VFDM2SWZB3q8yNsbpuQWd25LSGqqzGE5uNwNaFF",
+ "name": "HE HAS A TOKEN ALREADY + CLAIMED",
+ "source": "pumpportal",
+ "why": "delay 9.8s, others 0.22 SOL, dev 0.0 %, top10ex 0.8 %, same-slot 0",
+ "fill": {
+  "delay_s": 9.84,
+  "curve_px": 2.836546285444889e-05,
+  "fee": 0.01,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1065284360246590,
+   "vs": 30217283950,
+   "rs": 217283950
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.836546285444889e-05
+}

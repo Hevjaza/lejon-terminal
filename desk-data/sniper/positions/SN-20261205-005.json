@@ -1,0 +1,44 @@
+{
+ "ticket": "SN-20261205-005",
+ "strategy": "Sniper",
+ "mint": "GEMUziVVPMm4XXZcRKpsXFWC38iZHu4gvGy55VqTpump",
+ "symbol": "MrBeast",
+ "status": "OPEN",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T12:43:54Z",
+ "entry_stockholm": "2026-12-05 13:43:54",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1559594705462,
+ "tokens_left_raw": 1559594705462,
+ "entry_px": 3.205961127265334e-05,
+ "peak_px": 3.205961127265334e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0,
+ "legs": [],
+ "last_mark": {
+  "utc": "2026-12-05T13:02:27Z",
+  "multiple": 0.892,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "2CoyZ1ct4YMEA9xUoTHwAvr8shnsHPmYdqhvgEx2XMfq",
+ "creator": "56RZCpDfkaQ16JzQkPTxt3y1LypsRmrsfN6hFrpfFUz8",
+ "name": "MrBeast",
+ "source": "pumpportal",
+ "why": "delay 7.9s, others 1.46 SOL, dev 0.0 %, top10ex 5.0 %, same-slot 1",
+ "fill": {
+  "delay_s": 7.93,
+  "curve_px": 3.0738473616718567e-05,
+  "fee": 0.01,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1023338561316566,
+   "vs": 31455865368,
+   "rs": 1455865368
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.0738473616718567e-05
+}

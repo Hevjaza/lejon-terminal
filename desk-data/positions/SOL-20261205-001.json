@@ -49,19 +49,97 @@
  "checkpoints": {
   "+5m": {
    "due_utc": "2026-12-05T12:41:16Z",
-   "filled": false
+   "filled": true,
+   "utc": "2026-12-05T12:41:17Z",
+   "multiple": 1.1049,
+   "pct": 10.494,
+   "exit_value_sol": 0.110504745,
+   "price_sol_per_token": 8.022726098598099e-07,
+   "lag_sec": 0,
+   "late": false
   },
   "+15m": {
    "due_utc": "2026-12-05T12:51:16Z",
-   "filled": false
+   "filled": true,
+   "utc": "2026-12-05T12:51:17Z",
+   "multiple": 0.9143,
+   "pct": -8.567,
+   "exit_value_sol": 0.091442251,
+   "price_sol_per_token": 6.63877495588319e-07,
+   "lag_sec": 1,
+   "late": false
   },
   "+60m": {
    "due_utc": "2026-12-05T13:36:16Z",
    "filled": false
   }
  },
- "marks": [],
- "last_mark": null,
+ "marks": [
+  {
+   "utc": "2026-12-05T12:41:17Z",
+   "exit_value_sol": 0.110504745,
+   "remaining_cost_basis_sol": 0.10001,
+   "unrealised_pnl_sol": 0.010494745,
+   "realised_partial_pnl_sol": 0.0,
+   "trade_total_pnl_sol": 0.010494745,
+   "pct": 10.494,
+   "multiple": 1.1049,
+   "tokens_held_frac": 1.0,
+   "price_sol_per_token": 8.022726098598099e-07,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 477780691
+  },
+  {
+   "utc": "2026-12-05T12:51:17Z",
+   "exit_value_sol": 0.091442251,
+   "remaining_cost_basis_sol": 0.10001,
+   "unrealised_pnl_sol": -0.008567749,
+   "realised_partial_pnl_sol": 0.0,
+   "trade_total_pnl_sol": -0.008567749,
+   "pct": -8.567,
+   "multiple": 0.9143,
+   "tokens_held_frac": 1.0,
+   "price_sol_per_token": 6.63877495588319e-07,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 477783505
+  },
+  {
+   "utc": "2026-12-05T13:01:48Z",
+   "exit_value_sol": 0.094812105,
+   "remaining_cost_basis_sol": 0.10001,
+   "unrealised_pnl_sol": -0.005197895,
+   "realised_partial_pnl_sol": 0.0,
+   "trade_total_pnl_sol": -0.005197895,
+   "pct": -5.197,
+   "multiple": 0.948,
+   "tokens_held_frac": 1.0,
+   "price_sol_per_token": 6.88342884503759e-07,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 477786441
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:01:48Z",
+  "exit_value_sol": 0.094812105,
+  "remaining_cost_basis_sol": 0.10001,
+  "unrealised_pnl_sol": -0.005197895,
+  "realised_partial_pnl_sol": 0.0,
+  "trade_total_pnl_sol": -0.005197895,
+  "pct": -5.197,
+  "multiple": 0.948,
+  "tokens_held_frac": 1.0,
+  "price_sol_per_token": 6.88342884503759e-07,
+  "route": [
+   "Pump.fun Amm"
+  ],
+  "context_slot": 477786441
+ },
  "exit": null,
  "notes": "",
  "rules_version": "A-3 (l\u00f6s) 2026-12-05 (TP0 +40 % sells 30 % then BE stop; TP1 +100 % sells 50 %; TP2 +1000 % sells rest; SL -30 %; time stop 6 h / 24 h after TP1)",

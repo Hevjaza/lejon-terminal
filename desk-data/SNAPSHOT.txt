@@ -1,6 +1,7 @@
-Ögonblicksbild Europe/Stockholm 2026-12-05 13:37
+Ögonblicksbild Europe/Stockholm 2026-12-05 14:02
 KILLED-noter i denna snapshot: 80 (av 778 på desken).
 Shadow-B, Shadow-C och Shadow-D ledger ingår om present (paper only).
+Blixt och Sniper (paper, ej mål för live) ingår: ledger, stats, positioner.
 pipeline_stats.json = 24h/7d-pipeline (inga nycklar).
 Ingen .env, inga nycklar, inget lösenord ingår.
 På Streamlit Cloud: sätt SPIDER_PASSWORD eller LEJON_PASSWORD i Secrets.
