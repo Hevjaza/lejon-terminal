@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-011",
+ "strategy": "Sniper",
+ "mint": "BVBvzYy6Wigm7NRHLa1geSEiPeKPncfogPixQS2Ypump",
+ "symbol": "40KYEARS",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:12:52Z",
+ "entry_stockholm": "2026-12-05 14:12:52",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1657429614182,
+ "tokens_left_raw": 0,
+ "entry_px": 3.0167193570193787e-05,
+ "peak_px": 3.0167193570193787e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.045580093,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:35:52Z",
+   "stockholm": "2026-12-05 14:35:52",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1657429614182,
+   "proceeds_sol": 0.045580093,
+   "px": 2.8728640234629645e-05,
+   "multiple_vs_entry_px": 0.9523
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:35:52Z",
+  "multiple": 0.9523,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "71oxkvobR8FCVUYXRNACH9fEwVmeWnVwV42aB5SvW8J1",
+ "creator": "AVeVALPX2X5rYkU2HHCfruPbvvrSc8GsvFvXayHgz3b7",
+ "name": "40,000 Years",
+ "source": "pumpportal",
+ "why": "delay 8.0s, others 0.32 SOL, dev 0.7 %, top10ex 1.8 %, same-slot 1",
+ "fill": {
+  "delay_s": 8.02,
+  "curve_px": 2.8922635376293854e-05,
+  "fee": 0.01,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1054973515588049,
+   "vs": 30512614323,
+   "rs": 512614323
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8922635376293854e-05,
+ "exit": {
+  "utc": "2026-12-05T13:35:52Z",
+  "stockholm": "2026-12-05 14:35:52",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.004919907,
+  "realised_pnl_pct": -9.74
+ }
+}

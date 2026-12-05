@@ -1,96 +1,124 @@
 {
  "strategy": "Sniper",
  "paper": true,
- "started_utc": "2026-12-05T12:55:23Z",
- "pid": 678050,
+ "started_utc": "2026-12-05T13:13:41Z",
+ "pid": 693333,
  "lifetime": {
-  "events": 70,
-  "events_pump": 69,
-  "candidates": 54,
-  "checked_full": 15,
-  "kills": 18,
-  "skips": 43,
-  "buys": 7,
+  "events": 460,
+  "events_pump": 459,
+  "candidates": 249,
+  "checked_full": 82,
+  "kills": 237,
+  "skips": 184,
+  "buys": 37,
   "non_pump_ignored": 1,
-  "exits": 4
+  "exits": 34
  },
  "session": {
-  "events": 20,
-  "events_pump": 19,
-  "candidates": 14,
-  "skips": 14,
-  "kills": 5,
-  "non_pump_ignored": 1,
-  "exits": 4
+  "events": 317,
+  "events_pump": 317,
+  "candidates": 144,
+  "checked_full": 62,
+  "buys": 25,
+  "exits": 25,
+  "kills": 197,
+  "skips": 95
  },
  "kills_by_reason": {
-  "launch factory (creator stream count)": 2,
-  "dev buy share": 2,
-  "name/symbol blacklist": 1
+  "extreme early bundle (top-10 ex-curve)": 24,
+  "launch factory (creator stream count)": 145,
+  "dev buy share": 9,
+  "name/symbol blacklist": 15,
+  "launch factory (factory_check cache)": 4
  },
  "skips_by_reason": {
-  "no slot: max 8 buys/hour": 14
+  "no traction after delay": 9,
+  "already pumped": 1,
+  "bundling not measurable": 3,
+  "no slot: max 20 open": 62,
+  "no slot: daily loss limit": 20
  },
  "sources": {
   "pumpportal": {
-   "ok": 1,
-   "err": 0,
-   "last_ok": "2026-12-05T12:55:24Z",
-   "note": "connected"
+   "ok": 2,
+   "err": 2,
+   "last_ok": "2026-12-05T13:36:22Z",
+   "note": "PumpPortal silent > 180s",
+   "last_err": "2026-12-05T14:00:37Z"
+  },
+  "rpc_logs": {
+   "ok": 3,
+   "err": 1,
+   "last_ok": "2026-12-05T14:00:39Z",
+   "note": "connected",
+   "last_err": "2026-12-05T13:36:15Z"
   }
  },
  "last_events": [
-  "2026-12-05 14:01:10 PAPER EXIT SN-20261205-004 BTU TIME-STOP 20 min 0.94x",
-  "2026-12-05 14:00:42 PAPER EXIT SN-20261205-003 Condom TIME-STOP 20 min 0.92x",
-  "2026-12-05 13:59:44 PAPER EXIT SN-20261205-002 Sitoshi TIME-STOP 20 min 0.94x",
-  "2026-12-05 13:59:41 PAPER EXIT SN-20261205-001 PLEASE TIME-STOP 20 min 0.94x"
+  "2026-12-05 14:47:21 PAPER EXIT SN-20261205-033 CAPYMANGO TIME-STOP 20 min 0.94x",
+  "2026-12-05 14:46:19 PAPER EXIT SN-20261205-032 BLACKROCK TIME-STOP 20 min 0.88x",
+  "2026-12-05 14:45:41 PAPER BUY SN-20261205-038 F=CK 0.05 SOL (delay 4.4s)",
+  "2026-12-05 14:45:34 PAPER BUY SN-20261205-037 COUGAR  0.05 SOL (delay 9.6s)",
+  "2026-12-05 14:45:11 PAPER BUY SN-20261205-036 P=USSY 0.05 SOL (delay 3.2s)",
+  "2026-12-05 14:45:01 PAPER EXIT SN-20261205-034 UNLISTED STOP-LOSS -25 % 0.73x",
+  "2026-12-05 14:45:01 PAPER EXIT SN-20261205-029 MrBeast TIME-STOP 20 min 0.90x",
+  "2026-12-05 14:44:48 PAPER BUY SN-20261205-035 bb1 0.05 SOL (delay 4.8s)",
+  "2026-12-05 14:44:43 PAPER EXIT SN-20261205-028 Warren B TIME-STOP 20 min 0.94x",
+  "2026-12-05 14:44:06 PAPER EXIT SN-20261205-027 REBUILD TIME-STOP 20 min 0.92x",
+  "2026-12-05 14:43:52 PAPER BUY SN-20261205-034 UNLISTED 0.05 SOL (delay 3.5s)",
+  "2026-12-05 14:43:48 PAPER EXIT SN-20261205-026 BTCTO TIME-STOP 20 min 0.93x",
+  "2026-12-05 14:43:48 PAPER EXIT SN-20261205-024 volt TIME-STOP 20 min 0.95x",
+  "2026-12-05 14:41:28 PAPER EXIT SN-20261205-022 fish TIME-STOP 20 min 0.89x",
+  "2026-12-05 14:39:13 PAPER EXIT SN-20261205-021 DEAD TIME-STOP 20 min 0.80x"
  ],
- "rules_version": "Sniper-1 2026-12-05 (delay 3-10 s, fee 1 %, slip 3 %, TP +50 % sells half, trail 20 %, SL -25 %, time 20 min, max 8 buys/h)",
+ "rules_version": "Sniper-2 extrem 2026-12-05 (delay 3-10 s, pump.fun fee 1.25 %, slip 3 %, traction >= 0.1 SOL; 0.05 SOL, max 20 open, max 40 buys/h, daily 10 %; TP +50 % sells half, trail 20 %, SL -25 %, time 20 min)",
  "thresholds": {
   "delay_s": [
    3.0,
    10.0
   ],
-  "fee_pct": 1.0,
+  "fee_pct": 1.25,
   "buy_slip_pct": 3.0,
   "tp_pct": 50.0,
   "tp_sell_frac": 0.5,
   "trail_pct": 20.0,
   "stop_pct": -25.0,
   "time_stop_min": 20,
-  "max_buys_per_hour": 8,
+  "max_buys_per_hour": 40,
   "size_sol": 0.05,
-  "max_open": 10,
-  "daily_loss_pct": 5.0,
+  "max_open": 20,
+  "daily_loss_pct": 10.0,
   "dev_buy_kill_pct": 15.0,
   "top10_ex_curve_kill_pct": 30.0,
-  "traction_sol": 0.2
+  "traction_sol": 0.1
  },
- "heartbeat_utc": "2026-12-05T13:02:25Z",
- "heartbeat_stockholm": "2026-12-05 14:02:25",
- "session_minutes": 7.0,
+ "heartbeat_utc": "2026-12-05T14:01:18Z",
+ "heartbeat_stockholm": "2026-12-05 15:01:18",
+ "session_minutes": 47.6,
  "per_minute": {
-  "events": 2.84,
-  "events_pump": 2.7,
-  "candidates": 1.99,
-  "skips": 1.99,
-  "kills": 0.71,
-  "non_pump_ignored": 0.14,
-  "exits": 0.57
+  "events": 6.66,
+  "events_pump": 6.66,
+  "candidates": 3.02,
+  "checked_full": 1.3,
+  "buys": 0.52,
+  "exits": 0.52,
+  "kills": 4.14,
+  "skips": 1.99
  },
- "http_429": 10,
- "source_active": "pumpportal",
- "pumpportal_up": true,
- "rpc_logs_up": false,
+ "http_429": 17,
+ "source_active": "rpc",
+ "pumpportal_up": false,
+ "rpc_logs_up": true,
  "queue": 0,
- "creates_db_rows": 77,
+ "creates_db_rows": 468,
  "open": 4,
- "buys_last_hour": 8,
- "equity_sol": 2.977537,
+ "buys_last_hour": 30,
+ "equity_sol": 2.687477,
  "daily": {
   "date": "2026-12-05",
   "start_equity_sol": 3.0,
-  "realised_sol": -0.022463069,
-  "halted": false
+  "realised_sol": -0.312522639,
+  "halted": true,
+  "halted_utc": "2026-12-05T13:46:29Z"
  }
 }

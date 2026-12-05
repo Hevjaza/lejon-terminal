@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-028",
+ "strategy": "Sniper",
+ "mint": "6V4nFB4AHpU7yHfiMtQkX6sUZHM6oAFB9oGXZ3Yfpump",
+ "symbol": "Warren B",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:24:42Z",
+ "entry_stockholm": "2026-12-05 14:24:42",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1662922341687,
+ "tokens_left_raw": 0,
+ "entry_px": 3.006754960624081e-05,
+ "peak_px": 3.006754960624081e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.045060808,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:44:43Z",
+   "stockholm": "2026-12-05 14:44:43",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1662922341687,
+   "proceeds_sol": 0.045060808,
+   "px": 2.8311069105834936e-05,
+   "multiple_vs_entry_px": 0.9416
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:44:43Z",
+  "multiple": 0.9416,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "2MDKqgdrQhQZNocCbfETqNbwwJUTJNr2Kkcov7GND8GP",
+ "creator": "4hsYDCJ1fWX9rh8m6zWVq3Rpkw1BbjChjHxLu4NJxreM",
+ "name": "Warren Buffett Coín ",
+ "source": "rpc_logs",
+ "why": "delay 5.6s, others 0.28 SOL, dev 0.5 %, top10ex 1.5 %, same-slot 1",
+ "fill": {
+  "delay_s": 5.62,
+  "curve_px": 2.8754288363217872e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1058057272143017,
+   "vs": 30423683908,
+   "rs": 423683908
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8754288363217872e-05,
+ "exit": {
+  "utc": "2026-12-05T13:44:43Z",
+  "stockholm": "2026-12-05 14:44:43",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005439192,
+  "realised_pnl_pct": -10.77
+ }
+}

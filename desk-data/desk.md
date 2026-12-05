@@ -11,6 +11,13 @@
 - Go-live criteria unchanged, counted on A-3 trades only: >= 20 closed buys, win rate > 50 %, positive PnL, independent review, Hevar's explicit yes, first live 0.02 SOL. Live OFF: no keys, no wallets, no real money.
 - Shadows B, C, D unchanged as comparisons. D is now largely redundant (A-3 is looser than D-2, runs first, and D never buys a mint A holds); left running.
 
+## AMENDMENT 2026-12-05 ~14:10 "extrem" (Hevar t465u "gör botten vara extrem aktiv") - PAPER ONLY, supersedes sizes/limits above
+- **A-3**: new script-only loop `a3_loop.py` (no LLM) runs disc.py --profile a3 -> a3_gate.py --write-notes -> a3_gate --write-risk -> paperfill buy every ~4 min (a run can take up to ~7 min). **0.05 SOL per buy** (was 0.1), **max 20 open** (paperfill MAX_OPEN 10 -> 20; ledger size_sol/max_open updated). Daily loss halt 5 % (0.15 SOL) and 3-loss pause unchanged; hard kills and exits unchanged; the loop never pings (the 30-min LLM cycle reports). The 30-min LLM routine text is NOT changed by this amendment.
+- **Blixt-2**: 0.05 SOL (was 0.1), max 20 open (was 5), daily loss limit 10 % (was 5 %); trigger +15 % in 5 min (was 25), vol5 >= 2x prior avg and >= 2k USD (was 3x / 3k), liquidity >= 8k (was 10k), buys5 >= 10 rising 1.2x (was 20 / 1.5x). Polls every 15 s.
+- **Sniper fee (Hevar t469u "on pump.fun", 14:13)**: bonding-curve fills now use the official pump.fun fee 1.25 % per side (creator 0.30 % + protocol 0.95 %, https://pump.fun/docs/fees, updated 4 Dec 2026; was an assumed 1 %); feed = PumpPortal pump.fun new-token websocket (fallback: pump.fun program logs via the paid RPC); migrated coins filled via Jupiter.
+- **Sniper-2**: 0.05 SOL, max 20 open (was 10), max 40 buys/h (was 8), daily loss limit 10 % (was 5 %), traction >= 0.1 SOL (was 0.2), already-pumped cap 3.0x (was 2.5x). Event driven.
+- All three supervised by start_bs.sh + bs_watchdog.sh (restart: `/workspace/trading-desk/start_bs.sh`). Backups *.bak-20261205-extrem. Go-live criteria unchanged; every limit must be tightened again before any live mode.
+
 ## ADDITION 2026-12-05 Blixt + Sniper (Hevar t447u, t453s1931) - continuous PAPER strategies, additive only
 - **Blixt** (blixt.py, momentum hunter) and **Sniper** (sniper.py, pump.fun new-launch sniper) run as long-lived background processes supervised by start_bs.sh + bs_watchdog.sh. Ledgers blixt/ledger.json (3 SOL, 0.1 SOL/buy, max 5 open) and sniper/ledger.json (3 SOL, 0.05 SOL/buy, max 10 open, max 8 buys/h); 5 % daily loss limit each. PAPER ONLY, no keys, no wallets.
 - They reuse the A-3 hard kills read-only (Blixt calls a3_gate.evaluate; Sniper runs its own fast launch checks); A-3's ledger, rules and files are unchanged. Not counted toward the go-live goals, no per-trade pings. Lejon shows them as separate cards. Restart/details: runbook-blixt-sniper.md.
@@ -19,7 +26,7 @@
 Date: 2026-10-26T19:29Z
 Engagement: paper          # research | paper (set by Hevar 2026-10-26 22:35 UTC+1; simulated fills only, no wallet, no keys, no real money)
 Throwaway wallet: not connected (no keys handled; none will be stored)
-Daily loss limit: 5 % on paper for A-3 (3 SOL epoch, 0.1 SOL per buy, max 10 open; set 2026-12-05; tighten again before any live mode; live sizing decided later)
+Daily loss limit: 5 % on paper for A-3 (3 SOL epoch, 0.05 SOL per buy, max 20 open since 2026-12-05 extrem [was 0.1 / 10]; set 2026-12-05; tighten again before any live mode; live sizing decided later)
 Bots created: none (setup step 5 deferred - needs owner decision; skills/agents available in /workspace/pumpgrok)
 Trading Floor: not created (step 6 deferred)
 Skills installed: not installed as bot skills (step 4 deferred); available at /workspace/pumpgrok/skills

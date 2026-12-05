@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-030",
+ "strategy": "Sniper",
+ "mint": "GFasDZ5gU8mXdzP5RMEcSJxH6sHqAwK2E9aqEHsqpump",
+ "symbol": "CRYPTO",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:25:00Z",
+ "entry_stockholm": "2026-12-05 14:25:00",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 486696580949,
+ "tokens_left_raw": 0,
+ "entry_px": 0.00010273341124054332,
+ "peak_px": 0.00010273341124054332,
+ "tp_done": false,
+ "proceeds_sol": 0.033355184,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:25:19Z",
+   "stockholm": "2026-12-05 14:25:19",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 486696580949,
+   "proceeds_sol": 0.033355184,
+   "px": 7.187927851741084e-05,
+   "multiple_vs_entry_px": 0.6997
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:25:19Z",
+  "multiple": 0.6997,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "6o42fy2FcusUWAmBaLNpeMsceTGCj3ZEd25QPcoW4fLE",
+ "creator": "DqeVuNmymZEqzNQmFUvMGAL6xaB49TN7yCmx3h3FpYaK",
+ "name": "Crypto Ruined My Life",
+ "source": "rpc_logs",
+ "why": "delay 7.4s, others 22.76 SOL, dev 11.2 %, top10ex 22.9 %, same-slot None",
+ "fill": {
+  "delay_s": 7.38,
+  "curve_px": 9.831947511443818e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 572190592469290,
+   "vs": 56257478717,
+   "rs": 26257478717
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 9.831947511443818e-05,
+ "exit": {
+  "utc": "2026-12-05T13:25:19Z",
+  "stockholm": "2026-12-05 14:25:19",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.017144816,
+  "realised_pnl_pct": -33.95
+ }
+}

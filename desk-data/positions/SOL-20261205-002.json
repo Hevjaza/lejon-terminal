@@ -71,7 +71,14 @@
   },
   "+60m": {
    "due_utc": "2026-12-05T13:36:28Z",
-   "filled": false
+   "filled": true,
+   "utc": "2026-12-05T13:36:29Z",
+   "multiple": 0.9676,
+   "pct": -3.241,
+   "exit_value_sol": 0.09676876,
+   "price_sol_per_token": 3.5004635944323596e-06,
+   "lag_sec": 1,
+   "late": false
   }
  },
  "marks": [
@@ -122,23 +129,71 @@
     "Pump.fun Amm"
    ],
    "context_slot": 477786449
+  },
+  {
+   "utc": "2026-12-05T13:36:29Z",
+   "exit_value_sol": 0.09676876,
+   "remaining_cost_basis_sol": 0.10001,
+   "unrealised_pnl_sol": -0.00324124,
+   "realised_partial_pnl_sol": 0.0,
+   "trade_total_pnl_sol": -0.00324124,
+   "pct": -3.241,
+   "multiple": 0.9676,
+   "tokens_held_frac": 1.0,
+   "price_sol_per_token": 3.5004635944323596e-06,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 477796165
+  },
+  {
+   "utc": "2026-12-05T14:00:26Z",
+   "exit_value_sol": 0.093303605,
+   "remaining_cost_basis_sol": 0.10001,
+   "unrealised_pnl_sol": -0.006706395,
+   "realised_partial_pnl_sol": 0.0,
+   "trade_total_pnl_sol": -0.006706395,
+   "pct": -6.706,
+   "multiple": 0.9329,
+   "tokens_held_frac": 1.0,
+   "price_sol_per_token": 3.3751168510560333e-06,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 477802892
+  },
+  {
+   "utc": "2026-12-05T14:00:33Z",
+   "exit_value_sol": 0.093303605,
+   "remaining_cost_basis_sol": 0.10001,
+   "unrealised_pnl_sol": -0.006706395,
+   "realised_partial_pnl_sol": 0.0,
+   "trade_total_pnl_sol": -0.006706395,
+   "pct": -6.706,
+   "multiple": 0.9329,
+   "tokens_held_frac": 1.0,
+   "price_sol_per_token": 3.3751168510560333e-06,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 477802923
   }
  ],
  "last_mark": {
-  "utc": "2026-12-05T13:01:50Z",
-  "exit_value_sol": 0.085022003,
+  "utc": "2026-12-05T14:00:33Z",
+  "exit_value_sol": 0.093303605,
   "remaining_cost_basis_sol": 0.10001,
-  "unrealised_pnl_sol": -0.014987997,
+  "unrealised_pnl_sol": -0.006706395,
   "realised_partial_pnl_sol": 0.0,
-  "trade_total_pnl_sol": -0.014987997,
-  "pct": -14.986,
-  "multiple": 0.8501,
+  "trade_total_pnl_sol": -0.006706395,
+  "pct": -6.706,
+  "multiple": 0.9329,
   "tokens_held_frac": 1.0,
-  "price_sol_per_token": 3.0755424191362875e-06,
+  "price_sol_per_token": 3.3751168510560333e-06,
   "route": [
    "Pump.fun Amm"
   ],
-  "context_slot": 477786449
+  "context_slot": 477802923
  },
  "exit": null,
  "notes": "",

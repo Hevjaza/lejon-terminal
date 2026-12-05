@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-013",
+ "strategy": "Sniper",
+ "mint": "83PFftnWB4uyguH3PGwGFHd4qFR6uwtzgmtXkgKKpump",
+ "symbol": "HAC",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:13:17Z",
+ "entry_stockholm": "2026-12-05 14:13:17",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1665934221418,
+ "tokens_left_raw": 0,
+ "entry_px": 3.0013189810964623e-05,
+ "peak_px": 3.0013189810964623e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044505833,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:35:52Z",
+   "stockholm": "2026-12-05 14:35:52",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1665934221418,
+   "proceeds_sol": 0.044505833,
+   "px": 2.7915651783206206e-05,
+   "multiple_vs_entry_px": 0.9301
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:35:52Z",
+  "multiple": 0.9301,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "7RWquUEbJp7H4LjdiHVDFadWXgA8tzpaSKg5cnYn7WAp",
+ "creator": "EDbVwgPHcoi5rHfjRDNnoXTYKCL7AMYRSWWWpS14GsTf",
+ "name": "HOLD AND CALL",
+ "source": "pumpportal",
+ "why": "delay 6.8s, others 0.24 SOL, dev 0.7 %, top10ex 1.5 %, same-slot 0",
+ "fill": {
+  "delay_s": 6.78,
+  "curve_px": 2.8774865581767072e-05,
+  "fee": 0.01,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1057678890332839,
+   "vs": 30434567898,
+   "rs": 434567898
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8774865581767072e-05,
+ "exit": {
+  "utc": "2026-12-05T13:35:52Z",
+  "stockholm": "2026-12-05 14:35:52",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005994167,
+  "realised_pnl_pct": -11.87
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-027",
+ "strategy": "Sniper",
+ "mint": "DqGTZ4Zsoq5jF5K86UATFJtHnvE9D9F2CUast6Khpump",
+ "symbol": "REBUILD",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:24:05Z",
+ "entry_stockholm": "2026-12-05 14:24:05",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1646619696094,
+ "tokens_left_raw": 0,
+ "entry_px": 3.0365238627113852e-05,
+ "peak_px": 3.0365238627113852e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044068286,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:44:06Z",
+   "stockholm": "2026-12-05 14:44:06",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1646619696094,
+   "proceeds_sol": 0.044068286,
+   "px": 2.7968517247047735e-05,
+   "multiple_vs_entry_px": 0.9211
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:44:06Z",
+  "multiple": 0.9211,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "G7UFnX8yehW8V9nMHUui2tRPT6qwoo99FFSFxz2CrCW7",
+ "creator": "4NGFuFeevPqyb9csxXwcWTv1jKHKhGJyjD3PWVp3dvSh",
+ "name": "im not meant to die in here",
+ "source": "rpc_logs",
+ "why": "delay 5.7s, others 0.56 SOL, dev 0.0 %, top10ex 2.0 %, same-slot 1",
+ "fill": {
+  "delay_s": 5.75,
+  "curve_px": 2.9039206605201474e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1052853911770565,
+   "vs": 30574042269,
+   "rs": 574042269
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.9039206605201474e-05,
+ "exit": {
+  "utc": "2026-12-05T13:44:06Z",
+  "stockholm": "2026-12-05 14:44:06",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.006431714,
+  "realised_pnl_pct": -12.74
+ }
+}

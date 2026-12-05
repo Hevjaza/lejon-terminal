@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-017",
+ "strategy": "Sniper",
+ "mint": "ADjTCKvhd6vGnyBZogSLiw4ccxFYXSd1zp87gWF6pump",
+ "symbol": "OVERRIDE",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:17:33Z",
+ "entry_stockholm": "2026-12-05 14:17:33",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1292013368404,
+ "tokens_left_raw": 0,
+ "entry_px": 3.869928997852713e-05,
+ "peak_px": 3.993680378917965e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.04943482,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:37:34Z",
+   "stockholm": "2026-12-05 14:37:34",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1292013368404,
+   "proceeds_sol": 0.04943482,
+   "px": 3.993680378917965e-05,
+   "multiple_vs_entry_px": 1.032
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:37:34Z",
+  "multiple": 1.032,
+  "peak_multiple": 1.032,
+  "migrated": false
+ },
+ "curve": "GvkJNeHAPEnKsa5D8EfRzNJPEp8uHDHapuHeGUdG9c2y",
+ "creator": "FD83PRCEbwcKcbEDQ246nyqqqjm8NbF3jRcLVCaPuoSk",
+ "name": "System Override",
+ "source": "pumpportal",
+ "why": "delay 5.5s, others 3.04 SOL, dev 5.0 %, top10ex 14.0 %, same-slot 1",
+ "fill": {
+  "delay_s": 5.49,
+  "curve_px": 3.701613529071671e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 932534593600780,
+   "vs": 34518826680,
+   "rs": 4518826680
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.701613529071671e-05,
+ "exit": {
+  "utc": "2026-12-05T13:37:34Z",
+  "stockholm": "2026-12-05 14:37:34",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.00106518,
+  "realised_pnl_pct": -2.11
+ }
+}

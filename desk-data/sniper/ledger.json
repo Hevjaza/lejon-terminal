@@ -4,25 +4,41 @@
  "label_sv": "Sniper – köper nya pump.fun-coins inom sekunder (paper)",
  "paper": true,
  "counts_toward_live_goals": false,
- "rules_version": "Sniper-1 2026-12-05 (delay 3-10 s, fee 1 %, slip 3 %, TP +50 % sells half, trail 20 %, SL -25 %, time 20 min, max 8 buys/h)",
+ "rules_version": "Sniper-2 extrem 2026-12-05 (delay 3-10 s, pump.fun fee 1.25 %, slip 3 %, traction >= 0.1 SOL; 0.05 SOL, max 20 open, max 40 buys/h, daily 10 %; TP +50 % sells half, trail 20 %, SL -25 %, time 20 min)",
  "created_utc": "2026-12-05T12:39:14Z",
  "equity_start_sol": 3.0,
  "size_sol": 0.05,
- "max_open": 10,
- "daily_loss_frac": 0.05,
- "realised_pnl_sol": -0.022463069,
- "trades_closed": 4,
+ "max_open": 20,
+ "daily_loss_frac": 0.1,
+ "realised_pnl_sol": -0.312522639,
+ "trades_closed": 34,
  "wins": 0,
- "losses": 4,
- "buys": 8,
+ "losses": 34,
+ "buys": 38,
  "partial_exits": 0,
- "fees_sol": 0.006,
+ "fees_sol": 0.036,
  "day": {
   "date": "2026-12-05",
   "start_equity_sol": 3.0,
-  "realised_sol": -0.022463069,
-  "halted": false
+  "realised_sol": -0.312522639,
+  "halted": true,
+  "halted_utc": "2026-12-05T13:46:29Z"
  },
  "note": "SIMULATED / PAPER only. No wallet, no keys, no real money. Not counted toward go-live.",
- "updated_utc": "2026-12-05T13:01:10Z"
+ "updated_utc": "2026-12-05T13:47:21Z",
+ "limit_changes": [
+  {
+   "utc": "2026-12-05T13:11:21Z",
+   "from": {
+    "size_sol": 0.05,
+    "max_open": 10,
+    "daily_loss_frac": 0.05
+   },
+   "to": {
+    "size_sol": 0.05,
+    "max_open": 20,
+    "daily_loss_frac": 0.1
+   }
+  }
+ ]
 }

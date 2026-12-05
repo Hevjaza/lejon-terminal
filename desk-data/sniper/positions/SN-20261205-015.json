@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-015",
+ "strategy": "Sniper",
+ "mint": "EWpnC12sAe5ijV9Du4E9CrheAbquDK2RqttT9Dpwpump",
+ "symbol": "JOB",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:15:47Z",
+ "entry_stockholm": "2026-12-05 14:15:47",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1674208173649,
+ "tokens_left_raw": 0,
+ "entry_px": 2.986486435018598e-05,
+ "peak_px": 2.986486435018598e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.045067853,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:35:52Z",
+   "stockholm": "2026-12-05 14:35:52",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1674208173649,
+   "proceeds_sol": 0.045067853,
+   "px": 2.8124572572234177e-05,
+   "multiple_vs_entry_px": 0.9417
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:35:52Z",
+  "multiple": 0.9417,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "EkLatXq8UebzbrLtAFfsqL4dARFeMwCYPFV3QUU8vant",
+ "creator": "8jR7PXLJo2vPqxKwTDP3zQWgcmAkn16fPFMqzBmWm8kZ",
+ "name": "DogWifJob",
+ "source": "pumpportal",
+ "why": "delay 8.4s, others 0.26 SOL, dev 0.2 %, top10ex 1.1 %, same-slot 1",
+ "fill": {
+  "delay_s": 8.41,
+  "curve_px": 2.8560298904015997e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1061644500321964,
+   "vs": 30320884259,
+   "rs": 320884259
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8560298904015997e-05,
+ "exit": {
+  "utc": "2026-12-05T13:35:52Z",
+  "stockholm": "2026-12-05 14:35:52",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005432147,
+  "realised_pnl_pct": -10.76
+ }
+}

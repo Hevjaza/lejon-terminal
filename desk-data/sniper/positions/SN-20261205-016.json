@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-016",
+ "strategy": "Sniper",
+ "mint": "NKU4PJtZ3EeyJCyPkabgyC8DF1XsH9WPqMXh3UVpump",
+ "symbol": "FORK",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:15:57Z",
+ "entry_stockholm": "2026-12-05 14:15:57",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1385266420147,
+ "tokens_left_raw": 0,
+ "entry_px": 3.6094139923419324e-05,
+ "peak_px": 4.249377492450999e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.037577356,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:35:58Z",
+   "stockholm": "2026-12-05 14:35:58",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1385266420147,
+   "proceeds_sol": 0.037577356,
+   "px": 2.8403397536110288e-05,
+   "multiple_vs_entry_px": 0.7869
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:35:58Z",
+  "multiple": 0.7869,
+  "peak_multiple": 1.1773,
+  "migrated": false
+ },
+ "curve": "7QpuTCfGktE7KrdAoRmUW99oLSjVWJBAp7TF6cNY1X84",
+ "creator": "Fd83WhUMXx6A7A89dW8BXFiuhxibxHhp8rmr9vt92zmD",
+ "name": "i support the fork",
+ "source": "pumpportal",
+ "why": "delay 6.2s, others 2.99 SOL, dev 1.2 %, top10ex 10.7 %, same-slot 2",
+ "fill": {
+  "delay_s": 6.16,
+  "curve_px": 3.452254166439844e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 965626347592414,
+   "vs": 33335875817,
+   "rs": 3335875817
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.452254166439844e-05,
+ "exit": {
+  "utc": "2026-12-05T13:35:58Z",
+  "stockholm": "2026-12-05 14:35:58",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.012922644,
+  "realised_pnl_pct": -25.59
+ }
+}

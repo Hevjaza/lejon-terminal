@@ -3,19 +3,38 @@
  "epoch": "A-3",
  "strategy_label": "A-3 (l\u00f6s)",
  "rules_version": "A-3 (l\u00f6s) 2026-12-05 (TP0 +40 % sells 30 % then BE stop; TP1 +100 % sells 50 %; TP2 +1000 % sells rest; SL -30 %; time stop 6 h / 24 h after TP1)",
- "size_sol": 0.1,
- "max_open": 10,
+ "size_sol": 0.05,
+ "max_open": 20,
  "daily_loss_frac": 0.05,
  "equity_start_sol": 3.0,
- "realised_pnl_sol": 0.0,
- "daily": {},
- "loss_streak": 0,
+ "realised_pnl_sol": -0.032941505,
+ "daily": {
+  "2026-12-05": {
+   "realised_pnl_sol": -0.032941505,
+   "trades_closed": 1
+  }
+ },
+ "loss_streak": 1,
  "pause_until_utc": null,
  "halted_dates": [],
- "trades_closed": 0,
+ "trades_closed": 1,
  "wins": 0,
- "losses": 0,
+ "losses": 1,
  "created_utc": "2026-12-05T12:20:41Z",
- "updated_utc": "2026-12-05T13:01:47Z",
- "note": "A-3 (l\u00f6s) epoch started 2026-12-05 (Hevar t445s1894; sizing for a later 2-3 SOL live budget, live sizing decided later). PAPER only. Old A epoch: positions/archive-A1-20261205/."
+ "updated_utc": "2026-12-05T14:00:32Z",
+ "note": "A-3 (l\u00f6s) epoch started 2026-12-05 (Hevar t445s1894; sizing for a later 2-3 SOL live budget, live sizing decided later). PAPER only. Old A epoch: positions/archive-A1-20261205/.",
+ "limit_changes": [
+  {
+   "utc": "2026-12-05T13:15:00Z",
+   "by": "Hevar t465u 'g\u00f6r botten vara extrem aktiv' (PAPER)",
+   "from": {
+    "size_sol": 0.1,
+    "max_open": 10
+   },
+   "to": {
+    "size_sol": 0.05,
+    "max_open": 20
+   }
+  }
+ ]
 }

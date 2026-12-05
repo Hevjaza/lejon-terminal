@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-032",
+ "strategy": "Sniper",
+ "mint": "62yWP9jhaSd5Jyp9udrCaUEJTYhWFFRCkBmPuHb5bav7",
+ "symbol": "BLACKROCK",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:26:18Z",
+ "entry_stockholm": "2026-12-05 14:26:18",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1580762158621,
+ "tokens_left_raw": 0,
+ "entry_px": 3.1630311826048646e-05,
+ "peak_px": 3.5120446282844585e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042208263,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:46:19Z",
+   "stockholm": "2026-12-05 14:46:19",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1580762158621,
+   "proceeds_sol": 0.042208263,
+   "px": 2.7917864401122434e-05,
+   "multiple_vs_entry_px": 0.8826
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:46:19Z",
+  "multiple": 0.8826,
+  "peak_multiple": 1.1103,
+  "migrated": false
+ },
+ "curve": "9bhsYm5akrt8ztafETngJR3Wk9V1vAaY7C78EPwMKgDq",
+ "creator": "5x5QDyaf9KBthWV4F2Pdm9CkFAjDT6utXMYmV6WSTMPt",
+ "name": "Blackrock",
+ "source": "rpc_logs",
+ "why": "delay 8.6s, others 1.20 SOL, dev 0.0 %, top10ex 4.1 %, same-slot 1",
+ "fill": {
+  "delay_s": 8.58,
+  "curve_px": 3.0250020888577336e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1031567494942896,
+   "vs": 31204938270,
+   "rs": 1204938270
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.0250020888577336e-05,
+ "exit": {
+  "utc": "2026-12-05T13:46:19Z",
+  "stockholm": "2026-12-05 14:46:19",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.008291737,
+  "realised_pnl_pct": -16.42
+ }
+}

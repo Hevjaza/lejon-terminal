@@ -1,0 +1,44 @@
+{
+ "ticket": "SN-20261205-036",
+ "strategy": "Sniper",
+ "mint": "EQgJMHXr3jGuQBXG2hiSV5yC6zZ7ndy7vBpVJoa1pump",
+ "symbol": "P=USSY",
+ "status": "OPEN",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:45:11Z",
+ "entry_stockholm": "2026-12-05 14:45:11",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1693210661828,
+ "tokens_left_raw": 1693210661828,
+ "entry_px": 2.952969829874548e-05,
+ "peak_px": 2.952969829874548e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0,
+ "legs": [],
+ "last_mark": {
+  "utc": "2026-12-05T14:01:32Z",
+  "multiple": 0.9454,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "3YWimHccsSXrXE2KY7BSmDRHbeWGu8moHwkt4fE818cg",
+ "creator": "AP8YZhu9rGrGWzdfSqFDjaE7ktrnHZKK9XDH2cJgMGQt",
+ "name": "p=ussy",
+ "source": "pumpportal",
+ "why": "delay 3.2s, others 0.15 SOL, dev 0.0 %, top10ex 0.5 %, same-slot 0",
+ "fill": {
+  "delay_s": 3.24,
+  "curve_px": 2.8239513645892802e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1067657319883945,
+   "vs": 30150123454,
+   "rs": 150123454
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8239513645892802e-05
+}

@@ -1612,14 +1612,14 @@ def _bs_card(kind: str, title: str, sub: str, stt: dict, start_txt: str, max_ope
     )
 
 
-_bs_card("blixt", "Blixt", "jagar raketer", stats_blixt, "start 3 SOL", 5,
-         "Blixt kollar marknaden var 15:e sekund och köper (på låtsas) när en coin plötsligt rusar: minst +25 % på 5 minuter, "
-         "3 gånger mer handel än vanligt, minst 10 000 $ likviditet och fler köpare. Samma hårda bluffskydd som A-3. "
-         "0,1 SOL per köp, max 5 öppna. Stopp −15 %, säljer halva på +30 %, följande stopp 18 % under toppen, säljer allt efter 50 min. "
+_bs_card("blixt", "Blixt", "jagar raketer", stats_blixt, "start 3 SOL", 20,
+         "Blixt kollar marknaden var 15:e sekund och köper (på låtsas) när en coin plötsligt rusar: minst +15 % på 5 minuter, "
+         "2 gånger mer handel än vanligt, minst 8 000 $ likviditet och fler köpare. Samma hårda bluffskydd som A-3. "
+         "0,05 SOL per köp, max 20 öppna, dagsstopp 10 %. Stopp −15 %, säljer halva på +30 %, följande stopp 18 % under toppen, säljer allt efter 50 min. "
          "Räknas inte i \"Mål innan live\" och skickar inga notiser per affär. Bara låtsaspengar.")
-_bs_card("sniper", "Sniper", "köper nya coins", stats_sniper, "start 3 SOL", 10,
+_bs_card("sniper", "Sniper", "köper nya coins", stats_sniper, "start 3 SOL", 20,
          "Sniper lyssnar på varje ny coin på pump.fun och köper (på låtsas) 3–10 sekunder efter skapandet, om skaparen inte är en "
-         "fabrik eller tidigare bluffare och coinen inte är bundlad. 0,05 SOL per köp, max 10 öppna och max 8 köp i timmen. "
+         "fabrik eller tidigare bluffare och coinen inte är bundlad. 0,05 SOL per köp, max 20 öppna och max 40 köp i timmen, dagsstopp 10 %. "
          "Säljer halva på +50 %, följande stopp 20 % på resten, stopp −25 %, säljer allt efter 20 min. Ingen säljväg = total förlust. "
          "Räknas inte i \"Mål innan live\". Bara låtsaspengar.")
 

@@ -1,0 +1,44 @@
+{
+ "ticket": "SN-20261205-037",
+ "strategy": "Sniper",
+ "mint": "4ZdQa3Kak4An7DrxkqWbYcZmYhkhFmF5CvMsVV6Qpump",
+ "symbol": "COUGAR ",
+ "status": "OPEN",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:45:34Z",
+ "entry_stockholm": "2026-12-05 14:45:34",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1683498606770,
+ "tokens_left_raw": 1683498606770,
+ "entry_px": 2.9700054279184212e-05,
+ "peak_px": 2.9700054279184212e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0,
+ "legs": [],
+ "last_mark": {
+  "utc": "2026-12-05T14:01:32Z",
+  "multiple": 0.9514,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "1VSor8BevHyPXNBPeec17WFUMTxK9icBejY1AjZFHz4",
+ "creator": "41rM8LXCqw3NcPxbCrrBZMTxM5Zd8jYH1SnezRunSZva",
+ "name": "Cougar ",
+ "source": "pumpportal",
+ "why": "delay 9.6s, others 0.15 SOL, dev 0.3 %, top10ex 0.8 %, same-slot 0",
+ "fill": {
+  "delay_s": 9.64,
+  "curve_px": 2.840256006726466e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1064588437182804,
+   "vs": 30237037034,
+   "rs": 237037034
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.840256006726466e-05
+}

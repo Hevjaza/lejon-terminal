@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-023",
+ "strategy": "Sniper",
+ "mint": "CJ3JwJpKnayfmkuyBoA1tyYTNkyf9NCRTURrXSCCpump",
+ "symbol": "Dogecoin",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:21:57Z",
+ "entry_stockholm": "2026-12-05 14:21:57",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 9449499213435,
+ "tokens_left_raw": 0,
+ "entry_px": 5.291285693628248e-06,
+ "peak_px": 5.3399325247131485e-06,
+ "tp_done": false,
+ "proceeds_sol": 0.035759687,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:35:52Z",
+   "stockholm": "2026-12-05 14:35:52",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 9449499213435,
+   "proceeds_sol": 0.035759687,
+   "px": 3.965081101814731e-06,
+   "multiple_vs_entry_px": 0.7494
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:35:52Z",
+  "multiple": 0.7494,
+  "peak_multiple": 1.0092,
+  "migrated": false
+ },
+ "curve": "5QavNwB8uewGLts9ER3qfBamJy9rRz4EPttf898Ybgf2",
+ "creator": "FvcsG5uYHsGszUsmoWeEumiMXpB7jJ9EEUAGB72XktSi",
+ "name": "Dogecoin",
+ "source": "rpc_logs",
+ "why": "delay 10.0s, others 0.51 SOL, dev 4.5 %, top10ex 10.2 %, same-slot None",
+ "fill": {
+  "delay_s": 9.96,
+  "curve_px": 5.016856358495196e-06,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 958106717538503,
+   "vs": 4806683778,
+   "rs": 514683778
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.016856358495196e-06,
+ "exit": {
+  "utc": "2026-12-05T13:35:52Z",
+  "stockholm": "2026-12-05 14:35:52",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.014740313,
+  "realised_pnl_pct": -29.19
+ }
+}

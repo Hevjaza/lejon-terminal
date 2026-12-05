@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-033",
+ "strategy": "Sniper",
+ "mint": "81XPGXrkXmuhBC6ZZsb4dhUs3xxUS9o8Q7w3e6vTpump",
+ "symbol": "CAPYMANGO",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:27:19Z",
+ "entry_stockholm": "2026-12-05 14:27:19",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1678017575180,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9797065739693775e-05,
+ "peak_px": 2.9797065739693775e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.045043747,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:47:21Z",
+   "stockholm": "2026-12-05 14:47:21",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1678017575180,
+   "proceeds_sol": 0.045043747,
+   "px": 2.8045880189163386e-05,
+   "multiple_vs_entry_px": 0.9412
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:47:21Z",
+  "multiple": 0.9412,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "B2fvY8Vb1ZJDrhy57UriBBPsNLjjrNZFRYuTtDYGHUT9",
+ "creator": "fF597ni6qaMXunkowLpBSsQdRCLp4ZPSj5JpNr7pE5m",
+ "name": "Capy Mango",
+ "source": "rpc_logs",
+ "why": "delay 5.5s, others 0.22 SOL, dev 0.2 %, top10ex 1.0 %, same-slot 0",
+ "fill": {
+  "delay_s": 5.48,
+  "curve_px": 2.849540917376438e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1062852600793134,
+   "vs": 30286419751,
+   "rs": 286419751
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.849540917376438e-05,
+ "exit": {
+  "utc": "2026-12-05T13:47:21Z",
+  "stockholm": "2026-12-05 14:47:21",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005456253,
+  "realised_pnl_pct": -10.8
+ }
+}

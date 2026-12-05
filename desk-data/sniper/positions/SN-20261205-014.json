@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-014",
+ "strategy": "Sniper",
+ "mint": "DfCfjKhjpHywLjS153jHvXuZT9VSKyqC3N8vHJMCpump",
+ "symbol": "SINU",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:14:12Z",
+ "entry_stockholm": "2026-12-05 14:14:12",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1315442398991,
+ "tokens_left_raw": 0,
+ "entry_px": 3.801002616180847e-05,
+ "peak_px": 3.828382073843262e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.03988094,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:35:52Z",
+   "stockholm": "2026-12-05 14:35:52",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1315442398991,
+   "proceeds_sol": 0.03988094,
+   "px": 3.172060085060619e-05,
+   "multiple_vs_entry_px": 0.8345
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:35:52Z",
+  "multiple": 0.8345,
+  "peak_multiple": 1.0072,
+  "migrated": false
+ },
+ "curve": "FL9rRhvG7aF8v7T4xEEysHC5e46YirEg9A1ejcPFAma7",
+ "creator": "6SovSusxoTATStfLNfPGpMs5CQNBy4XpNAhVjZvRiTNe",
+ "name": "Satoshi Inu",
+ "source": "pumpportal",
+ "why": "delay 7.5s, others 2.23 SOL, dev 6.6 %, top10ex 13.2 %, same-slot None",
+ "fill": {
+  "delay_s": 7.49,
+  "curve_px": 3.6356380683235825e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 940957844650757,
+   "vs": 34209821607,
+   "rs": 4209821607
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.6356380683235825e-05,
+ "exit": {
+  "utc": "2026-12-05T13:35:52Z",
+  "stockholm": "2026-12-05 14:35:52",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.01061906,
+  "realised_pnl_pct": -21.03
+ }
+}

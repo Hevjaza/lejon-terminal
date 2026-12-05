@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-025",
+ "strategy": "Sniper",
+ "mint": "28VfkkGgw7rYMjuSAJJJmVBxAak3Eb7N9H1UKrGjpump",
+ "symbol": "bottom",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:23:25Z",
+ "entry_stockholm": "2026-12-05 14:23:25",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1072386966019,
+ "tokens_left_raw": 0,
+ "entry_px": 4.66249605640154e-05,
+ "peak_px": 5.762133134724404e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.035576039,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:26:23Z",
+   "stockholm": "2026-12-05 14:26:23",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1072386966019,
+   "proceeds_sol": 0.035576039,
+   "px": 3.4761950421868724e-05,
+   "multiple_vs_entry_px": 0.7456
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:26:23Z",
+  "multiple": 0.7456,
+  "peak_multiple": 1.2358,
+  "migrated": false
+ },
+ "curve": "FLMJTSXPdTH3nj2BTQjd8zZpmQh69Lgi15DjAG7GAN7F",
+ "creator": "2epmJVAowggnfwh739uh5ME9xvsWwL6HRkowscRZ45xq",
+ "name": "rock bottom",
+ "source": "rpc_logs",
+ "why": "delay 6.2s, others 5.92 SOL, dev 6.6 %, top10ex 23.0 %, same-slot None",
+ "fill": {
+  "delay_s": 6.22,
+  "curve_px": 4.460276384593111e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 849531727224044,
+   "vs": 37891463009,
+   "rs": 7891463009
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.460276384593111e-05,
+ "exit": {
+  "utc": "2026-12-05T13:26:23Z",
+  "stockholm": "2026-12-05 14:26:23",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.014923961,
+  "realised_pnl_pct": -29.55
+ }
+}

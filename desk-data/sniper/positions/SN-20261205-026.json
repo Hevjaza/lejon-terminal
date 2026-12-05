@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-026",
+ "strategy": "Sniper",
+ "mint": "AsJ3nQFBsoTJds8ZvbC58JpzWFDCLh7w9Lu9PVohpump",
+ "symbol": "BTCTO",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:23:44Z",
+ "entry_stockholm": "2026-12-05 14:23:44",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1674389554095,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9861629199559104e-05,
+ "peak_px": 2.9861629199559104e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044736877,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:43:48Z",
+   "stockholm": "2026-12-05 14:43:48",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1674389554095,
+   "proceeds_sol": 0.044736877,
+   "px": 2.791726880460746e-05,
+   "multiple_vs_entry_px": 0.9349
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:43:48Z",
+  "multiple": 0.9349,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "CRknZYanugsSeoXWuQ4SiLifph2XcwKtNQcU2K3tn6x3",
+ "creator": "56ggZjAQZUuVd5t3fiqP2R6iXZXgHBYoAA8incCvtu9m",
+ "name": "BITCOIN CTO FROM 2 YEARS AGO",
+ "source": "rpc_logs",
+ "why": "delay 9.8s, others 0.32 SOL, dev 0.0 %, top10ex 1.1 %, same-slot 2",
+ "fill": {
+  "delay_s": 9.83,
+  "curve_px": 2.855720255523982e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1061702053636093,
+   "vs": 30319240599,
+   "rs": 319240599
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.855720255523982e-05,
+ "exit": {
+  "utc": "2026-12-05T13:43:48Z",
+  "stockholm": "2026-12-05 14:43:48",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005763123,
+  "realised_pnl_pct": -11.41
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-018",
+ "strategy": "Sniper",
+ "mint": "6HFcpzzvsmb1kXtBqrVFnDYLKMv9qgDfGX8hEzNEpump",
+ "symbol": "DUMPMAS",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:18:07Z",
+ "entry_stockholm": "2026-12-05 14:18:07",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1419441574791,
+ "tokens_left_raw": 0,
+ "entry_px": 3.522512013737659e-05,
+ "peak_px": 3.522512013737659e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.039523086,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:38:08Z",
+   "stockholm": "2026-12-05 14:38:08",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1419441574791,
+   "proceeds_sol": 0.039523086,
+   "px": 2.9135996011409008e-05,
+   "multiple_vs_entry_px": 0.8271
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:38:08Z",
+  "multiple": 0.8271,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "8Gx1xjNKq6dBVT1JbkFWy7c5f6TsLL8uMDVM5xpNVYYK",
+ "creator": "5cXgUBdn9ALENAcqurLmmuqDWZq9CLkj7L3hmkACgvk9",
+ "name": "Christmas Dump",
+ "source": "pumpportal",
+ "why": "delay 5.7s, others 2.93 SOL, dev 0.0 %, top10ex 9.5 %, same-slot None",
+ "fill": {
+  "delay_s": 5.69,
+  "curve_px": 3.369074909212269e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 977473865925405,
+   "vs": 32931826761,
+   "rs": 2931826761
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.369074909212269e-05,
+ "exit": {
+  "utc": "2026-12-05T13:38:08Z",
+  "stockholm": "2026-12-05 14:38:08",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.010976914,
+  "realised_pnl_pct": -21.74
+ }
+}

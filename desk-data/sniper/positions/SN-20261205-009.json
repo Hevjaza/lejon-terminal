@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-009",
+ "strategy": "Sniper",
+ "mint": "3KELztDr1uuS5ixkoiD3nxgDvc2LHrZ1CrjdEFEvpump",
+ "symbol": "FC",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:11:54Z",
+ "entry_stockholm": "2026-12-05 14:11:54",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 989457740771,
+ "tokens_left_raw": 0,
+ "entry_px": 5.0532729130037695e-05,
+ "peak_px": 5.7763349962096895e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.035352304,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:12:35Z",
+   "stockholm": "2026-12-05 14:12:35",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 989457740771,
+   "proceeds_sol": 0.035352304,
+   "px": 3.7347243029850456e-05,
+   "multiple_vs_entry_px": 0.7391
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:12:35Z",
+  "multiple": 0.7391,
+  "peak_multiple": 1.1431,
+  "migrated": false
+ },
+ "curve": "BFESnepY8ZH7t8yd3qq3FKvrV2UEPUrPx68Co5WHP6Zc",
+ "creator": "2yKfTk6X6ToaTpiJ5k2AKE86FVKMms4ZchFr5euKvR6q",
+ "name": "Fuck Crypto",
+ "source": "pumpportal",
+ "why": "delay 5.5s, others 7.10 SOL, dev 7.9 %, top10ex 25.8 %, same-slot None",
+ "fill": {
+  "delay_s": 5.49,
+  "curve_px": 4.84658414895466e-05,
+  "fee": 0.01,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 814971853125035,
+   "vs": 39498296652,
+   "rs": 9498296652
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.84658414895466e-05,
+ "exit": {
+  "utc": "2026-12-05T13:12:35Z",
+  "stockholm": "2026-12-05 14:12:35",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.015147696,
+  "realised_pnl_pct": -30.0
+ }
+}

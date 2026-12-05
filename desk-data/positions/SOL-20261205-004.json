@@ -1,0 +1,93 @@
+{
+ "ticket": "SOL-20261205-004",
+ "mint": "Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump",
+ "status": "OPEN",
+ "label": "SIMULATED (Jupiter quote, desk-side)",
+ "caveat": "optimistic: ignores bots/MEV, failed or delayed txs and quote drift; no real transaction",
+ "approved_method": "desk-side simulated fill approved by Hevar t22u (2026-10-28); repo paper path unavailable, repo untouched",
+ "risk_basis": "research/RISK-SOL-20261205-004.md",
+ "risk_verdict": "CLEAR",
+ "conditions_met_flag": false,
+ "entry_utc": "2026-12-05T14:01:20Z",
+ "entry_stockholm": "2026-12-05 15:01:20",
+ "size_sol": 0.05,
+ "entry_fee_sol": 1e-05,
+ "cost_sol": 0.05001,
+ "tokens_raw": 59101589552,
+ "tokens_ui": 59101.589552,
+ "decimals": 6,
+ "entry_price_sol_per_token": 8.461701348319771e-07,
+ "stop_loss_frac": -0.3,
+ "stop_loss_price_sol_per_token": 5.923190943823839e-07,
+ "stop_loss_value_sol": 0.035007,
+ "tokens_raw_initial": 59101589552,
+ "tokens_ui_initial": 59101.589552,
+ "max_loss_check": {
+  "loss_at_stop_sol": 0.01502,
+  "limit_sol": 0.15,
+  "ok": true,
+  "note": "a gap through the stop between marks can lose more; checked again on exit"
+ },
+ "entry_quote": {
+  "quote_utc": "2026-12-05T14:01:20Z",
+  "context_slot": 477803138,
+  "route": [
+   "Pump.fun Amm"
+  ],
+  "in_lamports": 50000000,
+  "out_tokens_raw": 59101589552,
+  "decimals": 6,
+  "decimals_source": "rpc",
+  "min_out_tokens_raw_at_tolerance": 57328541866,
+  "slippage_tolerance_bps": 300,
+  "measured_slippage_pct": 0.0387,
+  "jupiter_priceImpactPct_raw": "0.039088029187247908787444256",
+  "ref_quote_in_lamports": 1000000,
+  "ref_quote_out_raw": 1182489765,
+  "swap_usd_value": "2.759176568228240"
+ },
+ "checkpoints": {
+  "+5m": {
+   "due_utc": "2026-12-05T14:06:20Z",
+   "filled": false
+  },
+  "+15m": {
+   "due_utc": "2026-12-05T14:16:20Z",
+   "filled": false
+  },
+  "+60m": {
+   "due_utc": "2026-12-05T15:01:20Z",
+   "filled": false
+  }
+ },
+ "marks": [],
+ "last_mark": null,
+ "exit": null,
+ "notes": "",
+ "rules_version": "A-3 (l\u00f6s) 2026-12-05 (TP0 +40 % sells 30 % then BE stop; TP1 +100 % sells 50 %; TP2 +1000 % sells rest; SL -30 %; time stop 6 h / 24 h after TP1)",
+ "take_profit_plan": "A-3: TP0 +40 % sells 30 % then break-even stop; TP1 +100 % sells 50 % of the original; TP2 +1000 % sells the rest; time stop 6 h without TP1 (24 h after TP1)",
+ "tp0_pct": 40,
+ "tp0_sell_frac": 0.3,
+ "tp0_price_sol_per_token": 1.1846381887647677e-06,
+ "tp0_done": false,
+ "stop_loss_after_tp0_frac": 0.0,
+ "time_stop_h": 6.0,
+ "time_stop_after_tp1_h": 24.0,
+ "tp1_pct": 100,
+ "tp1_sell_frac": 0.5,
+ "tp1_price_sol_per_token": 1.6923402696639541e-06,
+ "tp1_value_full_holding_sol": 0.10002,
+ "tp1_expected_proceeds_sol": 0.05001,
+ "tp2_pct": 1000,
+ "tp2_sell_frac": 1.0,
+ "tp2_price_sol_per_token": 9.307871483151747e-06,
+ "tp2_expected_proceeds_sol": 0.110022,
+ "stop_loss_after_tp1_frac": 0.0,
+ "stop_loss_after_tp1_price_sol_per_token": 8.461701348319771e-07,
+ "tp1_done": false,
+ "tp2_done": false,
+ "stake_recovered": false,
+ "partial_exits": [],
+ "realised_partial_pnl_sol": 0.0,
+ "proceeds_so_far_sol": 0.0
+}

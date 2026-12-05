@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-019",
+ "strategy": "Sniper",
+ "mint": "EdAtzSpxfe66ok26BK35Sa8iQBv7Gse5JNLoWdvvpump",
+ "symbol": "DEAD",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:18:17Z",
+ "entry_stockholm": "2026-12-05 14:18:17",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1521373695574,
+ "tokens_left_raw": 0,
+ "entry_px": 3.286503516227515e-05,
+ "peak_px": 3.286503516227515e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.040606006,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:38:17Z",
+   "stockholm": "2026-12-05 14:38:17",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1521373695574,
+   "proceeds_sol": 0.040606006,
+   "px": 2.7919407419344418e-05,
+   "multiple_vs_entry_px": 0.8495
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:38:17Z",
+  "multiple": 0.8495,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "3xExc2dzXhtPr7jE7NEqYmLkZ2QzY9o4QnGh1jRRd5xi",
+ "creator": "BCyNgSB1njYWrjHubBc56UXqDqzc4ixk8UHPhGbTQ5aQ",
+ "name": "Deadcoin",
+ "source": "pumpportal",
+ "why": "delay 9.0s, others 1.79 SOL, dev 0.1 %, top10ex 6.1 %, same-slot None",
+ "fill": {
+  "delay_s": 9.0,
+  "curve_px": 3.143180550365544e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1011989075279202,
+   "vs": 31808643786,
+   "rs": 1808643786
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.143180550365544e-05,
+ "exit": {
+  "utc": "2026-12-05T13:38:17Z",
+  "stockholm": "2026-12-05 14:38:17",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.009893994,
+  "realised_pnl_pct": -19.59
+ }
+}

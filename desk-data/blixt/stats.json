@@ -1,115 +1,154 @@
 {
  "strategy": "Blixt",
  "paper": true,
- "started_utc": "2026-12-05T12:55:56Z",
- "pid": 678586,
+ "started_utc": "2026-12-05T13:35:57Z",
+ "pid": 709969,
  "lifetime": {
-  "watch_added": 1101,
-  "pairs_refreshed": 9031,
-  "near_miss": 224,
-  "candidates": 20,
-  "gated": 11,
-  "kills": 8,
-  "kills_cached": 9
+  "watch_added": 2502,
+  "pairs_refreshed": 73455,
+  "near_miss": 2130,
+  "candidates": 88,
+  "gated": 76,
+  "kills": 71,
+  "kills_cached": 12,
+  "gate_pass": 1,
+  "buys": 1,
+  "partials": 1,
+  "exits": 1
  },
  "session": {
-  "watch_added": 319,
-  "pairs_refreshed": 5559,
-  "candidates": 4,
-  "kills_cached": 2,
-  "gated": 2,
-  "near_miss": 146,
-  "kills": 2
+  "watch_added": 633,
+  "pairs_refreshed": 24541,
+  "near_miss": 827,
+  "candidates": 34,
+  "gated": 33,
+  "kills": 31,
+  "kills_cached": 1,
+  "gate_pass": 1,
+  "buys": 1,
+  "partials": 1,
+  "exits": 1
  },
  "kills_by_reason": {
-  "launch factory": 1,
-  "deployer has # prior launches now dead": 1,
-  "LP measurably removable/unlocked": 1
+  "Rule #": 2,
+  "extreme launch bundle": 2,
+  "LP measurably removable/unlocked": 28,
+  "top-# ex-pool # % > # %": 2,
+  "launch factory": 2,
+  "deployer has # prior launches now dead": 2,
+  "desk notes show hidden/pass-through/sybil/factory/honeypot e": 1
  },
- "skips_by_reason": {},
+ "skips_by_reason": {
+  "cooldown per mint": 38
+ },
  "sources": {
   "ds_boost_latest": {
-   "ok": 7,
+   "ok": 20,
    "err": 0,
-   "last_ok": "2026-12-05T13:01:56Z",
-   "note": "15 solana tokens"
+   "last_ok": "2026-12-05T14:01:21Z",
+   "note": "14 solana tokens"
   },
   "ds_boost_top": {
-   "ok": 7,
+   "ok": 20,
    "err": 0,
-   "last_ok": "2026-12-05T13:01:56Z",
-   "note": "15 solana tokens"
+   "last_ok": "2026-12-05T14:01:22Z",
+   "note": "14 solana tokens"
   },
   "ds_profiles": {
-   "ok": 7,
+   "ok": 20,
    "err": 0,
-   "last_ok": "2026-12-05T13:01:56Z",
-   "note": "27 solana tokens"
+   "last_ok": "2026-12-05T14:01:22Z",
+   "note": "26 solana tokens"
   },
   "ds_search": {
-   "ok": 7,
+   "ok": 20,
    "err": 0,
-   "last_ok": "2026-12-05T13:02:11Z",
-   "note": "q=pump 18 pairs"
+   "last_ok": "2026-12-05T14:01:22Z",
+   "note": "q=SOL 15 pairs"
   },
   "gt_trending": {
-   "ok": 14,
+   "ok": 42,
    "err": 0,
-   "last_ok": "2026-12-05T13:01:58Z",
+   "last_ok": "2026-12-05T14:01:24Z",
    "note": "20 pools"
   },
   "gt_new": {
-   "ok": 14,
+   "ok": 42,
    "err": 0,
-   "last_ok": "2026-12-05T13:02:03Z",
+   "last_ok": "2026-12-05T14:01:29Z",
    "note": "20 pools"
   },
   "ds_tokens": {
-   "ok": 196,
+   "ok": 869,
    "err": 0,
-   "last_ok": "2026-12-05T13:02:28Z"
+   "last_ok": "2026-12-05T14:01:33Z"
+  },
+  "jup_price": {
+   "ok": 10,
+   "err": 0,
+   "last_ok": "2026-12-05T13:43:16Z"
   }
  },
  "last_events": [
-  "2026-12-05 14:01:28 KILL ACR LP measurably removable/unlocked (RugCheck lpLockedPct 4.0367718732359663e-10; PumpSwap LP mint HM3EkLzb.. supply 250199",
-  "2026-12-05 14:01:05 kandidat ACR 5m +34 %",
-  "2026-12-05 13:58:42 KILL 988 launch factory (factory_check KILL): 6kkjU6JU.. KILL (3 mints, max 3/7d); 2m6fY8cf.. AVOID (0 mints, max 0/7d); deployer",
-  "2026-12-05 13:56:04 kandidat 988 5m +96 %"
+  "2026-12-05 15:01:33 kandidat QUANTONK 5m +211 %",
+  "2026-12-05 15:00:40 KILL Hustamp LP measurably removable/unlocked (RugCheck lpLockedPct 6.221695453336305e-07; PumpSwap LP mint HvCp2UgY.. supply 7356515",
+  "2026-12-05 15:00:32 kandidat Hustamp 5m +31 %",
+  "2026-12-05 15:00:32 KILL Fluffball LP measurably removable/unlocked (RugCheck lpLockedPct 0; lpLockedPct 0)",
+  "2026-12-05 15:00:32 KILL Christmas LP measurably removable/unlocked (RugCheck lpLockedPct 7.141778489984105e-10; PumpSwap LP mint 86d98sz8.. supply 1414213",
+  "2026-12-05 15:00:20 kandidat Fluffball 5m +52 %",
+  "2026-12-05 15:00:20 kandidat Christmas 5m +17 %",
+  "2026-12-05 14:53:16 KILL CATE LP measurably removable/unlocked (RugCheck lpLockedPct 1.1292143286372877e-09; PumpSwap LP mint 2Zmd7q9Q.. supply 894427",
+  "2026-12-05 14:53:08 kandidat CATE 5m +26 %",
+  "2026-12-05 14:52:16 KILL OPCAT LP measurably removable/unlocked (RugCheck lpLockedPct 0; lpLockedPct 0)",
+  "2026-12-05 14:52:16 KILL QRL LP measurably removable/unlocked (RugCheck lpLockedPct 7.141957041141989e-10; PumpSwap LP mint F35NwC7S.. supply 1414178",
+  "2026-12-05 14:52:08 kandidat OPCAT 5m +39 %",
+  "2026-12-05 14:52:08 kandidat QRL 5m +17 %",
+  "2026-12-05 14:51:16 KILL Cuck LP measurably removable/unlocked (RugCheck lpLockedPct 0; lpLockedPct 0)",
+  "2026-12-05 14:51:08 kandidat Cuck 5m +29 %"
  ],
- "rules_version": "Blixt-1 2026-12-05 (m5 >= +25 %, vol5 >= 3x prior 30-min avg, liq >= 10k, buys rising; A-3 hard kills; SL -15 %, TP +30 % sells 50 %, trail 18 %, time 50 min)",
+ "rules_version": "Blixt-2 extrem 2026-12-05 (m5 >= +15 %, vol5 >= 2x prior 30-min avg, liq >= 8k, buys5 >= 10 rising 1.2x; A-3 hard kills; 0.05 SOL, max 20 open, daily 10 %; SL -15 %, TP +30 % sells 50 %, trail 18 %, time 50 min)",
  "thresholds": {
-  "price_up_5m_pct": 25.0,
-  "vol5_vs_prior30_avg_x": 3.0,
-  "vol5_min_usd": 3000.0,
-  "liq_min_usd": 10000.0,
-  "buys5_min": 20,
-  "buys_rising_x": 1.5,
+  "price_up_5m_pct": 15.0,
+  "vol5_vs_prior30_avg_x": 2.0,
+  "vol5_min_usd": 2000.0,
+  "liq_min_usd": 8000.0,
+  "buys5_min": 10,
+  "buys_rising_x": 1.2,
   "stop_pct": -15.0,
   "tp_pct": 30.0,
   "tp_sell_frac": 0.5,
   "trail_pct": 18.0,
   "time_stop_min": 50,
-  "size_sol": 0.1,
-  "max_open": 5,
-  "daily_loss_pct": 5.0
+  "size_sol": 0.05,
+  "max_open": 20,
+  "daily_loss_pct": 10.0
  },
- "heartbeat_utc": "2026-12-05T13:02:28Z",
- "heartbeat_stockholm": "2026-12-05 14:02:28",
- "session_minutes": 6.5,
+ "heartbeat_utc": "2026-12-05T14:01:33Z",
+ "heartbeat_stockholm": "2026-12-05 15:01:33",
+ "session_minutes": 25.6,
  "per_minute": {
-  "watch_added": 48.76,
-  "pairs_refreshed": 849.68,
-  "candidates": 0.61,
-  "kills_cached": 0.31,
-  "gated": 0.31,
-  "near_miss": 22.32,
-  "kills": 0.31
+  "watch_added": 24.72,
+  "pairs_refreshed": 958.48,
+  "near_miss": 32.3,
+  "candidates": 1.33,
+  "gated": 1.29,
+  "kills": 1.21,
+  "kills_cached": 0.04,
+  "gate_pass": 0.04,
+  "buys": 0.04,
+  "partials": 0.04,
+  "exits": 0.04
  },
  "http_429": 0,
- "watchlist": 319,
- "gt_pools": 205,
- "pending_gates": 0,
+ "watchlist": 400,
+ "gt_pools": 197,
+ "pending_gates": 1,
  "open": 0,
- "equity_sol": 3.0,
- "daily": {}
+ "equity_sol": 3.003351,
+ "daily": {
+  "date": "2026-12-05",
+  "start_equity_sol": 3.0,
+  "realised_sol": 0.003351421,
+  "halted": false
+ }
 }

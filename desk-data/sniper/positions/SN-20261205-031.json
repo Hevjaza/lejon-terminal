@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261205-031",
+ "strategy": "Sniper",
+ "mint": "FuPLoLAifDZfvPG7G18nmkkaauwW5qHhW7u3WnMHFjqV",
+ "symbol": "Fuplou",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T13:25:48Z",
+ "entry_stockholm": "2026-12-05 14:25:48",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 761155798732,
+ "tokens_left_raw": 0,
+ "entry_px": 6.568957378147073e-05,
+ "peak_px": 6.568957378147073e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.020478594,
+ "legs": [
+  {
+   "utc": "2026-12-05T13:26:07Z",
+   "stockholm": "2026-12-05 14:26:07",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 761155798732,
+   "proceeds_sol": 0.020478594,
+   "px": 2.8479977219177445e-05,
+   "multiple_vs_entry_px": 0.4336
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-05T13:26:07Z",
+  "multiple": 0.4336,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "6wTNYBVPjtqfFoBPCEkAMUKLmncUa7P3jti1zU6MLXHs",
+ "creator": "DBKxjLGfX188Byryju5zkggfuzf2ZaESDekZh39P6kyv",
+ "name": "Fuplou",
+ "source": "rpc_logs",
+ "why": "delay 6.4s, others 14.98 SOL, dev 0.0 %, top10ex 23.4 %, same-slot None",
+ "fill": {
+  "delay_s": 6.4,
+  "curve_px": 6.28534065325539e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 715642424276607,
+   "vs": 44980564225,
+   "rs": 14980564225
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 6.28534065325539e-05,
+ "exit": {
+  "utc": "2026-12-05T13:26:07Z",
+  "stockholm": "2026-12-05 14:26:07",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.030021406,
+  "realised_pnl_pct": -59.45
+ }
+}
