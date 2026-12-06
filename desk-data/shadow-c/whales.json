@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05T12:36:35Z",
- "stockholm_day": "2026-12-05",
+ "updated_utc": "2026-12-06T08:16:52Z",
+ "stockholm_day": "2026-12-06",
  "source": "Desk-filer: tidiga köpare i risk_*.json och affärer i cachade GeckoTerminal gt_trades_*.json för mynt desken redan sett. Arkham hoppades över (ingen gratistjänst utan nyckel). Poängen är ungefärlig – gratisdata visar sällan 30 hela affärer per plånbok.",
  "wallets_reviewed": 5666,
  "qualified": [],
@@ -54,18 +54,6 @@
    "avg_hold_min": 5.9
   },
   {
-   "wallet": "sssssv2ivFNk1ogpBnEkcijSHzvib5vKfhiJMhRT2NT",
-   "short": "sss…2NT",
-   "score": 60,
-   "reason": "för snabba affärer (snitt 6 min) – liknar sniper",
-   "qualified": false,
-   "winner_tokens": 5,
-   "tokens_seen": 15,
-   "closed_trades": 10,
-   "win_rate": 50.0,
-   "avg_hold_min": 5.5
-  },
-  {
    "wallet": "8vLYnykbvqqAcUSwtqSenHYZo8huboMJeLcZQiz3Etp5",
    "short": "8vL…tp5",
    "score": 60,
@@ -76,6 +64,18 @@
    "closed_trades": 6,
    "win_rate": 0.0,
    "avg_hold_min": 8.4
+  },
+  {
+   "wallet": "sssssv2ivFNk1ogpBnEkcijSHzvib5vKfhiJMhRT2NT",
+   "short": "sss…2NT",
+   "score": 60,
+   "reason": "för snabba affärer (snitt 6 min) – liknar sniper",
+   "qualified": false,
+   "winner_tokens": 5,
+   "tokens_seen": 15,
+   "closed_trades": 10,
+   "win_rate": 50.0,
+   "avg_hold_min": 5.5
   },
   {
    "wallet": "FUEL3Te8gvaohxwQMapfMTeJVHh2z1BL9fvTCcHZeYEh",

@@ -1,7 +1,0 @@
-# KILLED-A3 ACR (A-3 hard kill, automated a3_gate.py)
-Mint: rZrkKKCCb7EV9LJp4adyrTyDuhzeobNucicwBkPpump
-Checked: 2026-12-05T12:31:50Z (UTC)
-HARD KILL (A-3):
-- extreme launch bundle: <= 10 wallets bought 125.7 % of tradable supply (Rule 1 window slot0) >= 60 %
-
-PAPER only.

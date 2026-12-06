@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261206-001",
+ "strategy": "Sniper",
+ "mint": "9wzU32AY6yk4ncDj4DqXyk8qZVa42AEWZMow3xPtpump",
+ "symbol": "TRIED",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-06T08:22:21Z",
+ "entry_stockholm": "2026-12-06 09:22:21",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 887880651495,
+ "tokens_left_raw": 0,
+ "entry_px": 5.631387497386136e-05,
+ "peak_px": 5.631387497386136e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.029430517,
+ "legs": [
+  {
+   "utc": "2026-12-06T08:22:43Z",
+   "stockholm": "2026-12-06 09:22:43",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 887880651495,
+   "proceeds_sol": 0.029430517,
+   "px": 3.4833446309911056e-05,
+   "multiple_vs_entry_px": 0.6186
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-06T08:22:43Z",
+  "multiple": 0.6186,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "5fXhd3yHHTwRE5NSgvifUoKTbAL5XGDTYuhsdPDeECSY",
+ "creator": "3jBqTnG6Q7YbAu44sxXuZvwM1ThqZHq2kEgiU7PYySkw",
+ "name": "I Tried My Best",
+ "source": "pumpportal",
+ "why": "delay 7.5s, others 9.67 SOL, dev 6.6 %, top10ex 26.6 %, same-slot None",
+ "fill": {
+  "delay_s": 7.5,
+  "curve_px": 5.3877774970556124e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 772957584027159,
+   "vs": 41645234774,
+   "rs": 11645234774
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.3877774970556124e-05,
+ "exit": {
+  "utc": "2026-12-06T08:22:43Z",
+  "stockholm": "2026-12-06 09:22:43",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.021069483,
+  "realised_pnl_pct": -41.72
+ }
+}

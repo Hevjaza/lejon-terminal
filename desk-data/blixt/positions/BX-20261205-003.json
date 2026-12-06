@@ -1,0 +1,73 @@
+{
+ "ticket": "BX-20261205-003",
+ "strategy": "Blixt",
+ "mint": "6f27mW2djEWSoJ5NCKAeXXsehwQJbvHVLqwfqhJYpump",
+ "symbol": "APOGEE",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Blixt SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-05T17:19:52Z",
+ "entry_stockholm": "2026-12-05 18:19:52",
+ "size_sol": 0.05,
+ "cost_sol": 0.0501,
+ "tokens_raw": 16189184484,
+ "tokens_left_raw": 0,
+ "entry_px": 0.00016470413191534546,
+ "peak_px": 0.00020557208322084209,
+ "tp_done": false,
+ "proceeds_sol": 0.053955742,
+ "legs": [
+  {
+   "utc": "2026-12-06T03:27:06Z",
+   "stockholm": "2026-12-06 04:27:06",
+   "reason": "TIME-STOP 50 min",
+   "tokens_sold_raw": 16189184484,
+   "proceeds_sol": 0.053955742,
+   "px": 0.00020557208322084209,
+   "multiple_vs_entry_px": 1.2481
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-06T03:27:05Z",
+  "multiple": 1.2481,
+  "peak_multiple": 1.2481
+ },
+ "why": "APOGEE 5m +50 % (DS/GT +50, own None), vol5 25,041 vs prior avg 364 (GT m30), liq 25,585, buys5 122/90 sells (prior avg 1), buyers5 81, dex pumpswap",
+ "trigger": {
+  "m5": 50.28,
+  "v5": 25041.2,
+  "prior_vol": 363.9519449323801,
+  "liq": 25584.64,
+  "b5": 122,
+  "s5": 90,
+  "px": 0.0001716
+ },
+ "gate": {
+  "verdict": "PASS",
+  "tags": [
+   "age 816.3 h >= 48 h",
+   "rule1-hit (informational)",
+   "vol1h 26877.13 buys/sells1h 130/98 (informational)",
+   "deployer has 1 dead prior launch (informational)"
+  ],
+  "sec": 16.4
+ },
+ "fill": {
+  "jup_out_raw": "16435720289",
+  "extra_slippage": 0.015,
+  "price_impact_pct": "0.0241433627982500684639254581",
+  "route": [
+   "Pump.fun Amm"
+  ]
+ },
+ "fees_sol": 0.0001,
+ "pool": "ENNkDDLXH3w6W6KBmxR9D5zztRH6qpZb5cWTuCGS8eTt",
+ "dex": "pumpswap",
+ "exit": {
+  "utc": "2026-12-06T03:27:06Z",
+  "stockholm": "2026-12-06 04:27:06",
+  "reason": "TIME-STOP 50 min",
+  "realised_pnl_sol": 0.003855742,
+  "realised_pnl_pct": 7.7
+ }
+}
