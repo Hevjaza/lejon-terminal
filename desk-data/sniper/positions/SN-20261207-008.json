@@ -1,0 +1,44 @@
+{
+ "ticket": "SN-20261207-008",
+ "strategy": "Sniper",
+ "mint": "JCCyXwpHxjf7rgpCibsJu46NWygn7GS3zeD3Ji1Spump",
+ "symbol": "SYUM",
+ "status": "OPEN",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:08:08Z",
+ "entry_stockholm": "2026-12-07 09:08:08",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1660905798098,
+ "tokens_left_raw": 1660905798098,
+ "entry_px": 3.010405530359272e-05,
+ "peak_px": 3.010405530359272e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0,
+ "legs": [],
+ "last_mark": {
+  "utc": "2026-12-07T08:09:08Z",
+  "multiple": 0.9548,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "54ucnmQqKeupXr6VFjyFsNvu8PkU7EMPUFLbmaScdan2",
+ "creator": "37nQvGGPbMdHKx731KqFoJbdyF2nhankStpLseNLtSfz",
+ "name": "SAFE YOUR MONEY",
+ "source": "rpc_logs",
+ "why": "delay 7.3s, others 0.40 SOL, dev 0.1 %, top10ex 1.6 %, same-slot 0",
+ "fill": {
+  "delay_s": 7.3,
+  "curve_px": 2.878922791475175e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1057415030689353,
+   "vs": 30442162319,
+   "rs": 442162319
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.878922791475175e-05
+}

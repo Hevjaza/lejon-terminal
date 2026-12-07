@@ -1,14 +1,14 @@
 {
-  "generated_at_stockholm": "2026-12-07 09:08",
+  "generated_at_stockholm": "2026-12-07 09:09",
   "timezone": "Europe/Stockholm",
   "paper": true,
   "disclaimer": "PAPER – inte riktiga pengar. Inte finansiell rådgivning.",
   "windows": {
     "24h": {
-      "from": "2026-12-06 09:08",
-      "to": "2026-12-07 09:08",
+      "from": "2026-12-06 09:09",
+      "to": "2026-12-07 09:09",
       "timezone": "Europe/Stockholm",
-      "cycles": 1,
+      "cycles": 2,
       "journal_days_present": [
         "2026-12-06",
         "2026-12-07"
@@ -115,10 +115,10 @@
       ]
     },
     "7d": {
-      "from": "2026-11-30 09:08",
-      "to": "2026-12-07 09:08",
+      "from": "2026-11-30 09:09",
+      "to": "2026-12-07 09:09",
       "timezone": "Europe/Stockholm",
-      "cycles": 5,
+      "cycles": 6,
       "journal_days_present": [
         "2026-12-05",
         "2026-12-06",
@@ -325,8 +325,8 @@
   },
   "equity": {
     "start_sol": 3.0,
-    "realised_pnl_sol": -0.012782111,
-    "equity_sol": 2.987217889,
+    "realised_pnl_sol": -0.014284284,
+    "equity_sol": 2.985715716,
     "series": [
       {
         "t": "2026-12-05 18:03",
@@ -337,18 +337,23 @@
         "t": "2026-12-07 09:04",
         "cycle": null,
         "equity": 3.002993
+      },
+      {
+        "t": "2026-12-07 09:09",
+        "cycle": null,
+        "equity": 2.985716
       }
     ]
   },
   "strategy": {
     "A": {
-      "equity": 2.987217889,
-      "pnl": -0.012782111,
-      "closed": 7,
-      "wins": 2,
+      "equity": 2.985715716,
+      "pnl": -0.014284284,
+      "closed": 8,
+      "wins": 3,
       "losses": 5,
-      "open": 3,
-      "win_rate_pct": 28.571428571428573,
+      "open": 2,
+      "win_rate_pct": 37.5,
       "label": "A-3 (lös)",
       "epoch": "A-3",
       "epoch_started_utc": "2026-12-05T12:20:41Z",
@@ -513,28 +518,28 @@
       ],
       "process": {
         "alive": true,
-        "heartbeat_stockholm": "2026-12-07 09:07:51",
-        "session_minutes": 10.9,
+        "heartbeat_stockholm": "2026-12-07 09:08:51",
+        "session_minutes": 11.9,
         "session": {
           "watch_added": 354,
-          "pairs_refreshed": 8939,
-          "near_miss": 358,
+          "pairs_refreshed": 10351,
+          "near_miss": 413,
           "candidates": 11,
           "gated": 11,
           "kills": 11
         },
         "per_minute": {
-          "watch_added": 32.45,
-          "pairs_refreshed": 819.35,
-          "near_miss": 32.81,
-          "candidates": 1.01,
-          "gated": 1.01,
-          "kills": 1.01
+          "watch_added": 29.72,
+          "pairs_refreshed": 868.96,
+          "near_miss": 34.67,
+          "candidates": 0.92,
+          "gated": 0.92,
+          "kills": 0.92
         },
         "lifetime": {
           "watch_added": 6973,
-          "pairs_refreshed": 227978,
-          "near_miss": 7485,
+          "pairs_refreshed": 229390,
+          "near_miss": 7540,
           "candidates": 255,
           "gated": 243,
           "kills": 226,
@@ -584,17 +589,17 @@
       }
     },
     "Sniper": {
-      "equity": 2.378721487,
-      "pnl": -0.621278513,
-      "closed": 60,
+      "equity": 2.36195199,
+      "pnl": -0.63804801,
+      "closed": 61,
       "wins": 1,
-      "losses": 59,
+      "losses": 60,
       "open": 4,
-      "win_rate_pct": 1.6666666666666667,
+      "win_rate_pct": 1.639344262295082,
       "label": "PAPER – inte riktiga pengar",
       "counts_toward_live_goals": false,
       "equity_start_sol": 3.0,
-      "buys": 64,
+      "buys": 65,
       "partial_exits": 1,
       "size_sol": 0.05,
       "max_open": 20,
@@ -603,15 +608,26 @@
       "label_sv": "Sniper – köper nya pump.fun-coins inom sekunder (paper)",
       "recent": [
         {
-          "ticket": "SN-20261207-007",
-          "symbol": "CC",
+          "ticket": "SN-20261207-008",
+          "symbol": "SYUM",
           "status": "OPEN",
-          "entry_stockholm": "2026-12-07 09:07:59",
-          "multiple": 0.8227,
+          "entry_stockholm": "2026-12-07 09:08:08",
+          "multiple": 0.9548,
           "exit_reason": null,
           "realised_pnl_sol": null,
           "realised_pnl_pct": null,
           "exit_stockholm": null
+        },
+        {
+          "ticket": "SN-20261207-007",
+          "symbol": "CC",
+          "status": "CLOSED",
+          "entry_stockholm": "2026-12-07 09:07:59",
+          "multiple": 0.7074,
+          "exit_reason": "STOP-LOSS -25 %",
+          "realised_pnl_sol": -0.016769497,
+          "realised_pnl_pct": -33.21,
+          "exit_stockholm": "2026-12-07 09:08:13"
         },
         {
           "ticket": "SN-20261207-006",
@@ -700,43 +716,32 @@
           "realised_pnl_sol": -0.009815161,
           "realised_pnl_pct": -19.44,
           "exit_stockholm": "2026-12-06 18:09:44"
-        },
-        {
-          "ticket": "SN-20261206-017",
-          "symbol": "白女ETF",
-          "status": "CLOSED",
-          "entry_stockholm": "2026-12-06 14:15:27",
-          "multiple": 0.8833,
-          "exit_reason": "TIME-STOP 20 min",
-          "realised_pnl_sol": -0.008261299,
-          "realised_pnl_pct": -16.36,
-          "exit_stockholm": "2026-12-06 18:09:44"
         }
       ],
       "process": {
         "alive": true,
-        "heartbeat_stockholm": "2026-12-07 09:08:00",
-        "session_minutes": 1439.6,
+        "heartbeat_stockholm": "2026-12-07 09:09:08",
+        "session_minutes": 1440.8,
         "session": {
-          "events": 423,
-          "events_pump": 418,
-          "candidates": 195,
-          "checked_full": 195,
-          "skips": 96,
-          "kills": 293,
+          "events": 444,
+          "events_pump": 439,
+          "candidates": 199,
+          "checked_full": 199,
+          "skips": 99,
+          "kills": 312,
           "non_pump_ignored": 3,
-          "buys": 26,
-          "exits": 22,
+          "buys": 27,
+          "exits": 23,
           "duplicate_events": 2,
           "partials": 1
         },
         "per_minute": {
-          "events": 0.29,
-          "events_pump": 0.29,
+          "events": 0.31,
+          "events_pump": 0.3,
           "candidates": 0.14,
           "checked_full": 0.14,
           "skips": 0.07,
-          "kills": 0.2,
+          "kills": 0.22,
           "non_pump_ignored": 0.0,
           "buys": 0.02,
           "exits": 0.02,
@@ -744,23 +749,23 @@
           "partials": 0.0
         },
         "lifetime": {
-          "events": 2272,
-          "events_pump": 2111,
-          "candidates": 988,
-          "checked_full": 302,
-          "kills": 1228,
-          "skips": 810,
-          "buys": 63,
+          "events": 2293,
+          "events_pump": 2132,
+          "candidates": 992,
+          "checked_full": 306,
+          "kills": 1247,
+          "skips": 813,
+          "buys": 64,
           "non_pump_ignored": 14,
-          "exits": 60,
+          "exits": 61,
           "duplicate_events": 2,
           "partials": 1
         },
         "kills_by_reason": {
-          "launch factory (creator stream count)": 100,
-          "dev buy share": 19,
-          "name/symbol blacklist": 6,
-          "extreme early bundle (top-10 ex-curve)": 70,
+          "launch factory (creator stream count)": 114,
+          "dev buy share": 20,
+          "name/symbol blacklist": 7,
+          "extreme early bundle (top-10 ex-curve)": 73,
           "launch factory (factory_check cache)": 3,
           "metadata missing": 95
         },
@@ -768,8 +773,8 @@
           "bundling not measurable": 14,
           "mint read failed": 4,
           "curve read failed": 5,
-          "no traction after delay": 69,
-          "already pumped": 4
+          "no traction after delay": 70,
+          "already pumped": 6
         },
         "source_active": "rpc",
         "watchlist": null,
@@ -794,32 +799,32 @@
           "traction_sol": 0.1
         },
         "last_events": [
+          "2026-12-07 09:08:13 PAPER EXIT SN-20261207-007 CC STOP-LOSS -25 % 0.71x",
+          "2026-12-07 09:08:08 PAPER BUY SN-20261207-008 SYUM 0.05 SOL (delay 7.3s)",
           "2026-12-07 09:08:00 PAPER BUY SN-20261207-007 CC 0.05 SOL (delay 6.9s)",
           "2026-12-07 09:05:45 PAPER BUY SN-20261207-006 Gepe 0.05 SOL (delay 4.0s)",
           "2026-12-07 09:04:48 PAPER BUY SN-20261207-005 ちー 0.05 SOL (delay 7.3s)",
           "2026-12-07 09:03:47 PAPER BUY SN-20261207-004 WORTHLESS 0.05 SOL (delay 5.9s)",
           "2026-12-07 09:03:39 PAPER EXIT SN-20261207-003 WORTHLESS STOP-LOSS -25 % 0.73x",
-          "2026-12-07 09:03:21 PAPER BUY SN-20261207-003 WORTHLESS 0.05 SOL (delay 3.2s)",
-          "2026-12-07 09:03:13 PAPER EXIT SN-20261207-002 Kiwi STOP-LOSS -25 % 0.69x",
-          "2026-12-07 09:02:21 PAPER BUY SN-20261207-002 Kiwi 0.05 SOL (delay 3.5s)"
+          "2026-12-07 09:03:21 PAPER BUY SN-20261207-003 WORTHLESS 0.05 SOL (delay 3.2s)"
         ]
       }
     }
   },
   "goals": {
-    "closed": 7,
+    "closed": 8,
     "closed_target": 20,
-    "wins": 2,
+    "wins": 3,
     "losses": 5,
-    "win_rate_pct": 28.571428571428573,
-    "goal_pnl_sol": -0.012782111,
+    "win_rate_pct": 37.5,
+    "goal_pnl_sol": -0.014284284,
     "worst_day_pct": -2.3615224333333336,
     "excluded": [],
-    "book_closed": 7,
-    "book_wins": 2,
+    "book_closed": 8,
+    "book_wins": 3,
     "book_losses": 5,
-    "book_pnl_sol": -0.012782111,
-    "book_equity_sol": 2.987217889,
+    "book_pnl_sol": -0.014284284,
+    "book_equity_sol": 2.985715716,
     "equity_start_sol": 3.0
   },
   "screened_txt": {

@@ -5,8 +5,8 @@
  "pid": 32763,
  "lifetime": {
   "watch_added": 6973,
-  "pairs_refreshed": 227978,
-  "near_miss": 7485,
+  "pairs_refreshed": 229390,
+  "near_miss": 7540,
   "candidates": 255,
   "gated": 243,
   "kills": 226,
@@ -19,8 +19,8 @@
  },
  "session": {
   "watch_added": 354,
-  "pairs_refreshed": 8939,
-  "near_miss": 358,
+  "pairs_refreshed": 10351,
+  "near_miss": 413,
   "candidates": 11,
   "gated": 11,
   "kills": 11
@@ -35,45 +35,45 @@
  "skips_by_reason": {},
  "sources": {
   "ds_boost_latest": {
-   "ok": 9,
+   "ok": 10,
    "err": 0,
-   "last_ok": "2026-12-07T08:07:03Z",
+   "last_ok": "2026-12-07T08:08:04Z",
    "note": "24 solana tokens"
   },
   "ds_boost_top": {
-   "ok": 9,
+   "ok": 10,
    "err": 0,
-   "last_ok": "2026-12-07T08:07:04Z",
+   "last_ok": "2026-12-07T08:08:04Z",
    "note": "22 solana tokens"
   },
   "ds_profiles": {
-   "ok": 9,
+   "ok": 10,
    "err": 0,
-   "last_ok": "2026-12-07T08:07:04Z",
+   "last_ok": "2026-12-07T08:08:04Z",
    "note": "24 solana tokens"
   },
   "ds_search": {
-   "ok": 9,
+   "ok": 10,
    "err": 0,
-   "last_ok": "2026-12-07T08:07:18Z",
-   "note": "q=meme 2 pairs"
+   "last_ok": "2026-12-07T08:08:19Z",
+   "note": "q=pumpswap 30 pairs"
   },
   "gt_trending": {
-   "ok": 18,
+   "ok": 20,
    "err": 0,
-   "last_ok": "2026-12-07T08:07:06Z",
+   "last_ok": "2026-12-07T08:08:06Z",
    "note": "20 pools"
   },
   "gt_new": {
-   "ok": 18,
+   "ok": 20,
    "err": 0,
-   "last_ok": "2026-12-07T08:07:11Z",
+   "last_ok": "2026-12-07T08:08:11Z",
    "note": "20 pools"
   },
   "ds_tokens": {
-   "ok": 318,
+   "ok": 366,
    "err": 0,
-   "last_ok": "2026-12-07T08:07:51Z"
+   "last_ok": "2026-12-07T08:08:51Z"
   }
  },
  "last_events": [
@@ -110,20 +110,20 @@
   "max_open": 20,
   "daily_loss_pct": 10.0
  },
- "heartbeat_utc": "2026-12-07T08:07:51Z",
- "heartbeat_stockholm": "2026-12-07 09:07:51",
- "session_minutes": 10.9,
+ "heartbeat_utc": "2026-12-07T08:08:51Z",
+ "heartbeat_stockholm": "2026-12-07 09:08:51",
+ "session_minutes": 11.9,
  "per_minute": {
-  "watch_added": 32.45,
-  "pairs_refreshed": 819.35,
-  "near_miss": 32.81,
-  "candidates": 1.01,
-  "gated": 1.01,
-  "kills": 1.01
+  "watch_added": 29.72,
+  "pairs_refreshed": 868.96,
+  "near_miss": 34.67,
+  "candidates": 0.92,
+  "gated": 0.92,
+  "kills": 0.92
  },
  "http_429": 0,
  "watchlist": 354,
- "gt_pools": 210,
+ "gt_pools": 176,
  "pending_gates": 0,
  "open": 0,
  "equity_sol": 2.984866,
