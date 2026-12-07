@@ -4,49 +4,78 @@
  "started_utc": "2026-12-06T08:08:22Z",
  "pid": 5243,
  "lifetime": {
-  "events": 1886,
-  "events_pump": 1726,
-  "candidates": 813,
-  "checked_full": 127,
-  "kills": 948,
-  "skips": 727,
-  "buys": 38,
-  "non_pump_ignored": 13,
-  "exits": 39
+  "events": 2272,
+  "events_pump": 2111,
+  "candidates": 988,
+  "checked_full": 302,
+  "kills": 1228,
+  "skips": 810,
+  "buys": 63,
+  "non_pump_ignored": 14,
+  "exits": 60,
+  "duplicate_events": 2,
+  "partials": 1
  },
  "session": {
-  "events": 37,
-  "events_pump": 33,
-  "candidates": 20,
-  "checked_full": 20,
-  "skips": 13,
-  "kills": 13,
-  "non_pump_ignored": 2,
-  "buys": 1,
-  "exits": 1
+  "events": 423,
+  "events_pump": 418,
+  "candidates": 195,
+  "checked_full": 195,
+  "skips": 96,
+  "kills": 293,
+  "non_pump_ignored": 3,
+  "buys": 26,
+  "exits": 22,
+  "duplicate_events": 2,
+  "partials": 1
  },
  "kills_by_reason": {
-  "launch factory (creator stream count)": 6,
-  "dev buy share": 6,
-  "name/symbol blacklist": 1
+  "launch factory (creator stream count)": 100,
+  "dev buy share": 19,
+  "name/symbol blacklist": 6,
+  "extreme early bundle (top-10 ex-curve)": 70,
+  "launch factory (factory_check cache)": 3,
+  "metadata missing": 95
  },
  "skips_by_reason": {
-  "bundling not measurable": 8,
-  "mint read failed": 1,
-  "curve read failed": 1,
-  "no traction after delay": 3
+  "bundling not measurable": 14,
+  "mint read failed": 4,
+  "curve read failed": 5,
+  "no traction after delay": 69,
+  "already pumped": 4
  },
  "sources": {
   "pumpportal": {
-   "ok": 1,
-   "err": 0,
-   "last_ok": "2026-12-06T08:08:22Z",
-   "note": "connected"
+   "ok": 6,
+   "err": 6,
+   "last_ok": "2026-12-07T07:57:32Z",
+   "note": "Connection to remote host was lost.",
+   "last_err": "2026-12-07T08:02:03Z"
+  },
+  "rpc_logs": {
+   "ok": 10,
+   "err": 4,
+   "last_ok": "2026-12-07T08:02:06Z",
+   "note": "connected",
+   "last_err": "2026-12-07T07:57:24Z"
   }
  },
  "last_events": [
-  "2026-12-06 09:22:43 PAPER EXIT SN-20261206-001 TRIED STOP-LOSS -25 % 0.62x",
-  "2026-12-06 09:22:21 PAPER BUY SN-20261206-001 TRIED 0.05 SOL (delay 7.5s)"
+  "2026-12-07 09:08:00 PAPER BUY SN-20261207-007 CC 0.05 SOL (delay 6.9s)",
+  "2026-12-07 09:05:45 PAPER BUY SN-20261207-006 Gepe 0.05 SOL (delay 4.0s)",
+  "2026-12-07 09:04:48 PAPER BUY SN-20261207-005 ちー 0.05 SOL (delay 7.3s)",
+  "2026-12-07 09:03:47 PAPER BUY SN-20261207-004 WORTHLESS 0.05 SOL (delay 5.9s)",
+  "2026-12-07 09:03:39 PAPER EXIT SN-20261207-003 WORTHLESS STOP-LOSS -25 % 0.73x",
+  "2026-12-07 09:03:21 PAPER BUY SN-20261207-003 WORTHLESS 0.05 SOL (delay 3.2s)",
+  "2026-12-07 09:03:13 PAPER EXIT SN-20261207-002 Kiwi STOP-LOSS -25 % 0.69x",
+  "2026-12-07 09:02:21 PAPER BUY SN-20261207-002 Kiwi 0.05 SOL (delay 3.5s)",
+  "2026-12-07 08:56:57 PAPER EXIT SN-20261207-001 joe TIME-STOP 20 min 0.91x",
+  "2026-12-07 07:16:20 PAPER BUY SN-20261207-001 joe 0.05 SOL (delay 6.6s)",
+  "2026-12-06 18:09:44 PAPER EXIT SN-20261206-018 jimmy TIME-STOP 20 min 0.85x",
+  "2026-12-06 18:09:44 PAPER EXIT SN-20261206-017 白女ETF TIME-STOP 20 min 0.88x",
+  "2026-12-06 18:09:44 PAPER EXIT SN-20261206-016 JAWS TIME-STOP 20 min 0.87x",
+  "2026-12-06 18:09:44 PAPER EXIT SN-20261206-015 GREEN TIME-STOP 20 min 0.84x",
+  "2026-12-06 18:09:44 PAPER EXIT SN-20261206-013 QGUY TIME-STOP 20 min 0.81x"
  ],
  "rules_version": "Sniper-2 extrem 2026-12-05 (delay 3-10 s, pump.fun fee 1.25 %, slip 3 %, traction >= 0.1 SOL; 0.05 SOL, max 20 open, max 40 buys/h, daily 10 %; TP +50 % sells half, trail 20 %, SL -25 %, time 20 min)",
  "thresholds": {
@@ -69,33 +98,35 @@
   "top10_ex_curve_kill_pct": 30.0,
   "traction_sol": 0.1
  },
- "heartbeat_utc": "2026-12-06T08:22:49Z",
- "heartbeat_stockholm": "2026-12-06 09:22:49",
- "session_minutes": 14.5,
+ "heartbeat_utc": "2026-12-07T08:08:00Z",
+ "heartbeat_stockholm": "2026-12-07 09:08:00",
+ "session_minutes": 1439.6,
  "per_minute": {
-  "events": 2.56,
-  "events_pump": 2.28,
-  "candidates": 1.38,
-  "checked_full": 1.38,
-  "skips": 0.9,
-  "kills": 0.9,
-  "non_pump_ignored": 0.14,
-  "buys": 0.07,
-  "exits": 0.07
+  "events": 0.29,
+  "events_pump": 0.29,
+  "candidates": 0.14,
+  "checked_full": 0.14,
+  "skips": 0.07,
+  "kills": 0.2,
+  "non_pump_ignored": 0.0,
+  "buys": 0.02,
+  "exits": 0.02,
+  "duplicate_events": 0.0,
+  "partials": 0.0
  },
- "http_429": 38,
- "source_active": "pumpportal",
- "pumpportal_up": true,
- "rpc_logs_up": false,
+ "http_429": 138,
+ "source_active": "rpc",
+ "pumpportal_up": false,
+ "rpc_logs_up": true,
  "queue": 0,
- "creates_db_rows": 1735,
- "open": 0,
- "buys_last_hour": 1,
- "equity_sol": 2.645687,
+ "creates_db_rows": 2120,
+ "open": 4,
+ "buys_last_hour": 6,
+ "equity_sol": 2.378721,
  "daily": {
-  "date": "2026-12-06",
-  "start_equity_sol": 2.666756313,
-  "realised_sol": -0.021069483,
+  "date": "2026-12-07",
+  "start_equity_sol": 2.419132242,
+  "realised_sol": -0.040410755,
   "halted": false
  }
 }

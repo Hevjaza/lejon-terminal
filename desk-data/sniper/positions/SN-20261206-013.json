@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261206-013",
+ "strategy": "Sniper",
+ "mint": "H8reoaX2167FRE5TcNCX8iMx19txoytcbK3QcjVUpump",
+ "symbol": "QGUY",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-06T13:14:03Z",
+ "entry_stockholm": "2026-12-06 14:14:03",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1443630620838,
+ "tokens_left_raw": 0,
+ "entry_px": 3.4634898483225544e-05,
+ "peak_px": 3.4634898483225544e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.038508288,
+ "legs": [
+  {
+   "utc": "2026-12-06T17:09:44Z",
+   "stockholm": "2026-12-06 18:09:44",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1443630620838,
+   "proceeds_sol": 0.038508288,
+   "px": 2.7921427657089137e-05,
+   "multiple_vs_entry_px": 0.8062
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-06T17:09:44Z",
+  "multiple": 0.8062,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "2WYbrS6tqt2ptPWdkVKFLJzVkMXmbNgyuV31P9bf3eKc",
+ "creator": "6kfpGCG8LqCRHJwWXH9F7H6dwQQHN5b67yzegqJJwe2t",
+ "name": "Quantum Guy",
+ "source": "rpc_logs",
+ "why": "delay 7.4s, others 1.86 SOL, dev 2.8 %, top10ex 6.8 %, same-slot None",
+ "fill": {
+  "delay_s": 7.44,
+  "curve_px": 3.312581582053546e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 985773632894399,
+   "vs": 32654555804,
+   "rs": 2654555804
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.312581582053546e-05,
+ "exit": {
+  "utc": "2026-12-06T17:09:44Z",
+  "stockholm": "2026-12-06 18:09:44",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.011991712,
+  "realised_pnl_pct": -23.75
+ }
+}

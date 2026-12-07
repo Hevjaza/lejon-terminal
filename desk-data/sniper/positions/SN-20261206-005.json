@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261206-005",
+ "strategy": "Sniper",
+ "mint": "8yCFMzjbgRzLUSU1Wb65egfhMtzsX2qsod7DvdMUpump",
+ "symbol": "BANANA",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-06T08:25:13Z",
+ "entry_stockholm": "2026-12-06 09:25:13",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1337110651102,
+ "tokens_left_raw": 0,
+ "entry_px": 3.739406305588228e-05,
+ "peak_px": 3.739406305588228e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.035649278,
+ "legs": [
+  {
+   "utc": "2026-12-06T08:25:16Z",
+   "stockholm": "2026-12-06 09:25:16",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1337110651102,
+   "proceeds_sol": 0.035649278,
+   "px": 2.7936314107071098e-05,
+   "multiple_vs_entry_px": 0.7471
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-06T08:25:16Z",
+  "multiple": 0.7471,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "CAEvDVJkozEGW8yKB4XTbqd57tYyBUpeJ36dsYVQEvpN",
+ "creator": "8mWYtdN62mKGLUrSGtauYiVyJsgfxhsqaPv8B3uMLP9T",
+ "name": "Banana ETF",
+ "source": "pumpportal",
+ "why": "delay 9.2s, others 1.96 SOL, dev 6.6 %, top10ex 12.4 %, same-slot 3",
+ "fill": {
+  "delay_s": 9.24,
+  "curve_px": 3.5766792238458277e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 948681632749703,
+   "vs": 33931298859,
+   "rs": 3931298859
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.5766792238458277e-05,
+ "exit": {
+  "utc": "2026-12-06T08:25:16Z",
+  "stockholm": "2026-12-06 09:25:16",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.014850722,
+  "realised_pnl_pct": -29.41
+ }
+}

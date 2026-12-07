@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261206-008",
+ "strategy": "Sniper",
+ "mint": "YAnrvh8VJjjskdDiSXfZCNWiv3bFmCMy7jgjFVppump",
+ "symbol": "Picolas",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-06T12:56:14Z",
+ "entry_stockholm": "2026-12-06 13:56:14",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 714024675659,
+ "tokens_left_raw": 0,
+ "entry_px": 7.002559113780366e-05,
+ "peak_px": 7.002559113780366e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.018810623,
+ "legs": [
+  {
+   "utc": "2026-12-06T12:56:45Z",
+   "stockholm": "2026-12-06 13:56:45",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 714024675659,
+   "proceeds_sol": 0.018810623,
+   "px": 2.7946015294689346e-05,
+   "multiple_vs_entry_px": 0.3991
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-06T12:56:45Z",
+  "multiple": 0.3991,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "AGFrkAt4sK7aFVy1ze1FwxraVBM5rgKYYJfhpNJBqf9D",
+ "creator": "HTrUk7AacJ7gcbS1pz48qN2CvVEoJfepMuDcefiXy5mW",
+ "name": "Picolas Cage",
+ "source": "rpc_logs",
+ "why": "delay 9.6s, others 12.49 SOL, dev 12.5 %, top10ex 5.3 %, same-slot None",
+ "fill": {
+  "delay_s": 9.55,
+  "curve_px": 6.700452724744787e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 693119975199421,
+   "vs": 46442176264,
+   "rs": 16442176264
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 6.700452724744787e-05,
+ "exit": {
+  "utc": "2026-12-06T12:56:45Z",
+  "stockholm": "2026-12-06 13:56:45",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.031689377,
+  "realised_pnl_pct": -62.75
+ }
+}

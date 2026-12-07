@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261206-016",
+ "strategy": "Sniper",
+ "mint": "Fpyus3sugYs5kYgn8fuwTp44uQzwNgXiTFt16FVApump",
+ "symbol": "JAWS",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-06T13:14:48Z",
+ "entry_stockholm": "2026-12-06 14:14:48",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1553131293251,
+ "tokens_left_raw": 0,
+ "entry_px": 3.219302850780919e-05,
+ "peak_px": 3.219302850780919e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.041488286,
+ "legs": [
+  {
+   "utc": "2026-12-06T17:09:44Z",
+   "stockholm": "2026-12-06 18:09:44",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1553131293251,
+   "proceeds_sol": 0.041488286,
+   "px": 2.7935522594588774e-05,
+   "multiple_vs_entry_px": 0.8678
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-06T17:09:44Z",
+  "multiple": 0.8678,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "2gFG3fTbN4fEq5V1HXSQxNtBSLKoj5CuQPMEeEt2cWbS",
+ "creator": "3wjEr2FRCGgQUK6s3e7qesWFXwCzbCRuEF5dMSMEvoid",
+ "name": "Jaws",
+ "source": "rpc_logs",
+ "why": "delay 9.7s, others 1.48 SOL, dev 0.0 %, top10ex 5.0 %, same-slot 1",
+ "fill": {
+  "delay_s": 9.69,
+  "curve_px": 3.0788608911066504e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1022505034051228,
+   "vs": 31481507603,
+   "rs": 1481507603
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.0788608911066504e-05,
+ "exit": {
+  "utc": "2026-12-06T17:09:44Z",
+  "stockholm": "2026-12-06 18:09:44",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.009011714,
+  "realised_pnl_pct": -17.84
+ }
+}

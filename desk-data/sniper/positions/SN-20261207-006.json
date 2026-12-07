@@ -1,0 +1,44 @@
+{
+ "ticket": "SN-20261207-006",
+ "strategy": "Sniper",
+ "mint": "EvZsQWCjPdo5r3NTNietr9qeLqXSMgpYmZF1AdvPpump",
+ "symbol": "Gepe",
+ "status": "OPEN",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:05:45Z",
+ "entry_stockholm": "2026-12-07 09:05:45",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1373184014823,
+ "tokens_left_raw": 1373184014823,
+ "entry_px": 3.641172593058831e-05,
+ "peak_px": 3.641172593058831e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0,
+ "legs": [],
+ "last_mark": {
+  "utc": "2026-12-07T08:07:58Z",
+  "multiple": 0.7669,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "25P48q5bsqrG6R4dfMZCDVWBJpRseU1ksY3veWPfnZqo",
+ "creator": "7B3YhhRhBVbWZ6Zy1MmEUBgsbCnQ9y3GBAmruLhxzNCA",
+ "name": "Gay Pepe",
+ "source": "rpc_logs",
+ "why": "delay 4.0s, others 2.51 SOL, dev 3.4 %, top10ex 6.9 %, same-slot None",
+ "fill": {
+  "delay_s": 3.99,
+  "curve_px": 3.482652473413627e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 961402880034748,
+   "vs": 33482321181,
+   "rs": 3482321181
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.482652473413627e-05
+}

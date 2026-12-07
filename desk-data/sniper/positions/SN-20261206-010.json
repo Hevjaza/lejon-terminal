@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261206-010",
+ "strategy": "Sniper",
+ "mint": "2CJTJJBANpjQYPXM4zPJReL4cvJqA3m6GZhzUVPNJtva",
+ "symbol": "SCARFFOX",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-06T13:12:28Z",
+ "entry_stockholm": "2026-12-06 14:12:28",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1633146418940,
+ "tokens_left_raw": 0,
+ "entry_px": 3.061574848411491e-05,
+ "peak_px": 3.061574848411491e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.043621404,
+ "legs": [
+  {
+   "utc": "2026-12-06T17:09:44Z",
+   "stockholm": "2026-12-06 18:09:44",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1633146418940,
+   "proceeds_sol": 0.043621404,
+   "px": 2.7916503508169012e-05,
+   "multiple_vs_entry_px": 0.9118
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-06T17:09:44Z",
+  "multiple": 0.9118,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "AwQXTPpcSpQboUTFS8iZgTt66kEFMNBH6BSpL4cmejxM",
+ "creator": "orM37KRgNQvXodEijMSL9Y1SZb8jcBC5U6BuuU93gR3",
+ "name": "Scarf Fox",
+ "source": "rpc_logs",
+ "why": "delay 3.0s, others 0.20 SOL, dev 1.8 %, top10ex 2.4 %, same-slot 2",
+ "fill": {
+  "delay_s": 3.05,
+  "curve_px": 2.9278970531220877e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1048534167800191,
+   "vs": 30700001000,
+   "rs": 700001000
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.9278970531220877e-05,
+ "exit": {
+  "utc": "2026-12-06T17:09:44Z",
+  "stockholm": "2026-12-06 18:09:44",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.006878596,
+  "realised_pnl_pct": -13.62
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261206-017",
+ "strategy": "Sniper",
+ "mint": "89TxJ9eq2Gwn2VoDgYsQn6q3Vzc6y3MVuGqyBFkvpump",
+ "symbol": "白女ETF",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-06T13:15:27Z",
+ "entry_stockholm": "2026-12-06 14:15:27",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1581890445414,
+ "tokens_left_raw": 0,
+ "entry_px": 3.160775143749882e-05,
+ "peak_px": 3.160775143749882e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042238701,
+ "legs": [
+  {
+   "utc": "2026-12-06T17:09:44Z",
+   "stockholm": "2026-12-06 18:09:44",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1581890445414,
+   "proceeds_sol": 0.042238701,
+   "px": 2.791783509357824e-05,
+   "multiple_vs_entry_px": 0.8833
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-06T17:09:44Z",
+  "multiple": 0.8833,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "FkSVX97iRFvrafeHoyi2qwqcJjsGvuKSDJMsi2s3bdHB",
+ "creator": "3pGKgseP5F19CSScQePPpktaRZo4qPTscFcXVgXEeMaT",
+ "name": "White Girl ETF",
+ "source": "rpc_logs",
+ "why": "delay 6.1s, others 0.19 SOL, dev 3.5 %, top10ex 4.1 %, same-slot None",
+ "fill": {
+  "delay_s": 6.15,
+  "curve_px": 3.02284279425066e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1031935866970307,
+   "vs": 31193798996,
+   "rs": 1193798996
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.02284279425066e-05,
+ "exit": {
+  "utc": "2026-12-06T17:09:44Z",
+  "stockholm": "2026-12-06 18:09:44",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.008261299,
+  "realised_pnl_pct": -16.36
+ }
+}

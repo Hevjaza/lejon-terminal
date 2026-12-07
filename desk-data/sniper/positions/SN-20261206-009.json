@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261206-009",
+ "strategy": "Sniper",
+ "mint": "D8rkdm2XAcCFW31vxWLetPEBJQ33VAh2gvMfTWqSpump",
+ "symbol": "FEED",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-06T13:11:55Z",
+ "entry_stockholm": "2026-12-06 14:11:55",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1319646132015,
+ "tokens_left_raw": 0,
+ "entry_px": 3.7888945215679734e-05,
+ "peak_px": 6.642918906907092e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.066109694,
+ "legs": [
+  {
+   "utc": "2026-12-06T13:12:16Z",
+   "stockholm": "2026-12-06 14:12:16",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 659823066007,
+   "proceeds_sol": 0.038679049,
+   "px": 6.130105533356152e-05,
+   "multiple_vs_entry_px": 1.6179
+  },
+  {
+   "utc": "2026-12-06T13:13:58Z",
+   "stockholm": "2026-12-06 14:13:58",
+   "reason": "TRAILING-STOP 20 % under peak (1.75x)",
+   "tokens_sold_raw": 659823066008,
+   "proceeds_sol": 0.027430645,
+   "px": 4.3741159923654025e-05,
+   "multiple_vs_entry_px": 1.1545
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-06T13:13:58Z",
+  "multiple": 1.1545,
+  "peak_multiple": 1.7533,
+  "migrated": false
+ },
+ "curve": "yKPafZgpsp563WrC8VgZbw7rqLd4H2EPvCUsiEhoahs",
+ "creator": "Eg4ffzizTCZMx27UTs9aKvHrsiF9RNGak2b3SMbtQKxL",
+ "name": "Feed the Ladyboys",
+ "source": "rpc_logs",
+ "why": "delay 3.9s, others 2.87 SOL, dev 4.4 %, top10ex 13.1 %, same-slot None",
+ "fill": {
+  "delay_s": 3.89,
+  "curve_px": 3.624048397551109e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 942461230707621,
+   "vs": 34155251129,
+   "rs": 4155251129
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.624048397551109e-05,
+ "exit": {
+  "utc": "2026-12-06T13:13:58Z",
+  "stockholm": "2026-12-06 14:13:58",
+  "reason": "TRAILING-STOP 20 % under peak (1.75x)",
+  "realised_pnl_sol": 0.015609694,
+  "realised_pnl_pct": 30.91
+ }
+}

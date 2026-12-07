@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261206-011",
+ "strategy": "Sniper",
+ "mint": "BytYAUpjpMa4WRw9on2yBoKUpPRDMX68LXHoBt5kpump",
+ "symbol": "Rocket",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-06T13:13:15Z",
+ "entry_stockholm": "2026-12-06 14:13:15",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1668724654918,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9963001896473427e-05,
+ "peak_px": 2.9963001896473427e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0445811,
+ "legs": [
+  {
+   "utc": "2026-12-06T17:09:44Z",
+   "stockholm": "2026-12-06 18:09:44",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1668724654918,
+   "proceeds_sol": 0.0445811,
+   "px": 2.791557929875776e-05,
+   "multiple_vs_entry_px": 0.9317
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-06T17:09:44Z",
+  "multiple": 0.9317,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "BFziFA8w27HjjiopLZrF1jb3nggCHmjmtqyQAYig6U7U",
+ "creator": "3DFdm22H6cMDGgQXnjokiSe45U6M9uffb8gVCoKCsZkA",
+ "name": "Team Rocket ",
+ "source": "rpc_logs",
+ "why": "delay 4.0s, others 0.18 SOL, dev 0.7 %, top10ex 1.3 %, same-slot 1",
+ "fill": {
+  "delay_s": 3.96,
+  "curve_px": 2.8654225992777535e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1059903063570976,
+   "vs": 30370701914,
+   "rs": 370701914
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8654225992777535e-05,
+ "exit": {
+  "utc": "2026-12-06T17:09:44Z",
+  "stockholm": "2026-12-06 18:09:44",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.0059189,
+  "realised_pnl_pct": -11.72
+ }
+}

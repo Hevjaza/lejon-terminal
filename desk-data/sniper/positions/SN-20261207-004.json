@@ -1,0 +1,44 @@
+{
+ "ticket": "SN-20261207-004",
+ "strategy": "Sniper",
+ "mint": "9BFa3JJGwUKA2TcLrdfM6rY6daMZ9y2WsMsJQYAbLrkg",
+ "symbol": "WORTHLESS",
+ "status": "OPEN",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:03:47Z",
+ "entry_stockholm": "2026-12-07 09:03:47",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1248746230190,
+ "tokens_left_raw": 1248746230190,
+ "entry_px": 4.004016091595517e-05,
+ "peak_px": 4.004016091595517e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0,
+ "legs": [],
+ "last_mark": {
+  "utc": "2026-12-07T08:07:58Z",
+  "multiple": 0.9053,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "H4B2vfa6dsXSZ6D12fgqA6XggHqkngtPz1qA4KPNAeEN",
+ "creator": "BpaAw2jWQY5QJxg4cLYiJ99mch9gMcAw1xnsytPDoH7R",
+ "name": "Worthless Coin",
+ "source": "rpc_logs",
+ "why": "delay 5.9s, others 1.07 SOL, dev 0.0 %, top10ex 2.9 %, same-slot None",
+ "fill": {
+  "delay_s": 5.89,
+  "curve_px": 3.830619220606584e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1044378276096703,
+   "vs": 40006154980,
+   "rs": 1067143640
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.830619220606584e-05
+}

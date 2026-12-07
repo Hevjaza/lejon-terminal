@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261206-006",
+ "strategy": "Sniper",
+ "mint": "59uyidjLLF2nLsTzMNKho5aniWcd9QxQAumSUqTRpump",
+ "symbol": "Horny",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-06T08:27:11Z",
+ "entry_stockholm": "2026-12-06 09:27:11",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1267569729453,
+ "tokens_left_raw": 0,
+ "entry_px": 3.944556172193913e-05,
+ "peak_px": 3.944556172193913e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.033759381,
+ "legs": [
+  {
+   "utc": "2026-12-06T08:27:35Z",
+   "stockholm": "2026-12-06 09:27:35",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1267569729453,
+   "proceeds_sol": 0.033759381,
+   "px": 2.792829778204559e-05,
+   "multiple_vs_entry_px": 0.708
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-06T08:27:35Z",
+  "multiple": 0.708,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "9mqg8ba9BZ6gHUdLHdXz9f8auWgsYTKDo3DvUrARN5EX",
+ "creator": "FedK2pQ9cDuxKi1kHJeTJbZRRsWJWCWz8wvcgWq1sXqY",
+ "name": "Horny",
+ "source": "pumpportal",
+ "why": "delay 9.6s, others 3.37 SOL, dev 5.0 %, top10ex 14.9 %, same-slot 1",
+ "fill": {
+  "delay_s": 9.59,
+  "curve_px": 3.7730461899301054e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 923664872405010,
+   "vs": 34850302276,
+   "rs": 4850302276
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.7730461899301054e-05,
+ "exit": {
+  "utc": "2026-12-06T08:27:35Z",
+  "stockholm": "2026-12-06 09:27:35",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.016740619,
+  "realised_pnl_pct": -33.15
+ }
+}

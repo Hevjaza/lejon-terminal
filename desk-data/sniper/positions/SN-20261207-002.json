@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-002",
+ "strategy": "Sniper",
+ "mint": "ExDeDtKXkkCu7TAjkwspFZgbnuUsU8QGnTBLwkFhpump",
+ "symbol": "Kiwi",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:02:21Z",
+ "entry_stockholm": "2026-12-07 09:02:21",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1048267459162,
+ "tokens_left_raw": 0,
+ "entry_px": 4.769775076293098e-05,
+ "peak_px": 7.015002583253727e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.032915617,
+ "legs": [
+  {
+   "utc": "2026-12-07T08:03:13Z",
+   "stockholm": "2026-12-07 09:03:13",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1048267459162,
+   "proceeds_sol": 0.032915617,
+   "px": 3.293928721232026e-05,
+   "multiple_vs_entry_px": 0.6906
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T08:03:13Z",
+  "multiple": 0.6906,
+  "peak_multiple": 1.4707,
+  "migrated": false
+ },
+ "curve": "C78q4rTvDjq4khQGjdUzP5LMHTr5XMiKiqKvHq4bFNds",
+ "creator": "ENskGQev2bXPjaCYPV9bUcPLv3635Y18BWzLN95x4soC",
+ "name": "The Addiction Bird",
+ "source": "rpc_logs",
+ "why": "delay 3.5s, others 5.13 SOL, dev 10.3 %, top10ex 23.2 %, same-slot None",
+ "fill": {
+  "delay_s": 3.49,
+  "curve_px": 4.562969748515414e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 839917622979405,
+   "vs": 38325187049,
+   "rs": 8325187049
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.562969748515414e-05,
+ "exit": {
+  "utc": "2026-12-07T08:03:13Z",
+  "stockholm": "2026-12-07 09:03:13",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.017584383,
+  "realised_pnl_pct": -34.82
+ }
+}

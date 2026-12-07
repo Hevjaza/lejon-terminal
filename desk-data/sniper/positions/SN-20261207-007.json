@@ -1,0 +1,42 @@
+{
+ "ticket": "SN-20261207-007",
+ "strategy": "Sniper",
+ "mint": "9JTNSqt5x7f8VYHkjTtDZsNjm7EiYjAGkQyScLLMjSze",
+ "symbol": "CC",
+ "status": "OPEN",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:07:59Z",
+ "entry_stockholm": "2026-12-07 09:07:59",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 977240208835,
+ "tokens_left_raw": 977240208835,
+ "entry_px": 5.1164493179836135e-05,
+ "peak_px": 5.1164493179836135e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0,
+ "legs": [],
+ "last_mark": {
+  "utc": "2026-12-07T08:07:59Z",
+  "multiple": 1.0
+ },
+ "curve": "8v7gHd5p2g66nEv4bMc9dBNTsondAT8w7DPKaLkUJY6i",
+ "creator": "8YegghST2mP1JMVYFX7QpTfhH3mEmaSG5T4dwydWtoLk",
+ "name": "Credit Cat",
+ "source": "rpc_logs",
+ "why": "delay 6.9s, others 8.49 SOL, dev 4.1 %, top10ex 21.2 %, same-slot None",
+ "fill": {
+  "delay_s": 6.91,
+  "curve_px": 4.8948303185351566e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 810945499575133,
+   "vs": 39694406180,
+   "rs": 9694406180
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.8948303185351566e-05
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261206-002",
+ "strategy": "Sniper",
+ "mint": "3JJWaTn7Edr5Xze87CGZNXuKyZf81fLScRvEz6wMpump",
+ "symbol": "FAG",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-06T08:23:44Z",
+ "entry_stockholm": "2026-12-06 09:23:44",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 669392956446,
+ "tokens_left_raw": 0,
+ "entry_px": 7.469454155219141e-05,
+ "peak_px": 9.111302313924012e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.028853406,
+ "legs": [
+  {
+   "utc": "2026-12-06T08:25:38Z",
+   "stockholm": "2026-12-06 09:25:38",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 669392956446,
+   "proceeds_sol": 0.028853406,
+   "px": 4.5312099026077725e-05,
+   "multiple_vs_entry_px": 0.6066
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-06T08:25:38Z",
+  "multiple": 0.6066,
+  "peak_multiple": 1.2198,
+  "migrated": false
+ },
+ "curve": "75NoaRXhLVNxQAVjiHECzfvLp8wEn1q9QvUEhDTp3V3t",
+ "creator": "CvvCrj681fCpzzT2QkvGRwnmhihD5Pbeoxomnpd2vxmx",
+ "name": "FAG6900x",
+ "source": "pumpportal",
+ "why": "delay 8.0s, others 17.68 SOL, dev 1.0 %, top10ex 22.7 %, same-slot None",
+ "fill": {
+  "delay_s": 8.05,
+  "curve_px": 7.147446037985384e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 671096612021712,
+   "vs": 47966268207,
+   "rs": 17966268207
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 7.147446037985384e-05,
+ "exit": {
+  "utc": "2026-12-06T08:25:38Z",
+  "stockholm": "2026-12-06 09:25:38",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.021646594,
+  "realised_pnl_pct": -42.86
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "ticket": "SOL-20261207-003",
+ "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+ "status": "OPEN",
+ "label": "SIMULATED (Jupiter quote, desk-side)",
+ "caveat": "optimistic: ignores bots/MEV, failed or delayed txs and quote drift; no real transaction",
+ "approved_method": "desk-side simulated fill approved by Hevar t22u (2026-10-28); repo paper path unavailable, repo untouched",
+ "risk_basis": "research/RISK-SOL-20261207-003.md",
+ "risk_verdict": "CLEAR",
+ "conditions_met_flag": false,
+ "entry_utc": "2026-12-07T08:02:10Z",
+ "entry_stockholm": "2026-12-07 09:02:10",
+ "size_sol": 0.05,
+ "entry_fee_sol": 1e-05,
+ "cost_sol": 0.05001,
+ "tokens_raw": 18543288470,
+ "tokens_ui": 18543.28847,
+ "decimals": 6,
+ "entry_price_sol_per_token": 2.696932643900136e-06,
+ "stop_loss_frac": -0.3,
+ "stop_loss_price_sol_per_token": 1.887852850730095e-06,
+ "stop_loss_value_sol": 0.035007,
+ "tokens_raw_initial": 18543288470,
+ "tokens_ui_initial": 18543.28847,
+ "max_loss_check": {
+  "loss_at_stop_sol": 0.01502,
+  "limit_sol": 0.15,
+  "ok": true,
+  "note": "a gap through the stop between marks can lose more; checked again on exit"
+ },
+ "entry_quote": {
+  "quote_utc": "2026-12-07T08:02:10Z",
+  "context_slot": 478511705,
+  "route": [
+   "Pump.fun Amm"
+  ],
+  "in_lamports": 50000000,
+  "out_tokens_raw": 18543288470,
+  "decimals": 6,
+  "decimals_source": "rpc",
+  "min_out_tokens_raw_at_tolerance": 17986989816,
+  "slippage_tolerance_bps": 300,
+  "measured_slippage_pct": 0.0216,
+  "jupiter_priceImpactPct_raw": "0.0048213647424425095607926266",
+  "ref_quote_in_lamports": 1000000,
+  "ref_quote_out_raw": 370946020,
+  "swap_usd_value": "3.095067681523620"
+ },
+ "checkpoints": {
+  "+5m": {
+   "due_utc": "2026-12-07T08:07:10Z",
+   "filled": true,
+   "utc": "2026-12-07T08:07:11Z",
+   "multiple": 0.9998,
+   "pct": -0.024,
+   "exit_value_sol": 0.049997779,
+   "price_sol_per_token": 2.6962735914338066e-06,
+   "lag_sec": 0,
+   "late": false
+  },
+  "+15m": {
+   "due_utc": "2026-12-07T08:17:10Z",
+   "filled": false
+  },
+  "+60m": {
+   "due_utc": "2026-12-07T09:02:10Z",
+   "filled": false
+  }
+ },
+ "marks": [
+  {
+   "utc": "2026-12-07T08:03:04Z",
+   "exit_value_sol": 0.049028361,
+   "remaining_cost_basis_sol": 0.05001,
+   "unrealised_pnl_sol": -0.000981639,
+   "realised_partial_pnl_sol": 0.0,
+   "trade_total_pnl_sol": -0.000981639,
+   "pct": -1.963,
+   "multiple": 0.9804,
+   "tokens_held_frac": 1.0,
+   "price_sol_per_token": 2.6439949461671726e-06,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 478511955
+  },
+  {
+   "utc": "2026-12-07T08:07:11Z",
+   "exit_value_sol": 0.049997779,
+   "remaining_cost_basis_sol": 0.05001,
+   "unrealised_pnl_sol": -1.2221e-05,
+   "realised_partial_pnl_sol": 0.0,
+   "trade_total_pnl_sol": -1.2221e-05,
+   "pct": -0.024,
+   "multiple": 0.9998,
+   "tokens_held_frac": 1.0,
+   "price_sol_per_token": 2.6962735914338066e-06,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 478513114
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T08:07:11Z",
+  "exit_value_sol": 0.049997779,
+  "remaining_cost_basis_sol": 0.05001,
+  "unrealised_pnl_sol": -1.2221e-05,
+  "realised_partial_pnl_sol": 0.0,
+  "trade_total_pnl_sol": -1.2221e-05,
+  "pct": -0.024,
+  "multiple": 0.9998,
+  "tokens_held_frac": 1.0,
+  "price_sol_per_token": 2.6962735914338066e-06,
+  "route": [
+   "Pump.fun Amm"
+  ],
+  "context_slot": 478513114
+ },
+ "exit": null,
+ "notes": "a3_loop (script, A-3 extrem, Hevar t465u)",
+ "rules_version": "A-3 (l\u00f6s) 2026-12-05 (TP0 +40 % sells 30 % then BE stop; TP1 +100 % sells 50 %; TP2 +1000 % sells rest; SL -30 %; time stop 6 h / 24 h after TP1)",
+ "take_profit_plan": "A-3: TP0 +40 % sells 30 % then break-even stop; TP1 +100 % sells 50 % of the original; TP2 +1000 % sells the rest; time stop 6 h without TP1 (24 h after TP1)",
+ "tp0_pct": 40,
+ "tp0_sell_frac": 0.3,
+ "tp0_price_sol_per_token": 3.77570570146019e-06,
+ "tp0_done": false,
+ "stop_loss_after_tp0_frac": 0.0,
+ "time_stop_h": 6.0,
+ "time_stop_after_tp1_h": 24.0,
+ "tp1_pct": 100,
+ "tp1_sell_frac": 0.5,
+ "tp1_price_sol_per_token": 5.393865287800272e-06,
+ "tp1_value_full_holding_sol": 0.10002,
+ "tp1_expected_proceeds_sol": 0.05001,
+ "tp2_pct": 1000,
+ "tp2_sell_frac": 1.0,
+ "tp2_price_sol_per_token": 2.9666259082901495e-05,
+ "tp2_expected_proceeds_sol": 0.110022,
+ "stop_loss_after_tp1_frac": 0.0,
+ "stop_loss_after_tp1_price_sol_per_token": 2.696932643900136e-06,
+ "tp1_done": false,
+ "tp2_done": false,
+ "stake_recovered": false,
+ "partial_exits": [],
+ "realised_partial_pnl_sol": 0.0,
+ "proceeds_so_far_sol": 0.0
+}

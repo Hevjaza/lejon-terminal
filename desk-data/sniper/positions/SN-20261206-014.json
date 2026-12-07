@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261206-014",
+ "strategy": "Sniper",
+ "mint": "99wf1hxxRhja28H1C28ttWbFaRNYNoSjFu3TcjyvJaP7",
+ "symbol": "Miner",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-06T13:14:08Z",
+ "entry_stockholm": "2026-12-06 14:14:08",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 787358682686,
+ "tokens_left_raw": 0,
+ "entry_px": 6.350345922322176e-05,
+ "peak_px": 6.350345922322176e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.028223067,
+ "legs": [
+  {
+   "utc": "2026-12-06T13:14:27Z",
+   "stockholm": "2026-12-06 14:14:27",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 787358682686,
+   "proceeds_sol": 0.028223067,
+   "px": 3.769597747739002e-05,
+   "multiple_vs_entry_px": 0.5936
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-06T13:14:27Z",
+  "multiple": 0.5936,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "2o5peSVqGkZnJHdHdfhhBULVpc36HVWhHvbfiepUVG3R",
+ "creator": "7ufmve7ZSFCzuNcKRunYrGtyb2Ka1MXzkWwf7jZhVsmL",
+ "name": "The Miner",
+ "source": "rpc_logs",
+ "why": "delay 5.0s, others 10.23 SOL, dev 12.6 %, top10ex 19.3 %, same-slot None",
+ "fill": {
+  "delay_s": 5.01,
+  "curve_px": 6.076054044042473e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 727863054038544,
+   "vs": 44225352530,
+   "rs": 14225352530
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 6.076054044042473e-05,
+ "exit": {
+  "utc": "2026-12-06T13:14:27Z",
+  "stockholm": "2026-12-06 14:14:27",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.022276933,
+  "realised_pnl_pct": -44.11
+ }
+}

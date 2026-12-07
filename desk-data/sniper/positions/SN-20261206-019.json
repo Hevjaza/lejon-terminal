@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261206-019",
+ "strategy": "Sniper",
+ "mint": "7VztP3rSt99ie4zjF7njE7DWARbR4sqeWBwJKgZ5pump",
+ "symbol": "DECEMBULL",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-06T13:16:56Z",
+ "entry_stockholm": "2026-12-06 14:16:56",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1294571687732,
+ "tokens_left_raw": 0,
+ "entry_px": 3.862281283750036e-05,
+ "peak_px": 3.862281283750036e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.03505745,
+ "legs": [
+  {
+   "utc": "2026-12-06T13:17:22Z",
+   "stockholm": "2026-12-06 14:17:22",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1294571687732,
+   "proceeds_sol": 0.03505745,
+   "px": 2.8381891077652856e-05,
+   "multiple_vs_entry_px": 0.7348
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-06T13:17:22Z",
+  "multiple": 0.7348,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "7U4rPiebA1CxwVZGhnJoxhWfdyKFjYS3Tyin9PoG6QX9",
+ "creator": "2esSmHAfq4782HtyuZWrtwcqbca79pso196B4hc2rYpV",
+ "name": "Decembull",
+ "source": "pumpportal",
+ "why": "delay 4.9s, others 2.66 SOL, dev 6.1 %, top10ex 14.0 %, same-slot 6",
+ "fill": {
+  "delay_s": 4.85,
+  "curve_px": 3.694293212928835e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 933458054339454,
+   "vs": 34484677547,
+   "rs": 4484677547
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.694293212928835e-05,
+ "exit": {
+  "utc": "2026-12-06T13:17:22Z",
+  "stockholm": "2026-12-06 14:17:22",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.01544255,
+  "realised_pnl_pct": -30.58
+ }
+}

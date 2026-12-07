@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261206-007",
+ "strategy": "Sniper",
+ "mint": "7Qqr9k64YCCxw66k8kLjC2y7w4hy8J42cPMHhHEVpump",
+ "symbol": "Harlod",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-06T12:56:11Z",
+ "entry_stockholm": "2026-12-06 13:56:11",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1449267201857,
+ "tokens_left_raw": 0,
+ "entry_px": 3.4500194260887946e-05,
+ "peak_px": 3.4500194260887946e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.040245195,
+ "legs": [
+  {
+   "utc": "2026-12-06T13:16:11Z",
+   "stockholm": "2026-12-06 14:16:11",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1449267201857,
+   "proceeds_sol": 0.040245195,
+   "px": 2.905124571268565e-05,
+   "multiple_vs_entry_px": 0.8421
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-06T13:16:11Z",
+  "multiple": 0.8421,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "HichWVvjTKVLDEa85mQmiwjGory3RzsnLiDyFndHqCDr",
+ "creator": "BWhSJ1MawsdgseW5D85eNXe3qKdRHn2gdrDLBg181dVy",
+ "name": "Harlod",
+ "source": "rpc_logs",
+ "why": "delay 7.9s, others 1.59 SOL, dev 3.5 %, top10ex 24.4 %, same-slot None",
+ "fill": {
+  "delay_s": 7.95,
+  "curve_px": 3.2996883583895836e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 987697663269814,
+   "vs": 32590944811,
+   "rs": 2590944811
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.2996883583895836e-05,
+ "exit": {
+  "utc": "2026-12-06T13:16:11Z",
+  "stockholm": "2026-12-06 14:16:11",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.010254805,
+  "realised_pnl_pct": -20.31
+ }
+}
