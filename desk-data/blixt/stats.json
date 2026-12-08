@@ -4,11 +4,11 @@
  "started_utc": "2026-12-07T22:58:06Z",
  "pid": 155601,
  "lifetime": {
-  "watch_added": 13151,
-  "pairs_refreshed": 452091,
-  "near_miss": 15507,
-  "candidates": 523,
-  "gated": 506,
+  "watch_added": 13193,
+  "pairs_refreshed": 454285,
+  "near_miss": 15632,
+  "candidates": 524,
+  "gated": 507,
   "kills": 465,
   "kills_cached": 16,
   "gate_pass": 20,
@@ -18,12 +18,12 @@
   "skips": 9
  },
  "session": {
-  "watch_added": 374,
-  "pairs_refreshed": 4738,
+  "watch_added": 416,
+  "pairs_refreshed": 6932,
   "exits": 2,
-  "candidates": 17,
-  "gated": 17,
-  "near_miss": 259,
+  "candidates": 18,
+  "gated": 18,
+  "near_miss": 384,
   "kills": 15
  },
  "kills_by_reason": {
@@ -36,45 +36,45 @@
  "skips_by_reason": {},
  "sources": {
   "ds_boost_latest": {
-   "ok": 7,
+   "ok": 9,
    "err": 0,
-   "last_ok": "2026-12-08T08:16:02Z",
-   "note": "12 solana tokens"
+   "last_ok": "2026-12-08T08:18:02Z",
+   "note": "13 solana tokens"
   },
   "ds_boost_top": {
-   "ok": 7,
+   "ok": 9,
    "err": 0,
-   "last_ok": "2026-12-08T08:16:02Z",
+   "last_ok": "2026-12-08T08:18:02Z",
    "note": "11 solana tokens"
   },
   "ds_profiles": {
-   "ok": 7,
+   "ok": 9,
    "err": 0,
-   "last_ok": "2026-12-08T08:16:02Z",
+   "last_ok": "2026-12-08T08:18:02Z",
    "note": "22 solana tokens"
   },
   "ds_search": {
-   "ok": 7,
+   "ok": 9,
    "err": 0,
-   "last_ok": "2026-12-08T08:16:17Z",
-   "note": "q=pump 17 pairs"
+   "last_ok": "2026-12-08T08:18:17Z",
+   "note": "q=meme 3 pairs"
   },
   "gt_trending": {
-   "ok": 14,
+   "ok": 18,
    "err": 0,
-   "last_ok": "2026-12-08T08:16:04Z",
+   "last_ok": "2026-12-08T08:18:04Z",
    "note": "20 pools"
   },
   "gt_new": {
-   "ok": 14,
+   "ok": 18,
    "err": 0,
-   "last_ok": "2026-12-08T08:16:09Z",
+   "last_ok": "2026-12-08T08:18:09Z",
    "note": "20 pools"
   },
   "ds_tokens": {
-   "ok": 169,
+   "ok": 247,
    "err": 0,
-   "last_ok": "2026-12-08T08:16:34Z"
+   "last_ok": "2026-12-08T08:18:20Z"
   },
   "jup_price": {
    "ok": 1,
@@ -83,6 +83,7 @@
   }
  },
  "last_events": [
+  "2026-12-08 09:18:12 kandidat USFF 5m +434 %",
   "2026-12-08 09:16:34 KILL QC LP measurably removable/unlocked (RugCheck lpLockedPct 6.988155315323621e-10; PumpSwap LP mint 2gXYLuAG.. supply 1445302",
   "2026-12-08 09:16:13 kandidat QC 5m +17 %",
   "2026-12-08 09:16:13 kandidat 平安幸福 5m +60 %",
@@ -96,8 +97,7 @@
   "2026-12-08 09:13:33 KILL ALM LP measurably removable/unlocked (RugCheck lpLockedPct 4.1440801963041817e-10; PumpSwap LP mint 2M589QRj.. supply 243721",
   "2026-12-08 09:13:10 kandidat ALM 5m +18 %",
   "2026-12-08 09:12:33 KILL heh LP measurably removable/unlocked (RugCheck lpLockedPct 9.629972151380037e-10; PumpSwap LP mint 1FGKXUGd.. supply 1048808",
-  "2026-12-08 09:12:33 KILL Xmas Cat LP measurably removable/unlocked (RugCheck lpLockedPct 7.333101703982303e-10; PumpSwap LP mint 2iHGr6uy.. supply 1377316",
-  "2026-12-08 09:12:10 kandidat heh 5m +20 %"
+  "2026-12-08 09:12:33 KILL Xmas Cat LP measurably removable/unlocked (RugCheck lpLockedPct 7.333101703982303e-10; PumpSwap LP mint 2iHGr6uy.. supply 1377316"
  ],
  "rules_version": "Blixt-2 extrem 2026-12-05 (m5 >= +15 %, vol5 >= 2x prior 30-min avg, liq >= 8k, buys5 >= 10 rising 1.2x; A-3 hard kills; 0.05 SOL, max 20 open, daily 10 %; SL -15 %, TP +30 % sells 50 %, trail 18 %, time 50 min)",
  "thresholds": {
@@ -116,22 +116,22 @@
   "max_open": 20,
   "daily_loss_pct": 10.0
  },
- "heartbeat_utc": "2026-12-08T08:16:34Z",
- "heartbeat_stockholm": "2026-12-08 09:16:34",
- "session_minutes": 558.5,
+ "heartbeat_utc": "2026-12-08T08:18:20Z",
+ "heartbeat_stockholm": "2026-12-08 09:18:20",
+ "session_minutes": 560.2,
  "per_minute": {
-  "watch_added": 0.67,
-  "pairs_refreshed": 8.48,
+  "watch_added": 0.74,
+  "pairs_refreshed": 12.37,
   "exits": 0.0,
   "candidates": 0.03,
   "gated": 0.03,
-  "near_miss": 0.46,
+  "near_miss": 0.69,
   "kills": 0.03
  },
  "http_429": 0,
- "watchlist": 298,
- "gt_pools": 198,
- "pending_gates": 2,
+ "watchlist": 340,
+ "gt_pools": 238,
+ "pending_gates": 3,
  "open": 0,
  "equity_sol": 2.94966,
  "daily": {

@@ -1,0 +1,44 @@
+{
+ "ticket": "SN-20261208-004",
+ "strategy": "Sniper",
+ "mint": "8MkEHsdbgZM2Q6yCgPhhAHDSpWC1JDnTpAgeWB6cpump",
+ "symbol": "chin",
+ "status": "OPEN",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T08:17:09Z",
+ "entry_stockholm": "2026-12-08 09:17:09",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1402303231465,
+ "tokens_left_raw": 1402303231465,
+ "entry_px": 3.5655626313978114e-05,
+ "peak_px": 3.5655626313978114e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0,
+ "legs": [],
+ "last_mark": {
+  "utc": "2026-12-08T08:18:27Z",
+  "multiple": 0.7831,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "G6And53byiWYiGDTchRqvtKYpwR8kApZwRQSfUmtRvqS",
+ "creator": "J5367GMq5x5YHqkCh2zSwEJwS4gtvBCm1aSJhJ7iKEc3",
+ "name": "chin",
+ "source": "pumpportal",
+ "why": "delay 8.9s, others 0.17 SOL, dev 9.6 %, top10ex 10.1 %, same-slot None",
+ "fill": {
+  "delay_s": 8.9,
+  "curve_px": 3.410281222976974e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 971550526706334,
+   "vs": 33132605184,
+   "rs": 3132605184
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.410281222976974e-05
+}
