@@ -1,0 +1,249 @@
+{
+ "ticket": "SOL-20261207-004",
+ "mint": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech",
+ "status": "CLOSED",
+ "label": "SIMULATED (Jupiter quote, desk-side)",
+ "caveat": "optimistic: ignores bots/MEV, failed or delayed txs and quote drift; no real transaction",
+ "approved_method": "desk-side simulated fill approved by Hevar t22u (2026-10-28); repo paper path unavailable, repo untouched",
+ "risk_basis": "research/RISK-SOL-20261207-004.md",
+ "risk_verdict": "CLEAR",
+ "conditions_met_flag": false,
+ "entry_utc": "2026-12-07T20:24:05Z",
+ "entry_stockholm": "2026-12-07 21:24:05",
+ "size_sol": 0.05,
+ "entry_fee_sol": 1e-05,
+ "cost_sol": 0.05001,
+ "tokens_raw": 0,
+ "tokens_ui": 0.0,
+ "decimals": 9,
+ "entry_price_sol_per_token": 1.4942434252206331e-06,
+ "stop_loss_frac": -0.3,
+ "stop_loss_price_sol_per_token": 1.0459703976544432e-06,
+ "stop_loss_value_sol": 0.035007,
+ "tokens_raw_initial": 33468442394261,
+ "tokens_ui_initial": 33468.442394261,
+ "max_loss_check": {
+  "loss_at_stop_sol": 0.01502,
+  "limit_sol": 0.15,
+  "ok": true,
+  "note": "a gap through the stop between marks can lose more; checked again on exit"
+ },
+ "entry_quote": {
+  "quote_utc": "2026-12-07T20:24:05Z",
+  "context_slot": 478720747,
+  "route": [
+   "Meteora DAMM v2"
+  ],
+  "in_lamports": 50000000,
+  "out_tokens_raw": 33468442394261,
+  "decimals": 9,
+  "decimals_source": "rpc",
+  "min_out_tokens_raw_at_tolerance": 32464389122434,
+  "slippage_tolerance_bps": 300,
+  "measured_slippage_pct": 0.0252,
+  "jupiter_priceImpactPct_raw": "0.0444895172593576396927233798",
+  "ref_quote_in_lamports": 1000000,
+  "ref_quote_out_raw": 669537862831,
+  "swap_usd_value": "2.980824754436790"
+ },
+ "checkpoints": {
+  "+5m": {
+   "due_utc": "2026-12-07T20:29:05Z",
+   "filled": true,
+   "utc": "2026-12-07T20:29:06Z",
+   "multiple": 1.1749,
+   "pct": 17.493,
+   "exit_value_sol": 0.058758363,
+   "price_sol_per_token": 1.755634824824581e-06,
+   "lag_sec": 0,
+   "late": false
+  },
+  "+15m": {
+   "due_utc": "2026-12-07T20:39:05Z",
+   "filled": true,
+   "utc": "2026-12-07T20:39:06Z",
+   "multiple": 1.0074,
+   "pct": 0.744,
+   "exit_value_sol": 0.050382309,
+   "price_sol_per_token": 1.505367605892508e-06,
+   "lag_sec": 1,
+   "late": false
+  },
+  "+60m": {
+   "due_utc": "2026-12-07T21:24:05Z",
+   "filled": true,
+   "utc": "2026-12-07T21:24:06Z",
+   "multiple": 0.9431,
+   "pct": -5.691,
+   "exit_value_sol": 0.047164094,
+   "price_sol_per_token": 1.4092109051387303e-06,
+   "lag_sec": 1,
+   "late": false
+  }
+ },
+ "marks": [
+  {
+   "utc": "2026-12-07T20:26:57Z",
+   "exit_value_sol": 0.053077009,
+   "remaining_cost_basis_sol": 0.05001,
+   "unrealised_pnl_sol": 0.003067009,
+   "realised_partial_pnl_sol": 0.0,
+   "trade_total_pnl_sol": 0.003067009,
+   "pct": 6.133,
+   "multiple": 1.0613,
+   "tokens_held_frac": 1.0,
+   "price_sol_per_token": 1.5858822581209029e-06,
+   "route": [
+    "Meteora DAMM v2"
+   ],
+   "context_slot": 478721551
+  },
+  {
+   "utc": "2026-12-07T20:29:06Z",
+   "exit_value_sol": 0.058758363,
+   "remaining_cost_basis_sol": 0.05001,
+   "unrealised_pnl_sol": 0.008748363,
+   "realised_partial_pnl_sol": 0.0,
+   "trade_total_pnl_sol": 0.008748363,
+   "pct": 17.493,
+   "multiple": 1.1749,
+   "tokens_held_frac": 1.0,
+   "price_sol_per_token": 1.755634824824581e-06,
+   "route": [
+    "Meteora DAMM v2"
+   ],
+   "context_slot": 478722157
+  },
+  {
+   "utc": "2026-12-07T20:39:06Z",
+   "exit_value_sol": 0.050382309,
+   "remaining_cost_basis_sol": 0.05001,
+   "unrealised_pnl_sol": 0.000372309,
+   "realised_partial_pnl_sol": 0.0,
+   "trade_total_pnl_sol": 0.000372309,
+   "pct": 0.744,
+   "multiple": 1.0074,
+   "tokens_held_frac": 1.0,
+   "price_sol_per_token": 1.505367605892508e-06,
+   "route": [
+    "Meteora DAMM v2"
+   ],
+   "context_slot": 478724964
+  },
+  {
+   "utc": "2026-12-07T21:24:06Z",
+   "exit_value_sol": 0.047164094,
+   "remaining_cost_basis_sol": 0.05001,
+   "unrealised_pnl_sol": -0.002845906,
+   "realised_partial_pnl_sol": 0.0,
+   "trade_total_pnl_sol": -0.002845906,
+   "pct": -5.691,
+   "multiple": 0.9431,
+   "tokens_held_frac": 1.0,
+   "price_sol_per_token": 1.4092109051387303e-06,
+   "route": [
+    "Meteora DAMM v2"
+   ],
+   "context_slot": 478737652
+  },
+  {
+   "utc": "2026-12-07T21:56:09Z",
+   "exit_value_sol": 0.031980231,
+   "remaining_cost_basis_sol": 0.05001,
+   "unrealised_pnl_sol": -0.018029769,
+   "realised_partial_pnl_sol": 0.0,
+   "trade_total_pnl_sol": -0.018029769,
+   "pct": -36.052,
+   "multiple": 0.6395,
+   "tokens_held_frac": 1.0,
+   "price_sol_per_token": 9.555338913974618e-07,
+   "route": [
+    "Meteora DAMM v2"
+   ],
+   "context_slot": 478746651
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:56:09Z",
+  "exit_value_sol": 0.031980231,
+  "remaining_cost_basis_sol": 0.05001,
+  "unrealised_pnl_sol": -0.018029769,
+  "realised_partial_pnl_sol": 0.0,
+  "trade_total_pnl_sol": -0.018029769,
+  "pct": -36.052,
+  "multiple": 0.6395,
+  "tokens_held_frac": 1.0,
+  "price_sol_per_token": 9.555338913974618e-07,
+  "route": [
+   "Meteora DAMM v2"
+  ],
+  "context_slot": 478746651
+ },
+ "exit": {
+  "utc": "2026-12-07T21:56:09Z",
+  "stockholm": "2026-12-07 22:56:09",
+  "reason": "STOP-LOSS -30 % vs entry (whole holding; simulated sell at token->SOL quote)",
+  "final_leg": "SL",
+  "proceeds_sol": 0.031980231,
+  "final_leg_proceeds_sol": 0.031980231,
+  "exit_fee_sol": 1e-05,
+  "legs": 1,
+  "realised_pnl_sol": -0.018029769,
+  "realised_pnl_pct": -36.052,
+  "multiple": 0.6395,
+  "route": [
+   "Meteora DAMM v2"
+  ],
+  "context_slot": 478746651,
+  "label": "SIMULATED (Jupiter quote, desk-side)",
+  "max_loss_breached": false
+ },
+ "notes": "a3_loop (script, A-3 extrem, Hevar t465u)",
+ "rules_version": "A-3 (l\u00f6s) 2026-12-05 (TP0 +40 % sells 30 % then BE stop; TP1 +100 % sells 50 %; TP2 +1000 % sells rest; SL -30 %; time stop 6 h / 24 h after TP1)",
+ "take_profit_plan": "A-3: TP0 +40 % sells 30 % then break-even stop; TP1 +100 % sells 50 % of the original; TP2 +1000 % sells the rest; time stop 6 h without TP1 (24 h after TP1)",
+ "tp0_pct": 40,
+ "tp0_sell_frac": 0.3,
+ "tp0_price_sol_per_token": 2.0919407953088863e-06,
+ "tp0_done": false,
+ "stop_loss_after_tp0_frac": 0.0,
+ "time_stop_h": 6.0,
+ "time_stop_after_tp1_h": 24.0,
+ "tp1_pct": 100,
+ "tp1_sell_frac": 0.5,
+ "tp1_price_sol_per_token": 2.9884868504412663e-06,
+ "tp1_value_full_holding_sol": 0.10002,
+ "tp1_expected_proceeds_sol": 0.05001,
+ "tp2_pct": 1000,
+ "tp2_sell_frac": 1.0,
+ "tp2_price_sol_per_token": 1.6436677677426965e-05,
+ "tp2_expected_proceeds_sol": 0.110022,
+ "stop_loss_after_tp1_frac": 0.0,
+ "stop_loss_after_tp1_price_sol_per_token": 1.4942434252206331e-06,
+ "tp1_done": false,
+ "tp2_done": false,
+ "stake_recovered": false,
+ "partial_exits": [
+  {
+   "leg": "SL",
+   "utc": "2026-12-07T21:56:09Z",
+   "stockholm": "2026-12-07 22:56:09",
+   "reason": "STOP-LOSS -30 % vs entry (whole holding; simulated sell at token->SOL quote)",
+   "tokens_sold_raw": 33468442394261,
+   "tokens_sold_ui": 33468.442394261,
+   "frac_of_initial": 1.0,
+   "proceeds_sol": 0.031980231,
+   "exit_fee_sol": 1e-05,
+   "cost_basis_sol": 0.05001,
+   "realised_pnl_sol": -0.018029769,
+   "multiple": 0.6395,
+   "route": [
+    "Meteora DAMM v2"
+   ],
+   "context_slot": 478746651,
+   "label": "SIMULATED (Jupiter quote, desk-side)",
+   "fill_source": "mark quote"
+  }
+ ],
+ "realised_partial_pnl_sol": -0.018029769,
+ "proceeds_so_far_sol": 0.031980231
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-092",
+ "strategy": "Sniper",
+ "mint": "CdPn7GQBX7QMsDGqr3pbRSb9qagEK1Qoh39KyDS6pump",
+ "symbol": "PUGGY",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:45:18Z",
+ "entry_stockholm": "2026-12-07 22:45:18",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1573952628278,
+ "tokens_left_raw": 0,
+ "entry_px": 3.17671568392138e-05,
+ "peak_px": 3.17671568392138e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042027245,
+ "legs": [
+  {
+   "utc": "2026-12-07T22:05:37Z",
+   "stockholm": "2026-12-07 23:05:37",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1573952628278,
+   "proceeds_sol": 0.042027245,
+   "px": 2.7919806960340138e-05,
+   "multiple_vs_entry_px": 0.8789
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T22:05:37Z",
+  "multiple": 0.8789,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "FhNJ1kUmv5pZsUro5Vr3XH3S3NBtQ73UnpxyEpWoLBtY",
+ "creator": "CFPvm2sJ2p4BfHSTqFVkwoSDgZLKfzbgNZUvuGXUWnqG",
+ "name": "Puggy Wuggy",
+ "source": "pumpportal",
+ "why": "delay 5.2s, others 0.48 SOL, dev 2.8 %, top10ex 4.4 %, same-slot 0",
+ "fill": {
+  "delay_s": 5.22,
+  "curve_px": 3.0380997796304325e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1029341474321298,
+   "vs": 31272421063,
+   "rs": 1272421063
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.0380997796304325e-05,
+ "exit": {
+  "utc": "2026-12-07T22:05:37Z",
+  "stockholm": "2026-12-07 23:05:37",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.008472755,
+  "realised_pnl_pct": -16.78
+ }
+}

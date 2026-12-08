@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-074",
+ "strategy": "Sniper",
+ "mint": "2qtNnxJtrcdonYGhvNUUnJfEzRL4hVRvSqUVJCB8p5Md",
+ "symbol": "PATRICK",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:29:38Z",
+ "entry_stockholm": "2026-12-07 22:29:38",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1586317132872,
+ "tokens_left_raw": 0,
+ "entry_px": 3.151954862233371e-05,
+ "peak_px": 3.151954862233371e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042358123,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:51:03Z",
+   "stockholm": "2026-12-07 22:51:03",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1586317132872,
+   "proceeds_sol": 0.042358123,
+   "px": 2.7917720085105978e-05,
+   "multiple_vs_entry_px": 0.8857
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:51:03Z",
+  "multiple": 0.8857,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "FYWy8R5yP4JVgE96Xo7cniZsMzyzrfpta6SGyNtLjYWq",
+ "creator": "Gu6eqFpUEghVAJz9RwKSrMxpJvTofxyhPKDmQy6W7pis",
+ "name": "PATRICK",
+ "source": "pumpportal",
+ "why": "delay 6.2s, others 1.05 SOL, dev 0.4 %, top10ex 4.0 %, same-slot 5",
+ "fill": {
+  "delay_s": 6.22,
+  "curve_px": 3.014400752992778e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1033379861024558,
+   "vs": 31150210312,
+   "rs": 1150210312
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.014400752992778e-05,
+ "exit": {
+  "utc": "2026-12-07T21:51:03Z",
+  "stockholm": "2026-12-07 22:51:03",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.008141877,
+  "realised_pnl_pct": -16.12
+ }
+}

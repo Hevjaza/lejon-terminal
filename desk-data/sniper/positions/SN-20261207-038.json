@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-038",
+ "strategy": "Sniper",
+ "mint": "UbdzWR5hc7jX1fdZLLCu5GF8g4Yk2ZXje2DHCVppump",
+ "symbol": "BITCOINER",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T13:26:31Z",
+ "entry_stockholm": "2026-12-07 14:26:31",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1581262202115,
+ "tokens_left_raw": 0,
+ "entry_px": 3.1620309353580355e-05,
+ "peak_px": 3.1620309353580355e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042221753,
+ "legs": [
+  {
+   "utc": "2026-12-07T14:36:26Z",
+   "stockholm": "2026-12-07 15:36:26",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1581262202115,
+   "proceeds_sol": 0.042221753,
+   "px": 2.7917851406158477e-05,
+   "multiple_vs_entry_px": 0.8829
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T14:36:26Z",
+  "multiple": 0.8829,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "Ghhr6ifR1uS92KFWxakm7CQ8YVP6RvobtPgnkLLv19dz",
+ "creator": "3bGKFzAzqHvDDoRFFjhAMh8BidscEptM8hohF7jatqRh",
+ "name": "Bitcoiner",
+ "source": "rpc_logs",
+ "why": "delay 6.7s, others 0.90 SOL, dev 1.1 %, top10ex 0.0 %, same-slot 3",
+ "fill": {
+  "delay_s": 6.7,
+  "curve_px": 3.0240447344864783e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1031730769230772,
+   "vs": 31200000001,
+   "rs": 1200000001
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.0240447344864783e-05,
+ "exit": {
+  "utc": "2026-12-07T14:36:26Z",
+  "stockholm": "2026-12-07 15:36:26",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.008278247,
+  "realised_pnl_pct": -16.39
+ }
+}

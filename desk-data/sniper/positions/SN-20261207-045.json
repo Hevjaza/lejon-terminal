@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261207-045",
+ "strategy": "Sniper",
+ "mint": "FNSdcac4CS3SVMWo7J98ByVwQY3nRTmEAYbpY4MJpump",
+ "symbol": "Jackson",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T20:25:36Z",
+ "entry_stockholm": "2026-12-07 21:25:36",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1336996693265,
+ "tokens_left_raw": 0,
+ "entry_px": 3.739725030874832e-05,
+ "peak_px": 0.00034562285453359375,
+ "tp_done": true,
+ "proceeds_sol": 0.436181605,
+ "legs": [
+  {
+   "utc": "2026-12-07T20:38:25Z",
+   "stockholm": "2026-12-07 21:38:25",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 668498346632,
+   "proceeds_sol": 0.222679375,
+   "px": 0.0003442248236774819,
+   "multiple_vs_entry_px": 9.2045
+  },
+  {
+   "utc": "2026-12-07T20:46:17Z",
+   "stockholm": "2026-12-07 21:46:17",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 668498346633,
+   "proceeds_sol": 0.21350223,
+   "px": 0.0003307918347772616,
+   "multiple_vs_entry_px": 8.8454
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T20:46:17Z",
+  "multiple": 8.8454,
+  "peak_multiple": 9.2419,
+  "migrated": false
+ },
+ "curve": "9SeMKXKHQ1KmhVgqh3cU5eeUzdTH7w9qGeQuLu73a6c7",
+ "creator": "6qov51Y23XG1C98hJszbDPAudtrtk9ksFm7uJw2LGr8H",
+ "name": "Jackson's Red Jacket",
+ "source": "rpc_logs",
+ "why": "delay 3.2s, others 0.18 SOL, dev 11.9 %, top10ex 12.4 %, same-slot None",
+ "fill": {
+  "delay_s": 3.18,
+  "curve_px": 3.576984300867526e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 948641175969665,
+   "vs": 33932745936,
+   "rs": 3932745936
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.576984300867526e-05,
+ "exit": {
+  "utc": "2026-12-07T20:46:17Z",
+  "stockholm": "2026-12-07 21:46:17",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": 0.385681605,
+  "realised_pnl_pct": 763.73
+ }
+}

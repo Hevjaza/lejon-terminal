@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-034",
+ "strategy": "Sniper",
+ "mint": "ANqCoXbMNq3et5X1MKzkrvgCmwjH6EHDT76aEwuipump",
+ "symbol": "FTS",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T12:38:32Z",
+ "entry_stockholm": "2026-12-07 13:38:32",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1445230466039,
+ "tokens_left_raw": 0,
+ "entry_px": 3.459655824792911e-05,
+ "peak_px": 3.459655824792911e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.038551459,
+ "legs": [
+  {
+   "utc": "2026-12-07T13:05:29Z",
+   "stockholm": "2026-12-07 14:05:29",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1445230466039,
+   "proceeds_sol": 0.038551459,
+   "px": 2.792138600120758e-05,
+   "multiple_vs_entry_px": 0.8071
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T13:05:29Z",
+  "multiple": 0.8071,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "BEfxGk2WP6bU9eZcQcLDRgMQkir3SkzXkrggxKTSibmQ",
+ "creator": "2c8wCdZu3E9CUJw7sCzqQCjB6J7GfRXHAxr8hPZXgZDZ",
+ "name": "Fuck Tim Sweeney",
+ "source": "pumpportal",
+ "why": "delay 6.0s, others 0.17 SOL, dev 8.2 %, top10ex 8.2 %, same-slot None",
+ "fill": {
+  "delay_s": 5.97,
+  "curve_px": 3.308911841922326e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 986320114712990,
+   "vs": 32636463075,
+   "rs": 2636463075
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.308911841922326e-05,
+ "exit": {
+  "utc": "2026-12-07T13:05:29Z",
+  "stockholm": "2026-12-07 14:05:29",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.011948541,
+  "realised_pnl_pct": -23.66
+ }
+}

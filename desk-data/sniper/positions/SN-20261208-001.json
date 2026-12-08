@@ -1,0 +1,44 @@
+{
+ "ticket": "SN-20261208-001",
+ "strategy": "Sniper",
+ "mint": "Ed2aTzqoYNZSZVHXyHSfMYnFQRrYYmfkQUN6Go7Npump",
+ "symbol": "Pois",
+ "status": "OPEN",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T08:14:07Z",
+ "entry_stockholm": "2026-12-08 09:14:07",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 953030112356,
+ "tokens_left_raw": 953030112356,
+ "entry_px": 5.2464239431421796e-05,
+ "peak_px": 5.2464239431421796e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0,
+ "legs": [],
+ "last_mark": {
+  "utc": "2026-12-08T08:15:21Z",
+  "multiple": 0.9553,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "BQ8YHgsLyNYVSAzrhW79HZJqNjgA99MGp42cvZN5rzwY",
+ "creator": "38RsuTKwR6KnaYNBjrvnXn8tDC9D21HSMg8xLxFi6zsn",
+ "name": "Pois",
+ "source": "pumpportal",
+ "why": "delay 9.8s, others 10.20 SOL, dev 0.0 %, top10ex 27.2 %, same-slot 3",
+ "fill": {
+  "delay_s": 9.8,
+  "curve_px": 5.01925286497106e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 800831137170288,
+   "vs": 40195739796,
+   "rs": 10195739796
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.01925286497106e-05
+}

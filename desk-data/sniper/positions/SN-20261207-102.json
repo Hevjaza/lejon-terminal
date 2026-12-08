@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261207-102",
+ "strategy": "Sniper",
+ "mint": "35G2NGbfzNem1zLuD95xkDCZUwe5B1Rij3uUwVxvpump",
+ "symbol": "NUMS",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T22:22:50Z",
+ "entry_stockholm": "2026-12-07 23:22:50",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 898528485704,
+ "tokens_left_raw": 0,
+ "entry_px": 5.56465385299664e-05,
+ "peak_px": 8.588820626695263e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.066068491,
+ "legs": [
+  {
+   "utc": "2026-12-07T22:27:13Z",
+   "stockholm": "2026-12-07 23:27:13",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 449264242852,
+   "proceeds_sol": 0.036869489,
+   "px": 8.588820626695263e-05,
+   "multiple_vs_entry_px": 1.5435
+  },
+  {
+   "utc": "2026-12-07T22:28:36Z",
+   "stockholm": "2026-12-07 23:28:36",
+   "reason": "TRAILING-STOP 20 % under peak (1.54x)",
+   "tokens_sold_raw": 449264242852,
+   "proceeds_sol": 0.029199002,
+   "px": 6.83088262636899e-05,
+   "multiple_vs_entry_px": 1.2275
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T22:28:36Z",
+  "multiple": 1.2275,
+  "peak_multiple": 1.5435,
+  "migrated": false
+ },
+ "curve": "4Gp3js4XqbrtKMpK7Nj944CGvqxh3C9iJWBwroTaHeJA",
+ "creator": "918XQDdFih2RFyU8srcsM6EBAJp5X75BUuL6g74SuwY7",
+ "name": "Quantum Nums",
+ "source": "rpc_logs",
+ "why": "delay 4.3s, others 11.11 SOL, dev 1.0 %, top10ex 18.2 %, same-slot None",
+ "fill": {
+  "delay_s": 4.34,
+  "curve_px": 5.323892991417902e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 777581339383282,
+   "vs": 41397598430,
+   "rs": 11397598430
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.323892991417902e-05,
+ "exit": {
+  "utc": "2026-12-07T22:28:36Z",
+  "stockholm": "2026-12-07 23:28:36",
+  "reason": "TRAILING-STOP 20 % under peak (1.54x)",
+  "realised_pnl_sol": 0.015568491,
+  "realised_pnl_pct": 30.83
+ }
+}

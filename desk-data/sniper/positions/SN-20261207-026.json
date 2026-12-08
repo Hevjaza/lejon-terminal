@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-026",
+ "strategy": "Sniper",
+ "mint": "DcRNzpLJt8L3HhGaY7e2RqZhMuqL2b3uoDEQTMWjpump",
+ "symbol": "SATOSHI",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T10:38:38Z",
+ "entry_stockholm": "2026-12-07 11:38:38",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1648704184048,
+ "tokens_left_raw": 0,
+ "entry_px": 3.0326847280290708e-05,
+ "peak_px": 3.0326847280290708e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044041071,
+ "legs": [
+  {
+   "utc": "2026-12-07T12:37:20Z",
+   "stockholm": "2026-12-07 13:37:20",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1648704184048,
+   "proceeds_sol": 0.044041071,
+   "px": 2.7916099361769628e-05,
+   "multiple_vs_entry_px": 0.9205
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T12:37:20Z",
+  "multiple": 0.9205,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "Frq5X6rc2MkVu87eWf6B5Cxyh5QGsDuV5BSP88GX9LL4",
+ "creator": "E3Dibv8wBkwoBN19R38uomyBmxnG3n1qhAszntGHht3h",
+ "name": "SATOSHI",
+ "source": "pumpportal",
+ "why": "delay 5.2s, others 0.27 SOL, dev 1.0 %, top10ex 1.9 %, same-slot 0",
+ "fill": {
+  "delay_s": 5.2,
+  "curve_px": 2.900246217312971e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1053520653026087,
+   "vs": 30554692888,
+   "rs": 554692888
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.900246217312971e-05,
+ "exit": {
+  "utc": "2026-12-07T12:37:20Z",
+  "stockholm": "2026-12-07 13:37:20",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.006458929,
+  "realised_pnl_pct": -12.79
+ }
+}

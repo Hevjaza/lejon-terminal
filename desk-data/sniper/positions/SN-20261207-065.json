@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-065",
+ "strategy": "Sniper",
+ "mint": "ZsMfVZkzPhn7hu1qjGtWMwqwkmyc3amcYRsF2y3pump",
+ "symbol": "ELONSAN",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:19:20Z",
+ "entry_stockholm": "2026-12-07 22:19:20",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1458693321803,
+ "tokens_left_raw": 0,
+ "entry_px": 3.427725297199422e-05,
+ "peak_px": 3.427725297199422e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.039179317,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:39:22Z",
+   "stockholm": "2026-12-07 22:39:22",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1458693321803,
+   "proceeds_sol": 0.039179317,
+   "px": 2.8108457380879196e-05,
+   "multiple_vs_entry_px": 0.82
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:39:22Z",
+  "multiple": 0.82,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "4HL7F6F8irwDd1aY6BEqGvmBc79pzX6tisazHaqqq2c1",
+ "creator": "3GUnPoUffL6EFX5St4uYG49a7Z7TkAgGiRePQy4Gb1kP",
+ "name": "elonsan",
+ "source": "pumpportal",
+ "why": "delay 7.0s, others 1.79 SOL, dev 2.4 %, top10ex 8.2 %, same-slot 4",
+ "fill": {
+  "delay_s": 7.05,
+  "curve_px": 3.2783495599415796e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 990906914227258,
+   "vs": 32485392462,
+   "rs": 2485392462
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.2783495599415796e-05,
+ "exit": {
+  "utc": "2026-12-07T21:39:22Z",
+  "stockholm": "2026-12-07 22:39:22",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.011320683,
+  "realised_pnl_pct": -22.42
+ }
+}

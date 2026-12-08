@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-021",
+ "strategy": "Sniper",
+ "mint": "3J7CZ8KpRbpyZegFse2jb6R4ooeMBjxUZxqAf839pump",
+ "symbol": "BROKIE",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:46:02Z",
+ "entry_stockholm": "2026-12-07 09:46:02",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1677399009643,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9808053845603184e-05,
+ "peak_px": 2.9808053845603184e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044928011,
+ "legs": [
+  {
+   "utc": "2026-12-07T10:34:56Z",
+   "stockholm": "2026-12-07 11:34:56",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1677399009643,
+   "proceeds_sol": 0.044928011,
+   "px": 2.7984925672958294e-05,
+   "multiple_vs_entry_px": 0.9388
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T10:34:56Z",
+  "multiple": 0.9388,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "6fHLPzUqcve8reNAc4mRxcwQA3TnKuYP7GAfssy96kKq",
+ "creator": "FL4eQNU3hXePyHTSpNEDMrn24hkrhNP9Gb527uwBfm2",
+ "name": "BROKIE",
+ "source": "rpc_logs",
+ "why": "delay 4.2s, others 0.25 SOL, dev 0.1 %, top10ex 1.0 %, same-slot 0",
+ "fill": {
+  "delay_s": 4.22,
+  "curve_px": 2.850592583400568e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1062656524169569,
+   "vs": 30292008065,
+   "rs": 292008065
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.850592583400568e-05,
+ "exit": {
+  "utc": "2026-12-07T10:34:56Z",
+  "stockholm": "2026-12-07 11:34:56",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005571989,
+  "realised_pnl_pct": -11.03
+ }
+}

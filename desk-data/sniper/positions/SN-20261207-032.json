@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-032",
+ "strategy": "Sniper",
+ "mint": "2HiqPkvaqm8GUbXGd3yAcayiCSAnLJ9ekbGnrwDjtQ4D",
+ "symbol": "Samsung",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T10:49:58Z",
+ "entry_stockholm": "2026-12-07 11:49:58",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1468490365732,
+ "tokens_left_raw": 0,
+ "entry_px": 3.4048572034775623e-05,
+ "peak_px": 3.4048572034775623e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.039679441,
+ "legs": [
+  {
+   "utc": "2026-12-07T12:37:20Z",
+   "stockholm": "2026-12-07 13:37:20",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1468490365732,
+   "proceeds_sol": 0.039679441,
+   "px": 2.8272851319121297e-05,
+   "multiple_vs_entry_px": 0.8304
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T12:37:20Z",
+  "multiple": 0.8304,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "dKZgNXee9qJfPx5yBcrwmJxTKBXjkNohoRGzAmmKuwH",
+ "creator": "AYy9aask9mgDiGThrtSAYajrxn4nCRVa4jbVpFrniJPG",
+ "name": "SAMSUNG",
+ "source": "pumpportal",
+ "why": "delay 4.8s, others 0.11 SOL, dev 7.5 %, top10ex 7.9 %, same-slot 0",
+ "fill": {
+  "delay_s": 4.76,
+  "curve_px": 3.256461446549671e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 994231498281801,
+   "vs": 32376765431,
+   "rs": 2376765431
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.256461446549671e-05,
+ "exit": {
+  "utc": "2026-12-07T12:37:20Z",
+  "stockholm": "2026-12-07 13:37:20",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.010820559,
+  "realised_pnl_pct": -21.43
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-029",
+ "strategy": "Sniper",
+ "mint": "2omx5FjbspsocshWBsV5YkHbYSHEcodkENCH2VDwpump",
+ "symbol": "THORVALD",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T10:41:02Z",
+ "entry_stockholm": "2026-12-07 11:41:02",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1670616863561,
+ "tokens_left_raw": 0,
+ "entry_px": 2.992906458122457e-05,
+ "peak_px": 2.992906458122457e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044959224,
+ "legs": [
+  {
+   "utc": "2026-12-07T12:37:20Z",
+   "stockholm": "2026-12-07 13:37:20",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1670616863561,
+   "proceeds_sol": 0.044959224,
+   "px": 2.8117841561354402e-05,
+   "multiple_vs_entry_px": 0.9395
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T12:37:20Z",
+  "multiple": 0.9395,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "2wP3w31ktf5QeLAigFzm7Seuti5yoCjYDJRx1gEkCooH",
+ "creator": "FtZsUhULXRKjE5VuU67vb8QLDaU65mgdTj4HJaXkyr1D",
+ "name": "Thorvald",
+ "source": "pumpportal",
+ "why": "delay 6.9s, others 0.25 SOL, dev 0.4 %, top10ex 1.2 %, same-slot 0",
+ "fill": {
+  "delay_s": 6.88,
+  "curve_px": 2.8621744697554046e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1060504306838917,
+   "vs": 30353483521,
+   "rs": 353483521
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8621744697554046e-05,
+ "exit": {
+  "utc": "2026-12-07T12:37:20Z",
+  "stockholm": "2026-12-07 13:37:20",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005540776,
+  "realised_pnl_pct": -10.97
+ }
+}

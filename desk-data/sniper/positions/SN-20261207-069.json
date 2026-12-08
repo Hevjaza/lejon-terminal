@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261207-069",
+ "strategy": "Sniper",
+ "mint": "2FAZTijsrjqRPQ1rxhLYQoWHezT7aEsqkkgRy3N1pump",
+ "symbol": "SANTSEM",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:21:50Z",
+ "entry_stockholm": "2026-12-07 22:21:50",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 663705740754,
+ "tokens_left_raw": 0,
+ "entry_px": 7.533459021041119e-05,
+ "peak_px": 0.00013648304463321237,
+ "tp_done": true,
+ "proceeds_sol": 0.072919198,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:22:03Z",
+   "stockholm": "2026-12-07 22:22:03",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 331852870377,
+   "proceeds_sol": 0.039048609,
+   "px": 0.0001230667552489976,
+   "multiple_vs_entry_px": 1.6336
+  },
+  {
+   "utc": "2026-12-07T21:22:24Z",
+   "stockholm": "2026-12-07 22:22:24",
+   "reason": "TRAILING-STOP 20 % under peak (1.81x)",
+   "tokens_sold_raw": 331852870377,
+   "proceeds_sol": 0.033870589,
+   "px": 0.00010702327102357753,
+   "multiple_vs_entry_px": 1.4206
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:22:24Z",
+  "multiple": 1.4206,
+  "peak_multiple": 1.8117,
+  "migrated": false
+ },
+ "curve": "H62Bm4W76RLPUWjzS4R82Dckpqny2Q39WRSZRm9u87fM",
+ "creator": "GUL9MtBX72mhJWorxoTiFFSxTVGg4AW9vk1PwH2hZEKF",
+ "name": "The Black Santa",
+ "source": "pumpportal",
+ "why": "delay 9.6s, others 18.07 SOL, dev 0.4 %, top10ex 19.1 %, same-slot None",
+ "fill": {
+  "delay_s": 9.6,
+  "curve_px": 7.208723227709827e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 668238222239305,
+   "vs": 48171443943,
+   "rs": 18171443943
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 7.208723227709827e-05,
+ "exit": {
+  "utc": "2026-12-07T21:22:24Z",
+  "stockholm": "2026-12-07 22:22:24",
+  "reason": "TRAILING-STOP 20 % under peak (1.81x)",
+  "realised_pnl_sol": 0.022419198,
+  "realised_pnl_pct": 44.39
+ }
+}

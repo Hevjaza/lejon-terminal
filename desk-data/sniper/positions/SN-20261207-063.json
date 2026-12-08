@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-063",
+ "strategy": "Sniper",
+ "mint": "HCiYvDTRcDdero9ZZZoQoivjDuZjAGLrAQNB9Lxrpump",
+ "symbol": "BUYCRYPTO",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:18:19Z",
+ "entry_stockholm": "2026-12-07 22:18:19",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1554086631880,
+ "tokens_left_raw": 0,
+ "entry_px": 3.217323859192734e-05,
+ "peak_px": 3.217323859192734e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.041488599,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:38:20Z",
+   "stockholm": "2026-12-07 22:38:20",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1554086631880,
+   "proceeds_sol": 0.041488599,
+   "px": 2.7918557451150242e-05,
+   "multiple_vs_entry_px": 0.8678
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:38:20Z",
+  "multiple": 0.8678,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "3FoE9KtnKELk1ZYX8j7th2qwDuQtj92Wg6ZPeA1LeoW5",
+ "creator": "7bKqdM6iEFxb8gSiH4zjLd1cfeR6CjW7guNjnftrJc85",
+ "name": "Buy Crypto",
+ "source": "pumpportal",
+ "why": "delay 8.9s, others 0.98 SOL, dev 1.7 %, top10ex 5.0 %, same-slot 1",
+ "fill": {
+  "delay_s": 8.91,
+  "curve_px": 3.076966750135382e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1022819706050294,
+   "vs": 31471822269,
+   "rs": 1471822269
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.076966750135382e-05,
+ "exit": {
+  "utc": "2026-12-07T21:38:20Z",
+  "stockholm": "2026-12-07 22:38:20",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.009011401,
+  "realised_pnl_pct": -17.84
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-014",
+ "strategy": "Sniper",
+ "mint": "GhNX58xCynNt4t7gtFnPhSsjckDnrUUQnA4CAwmgSVdD",
+ "symbol": "PONG",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:12:45Z",
+ "entry_stockholm": "2026-12-07 09:12:45",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1661258558189,
+ "tokens_left_raw": 0,
+ "entry_px": 3.0097662855387705e-05,
+ "peak_px": 3.0097662855387705e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044379713,
+ "legs": [
+  {
+   "utc": "2026-12-07T08:39:51Z",
+   "stockholm": "2026-12-07 09:39:51",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1661258558189,
+   "proceeds_sol": 0.044379713,
+   "px": 2.791577324304802e-05,
+   "multiple_vs_entry_px": 0.9275
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T08:39:51Z",
+  "multiple": 0.9275,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "3c98ZCT7bmEcHvPLzEEyWYhqk3USosYeSW4pSYWz7DuC",
+ "creator": "83b7MRnWmkPPaU8AdRJnwrsoXetA81qxQhXvF1pejTyq",
+ "name": "PONG",
+ "source": "rpc_logs",
+ "why": "delay 7.5s, others 0.44 SOL, dev 0.0 %, top10ex 1.5 %, same-slot 0",
+ "fill": {
+  "delay_s": 7.55,
+  "curve_px": 2.878310971033906e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1057527408029375,
+   "vs": 30438927407,
+   "rs": 438927407
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.878310971033906e-05,
+ "exit": {
+  "utc": "2026-12-07T08:39:51Z",
+  "stockholm": "2026-12-07 09:39:51",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.006120287,
+  "realised_pnl_pct": -12.12
+ }
+}

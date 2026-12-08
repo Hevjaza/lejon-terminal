@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-098",
+ "strategy": "Sniper",
+ "mint": "9i6Ung3NemepuoP9buZxcSRLxoZ7j34mLALx47Scpump",
+ "symbol": "iceberg",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T22:18:06Z",
+ "entry_stockholm": "2026-12-07 23:18:06",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1649937448296,
+ "tokens_left_raw": 0,
+ "entry_px": 3.030417913820813e-05,
+ "peak_px": 3.030417913820813e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044074337,
+ "legs": [
+  {
+   "utc": "2026-12-07T22:38:06Z",
+   "stockholm": "2026-12-07 23:38:06",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1649937448296,
+   "proceeds_sol": 0.044074337,
+   "px": 2.7916067326289026e-05,
+   "multiple_vs_entry_px": 0.9212
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T22:38:06Z",
+  "multiple": 0.9212,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "3WTCkvAt6Prgng7ArXtU6JBPJdzpm322b6HHFhRpA3Gy",
+ "creator": "2TGmMzvZJ24Uc5tCQGURkk7EWCAmwDRXTAMTbCQET7uU",
+ "name": "The iceberg by Old School",
+ "source": "pumpportal",
+ "why": "delay 6.7s, others 0.26 SOL, dev 1.0 %, top10ex 1.9 %, same-slot 3",
+ "fill": {
+  "delay_s": 6.69,
+  "curve_px": 2.898076645945399e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1053914924980747,
+   "vs": 30543262309,
+   "rs": 543262309
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.898076645945399e-05,
+ "exit": {
+  "utc": "2026-12-07T22:38:06Z",
+  "stockholm": "2026-12-07 23:38:06",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.006425663,
+  "realised_pnl_pct": -12.72
+ }
+}

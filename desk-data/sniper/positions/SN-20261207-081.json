@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-081",
+ "strategy": "Sniper",
+ "mint": "8pwrfESx7CJVRiKnFcvY6aLCenPjSRHR1t3qg3Uupump",
+ "symbol": "R33R",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:38:21Z",
+ "entry_stockholm": "2026-12-07 22:38:21",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1633577891670,
+ "tokens_left_raw": 0,
+ "entry_px": 3.060766202515461e-05,
+ "peak_px": 3.060766202515461e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.04390894,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:58:22Z",
+   "stockholm": "2026-12-07 22:58:22",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1633577891670,
+   "proceeds_sol": 0.04390894,
+   "px": 2.8091011430242087e-05,
+   "multiple_vs_entry_px": 0.9178
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:58:22Z",
+  "multiple": 0.9178,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "Ywvr1PSD9zogEb3w1NpPfqm7sd7g2GEYdV9dpSW7mHQ",
+ "creator": "8fn3YXbHYcQWP2M6nWW3CD5PbbS9zhXdyDz1XgHdjJmK",
+ "name": "Reind33r",
+ "source": "pumpportal",
+ "why": "delay 9.9s, others 0.41 SOL, dev 1.0 %, top10ex 2.4 %, same-slot 0",
+ "fill": {
+  "delay_s": 9.91,
+  "curve_px": 2.927123093858816e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1048672780054960,
+   "vs": 30695943124,
+   "rs": 695943124
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.927123093858816e-05,
+ "exit": {
+  "utc": "2026-12-07T21:58:22Z",
+  "stockholm": "2026-12-07 22:58:22",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.00659106,
+  "realised_pnl_pct": -13.05
+ }
+}

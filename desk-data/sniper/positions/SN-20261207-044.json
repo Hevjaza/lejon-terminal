@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-044",
+ "strategy": "Sniper",
+ "mint": "AaUkjzAxHTdC3cC4xi6y3Ch6XMW1j7LA349EVTevpump",
+ "symbol": "AnOnL",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T20:25:11Z",
+ "entry_stockholm": "2026-12-07 21:25:11",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 797536562424,
+ "tokens_left_raw": 0,
+ "entry_px": 6.269305052050785e-05,
+ "peak_px": 6.269305052050785e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.021688937,
+ "legs": [
+  {
+   "utc": "2026-12-07T20:25:53Z",
+   "stockholm": "2026-12-07 21:25:53",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 797536562424,
+   "proceeds_sol": 0.021688937,
+   "px": 2.8748997635462017e-05,
+   "multiple_vs_entry_px": 0.4586
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T20:25:53Z",
+  "multiple": 0.4586,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "3h8bVvB7Rjq6B6RfKVr1WUFN7kzopR7ogkNzZ5PXkFXP",
+ "creator": "F5YvPTevbUHyBQ7jspjk1J5ho4rneoWaonzct8TGxuSD",
+ "name": "AnOnL.chat",
+ "source": "rpc_logs",
+ "why": "delay 8.0s, others 12.17 SOL, dev 6.0 %, top10ex 24.9 %, same-slot None",
+ "fill": {
+  "delay_s": 8.04,
+  "curve_px": 5.998470468304707e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 732554981877221,
+   "vs": 43942094252,
+   "rs": 13942094252
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.998470468304707e-05,
+ "exit": {
+  "utc": "2026-12-07T20:25:53Z",
+  "stockholm": "2026-12-07 21:25:53",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.028811063,
+  "realised_pnl_pct": -57.05
+ }
+}

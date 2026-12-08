@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-082",
+ "strategy": "Sniper",
+ "mint": "7W6ejm12S7k3zf2myua1bwdRFpMVZxFw86bcSErSxApE",
+ "symbol": "Qracked",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:38:22Z",
+ "entry_stockholm": "2026-12-07 22:38:22",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1655555979920,
+ "tokens_left_raw": 0,
+ "entry_px": 3.0201334540446107e-05,
+ "peak_px": 3.0201334540446107e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044225893,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:58:22Z",
+   "stockholm": "2026-12-07 22:58:22",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1655555979920,
+   "proceeds_sol": 0.044225893,
+   "px": 2.7915921376913753e-05,
+   "multiple_vs_entry_px": 0.9243
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:58:22Z",
+  "multiple": 0.9243,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "HMiNKhoNtEG4QzTQaVaFGGYfDEa7teVgZRnh5PzJytXk",
+ "creator": "86SrQbbaBvDPpPoWJWvBcyxLui6SmJJnVGjHhHa8xbZu",
+ "name": "Qracked",
+ "source": "pumpportal",
+ "why": "delay 5.6s, others 0.49 SOL, dev 0.0 %, top10ex 0.1 %, same-slot 0",
+ "fill": {
+  "delay_s": 5.64,
+  "curve_px": 2.8882333819166688e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1055709298559715,
+   "vs": 30491348377,
+   "rs": 491348377
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8882333819166688e-05,
+ "exit": {
+  "utc": "2026-12-07T21:58:22Z",
+  "stockholm": "2026-12-07 22:58:22",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.006274107,
+  "realised_pnl_pct": -12.42
+ }
+}

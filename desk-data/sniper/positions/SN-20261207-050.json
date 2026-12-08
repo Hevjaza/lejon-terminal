@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-050",
+ "strategy": "Sniper",
+ "mint": "3uLzUs66UG1zkyyStXn3zvrTCfwUPYskhvawmCkHpump",
+ "symbol": "doobie",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T20:36:55Z",
+ "entry_stockholm": "2026-12-07 21:36:55",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1640938392563,
+ "tokens_left_raw": 0,
+ "entry_px": 3.0470370019135477e-05,
+ "peak_px": 3.0470370019135477e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.043897721,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:07:34Z",
+   "stockholm": "2026-12-07 22:07:34",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1640938392563,
+   "proceeds_sol": 0.043897721,
+   "px": 2.7957943157707868e-05,
+   "multiple_vs_entry_px": 0.9175
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:07:34Z",
+  "multiple": 0.9175,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "4GJWHZ4QVippRxGevjrcqVsmDYS78udsXw3n7RrarYTk",
+ "creator": "4SSkqxozrsD1cNQxt9HJsyc3KnVLeWiZoRXjxPXSqYAg",
+ "name": "PASSTHEDOOBIE",
+ "source": "rpc_logs",
+ "why": "delay 4.4s, others 0.54 SOL, dev 0.3 %, top10ex 2.2 %, same-slot 0",
+ "fill": {
+  "delay_s": 4.4,
+  "curve_px": 2.913982815914012e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1051034556783871,
+   "vs": 30626966374,
+   "rs": 626966374
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.913982815914012e-05,
+ "exit": {
+  "utc": "2026-12-07T21:07:34Z",
+  "stockholm": "2026-12-07 22:07:34",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.006602279,
+  "realised_pnl_pct": -13.07
+ }
+}

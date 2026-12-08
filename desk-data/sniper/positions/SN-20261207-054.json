@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-054",
+ "strategy": "Sniper",
+ "mint": "AtnP4v9UQMK4b9HNG463YYVXcPaWoLBUKHK6rpFwpump",
+ "symbol": "PAGE",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:08:19Z",
+ "entry_stockholm": "2026-12-07 22:08:19",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 942813084290,
+ "tokens_left_raw": 0,
+ "entry_px": 5.303278118764471e-05,
+ "peak_px": 5.303278118764471e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.046381438,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:28:21Z",
+   "stockholm": "2026-12-07 22:28:21",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 942813084290,
+   "proceeds_sol": 0.046381438,
+   "px": 5.138213447437655e-05,
+   "multiple_vs_entry_px": 0.9689
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:28:21Z",
+  "multiple": 0.9689,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "6RJZG8n8Na3mU75GKkTqiqQrJGzhWKNThxJGdAi4BgP9",
+ "creator": "7w8eJTpmyfSJEkWU3t4HuFY9gSzwtmvi7dLUaG8WVNqL",
+ "name": "FreePage",
+ "source": "rpc_logs",
+ "why": "delay 7.6s, others 8.25 SOL, dev 7.2 %, top10ex 27.6 %, same-slot 0",
+ "fill": {
+  "delay_s": 7.57,
+  "curve_px": 5.073678721195365e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 796524258644399,
+   "vs": 40413081820,
+   "rs": 10413081820
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.073678721195365e-05,
+ "exit": {
+  "utc": "2026-12-07T21:28:21Z",
+  "stockholm": "2026-12-07 22:28:21",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.004118562,
+  "realised_pnl_pct": -8.16
+ }
+}

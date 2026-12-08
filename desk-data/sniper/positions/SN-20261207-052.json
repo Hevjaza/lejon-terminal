@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-052",
+ "strategy": "Sniper",
+ "mint": "HmuZQb69rcFv2dhBhtSMVXiKDoQn6PijvpySFGtepump",
+ "symbol": "RING",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T20:37:39Z",
+ "entry_stockholm": "2026-12-07 21:37:39",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1495886235694,
+ "tokens_left_raw": 0,
+ "entry_px": 3.342500171933399e-05,
+ "peak_px": 3.342500171933399e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.041782235,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:07:34Z",
+   "stockholm": "2026-12-07 22:07:34",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1495886235694,
+   "proceeds_sol": 0.041782235,
+   "px": 2.920762099853301e-05,
+   "multiple_vs_entry_px": 0.8738
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:07:34Z",
+  "multiple": 0.8738,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "RnAazxmoiaeB9eSQRg9j46eosa8sRevVGre8YvqYRGY",
+ "creator": "BiufJnxJs4Mb2qW3ktjm6CEVYzD78Gsu2hRW7RnzfxkA",
+ "name": "RingTerminal",
+ "source": "rpc_logs",
+ "why": "delay 3.3s, others 1.51 SOL, dev 2.0 %, top10ex 6.9 %, same-slot None",
+ "fill": {
+  "delay_s": 3.34,
+  "curve_px": 3.196776925274035e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1003469838210564,
+   "vs": 32078692240,
+   "rs": 2078692240
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.196776925274035e-05,
+ "exit": {
+  "utc": "2026-12-07T21:07:34Z",
+  "stockholm": "2026-12-07 22:07:34",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.008717765,
+  "realised_pnl_pct": -17.26
+ }
+}

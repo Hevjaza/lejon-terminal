@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261207-011",
+ "strategy": "Sniper",
+ "mint": "CJqZWY8EYQDkXy9xs2TD4t2bodZ6kS18y1eKbxAnpump",
+ "symbol": "Shrek",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:11:54Z",
+ "entry_stockholm": "2026-12-07 09:11:54",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1376230967024,
+ "tokens_left_raw": 0,
+ "entry_px": 3.633111098213506e-05,
+ "peak_px": 0.00028041568913527706,
+ "tp_done": true,
+ "proceeds_sol": 0.339546688,
+ "legs": [
+  {
+   "utc": "2026-12-07T08:18:28Z",
+   "stockholm": "2026-12-07 09:18:28",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 688115483512,
+   "proceeds_sol": 0.167370859,
+   "px": 0.00025160317200696627,
+   "multiple_vs_entry_px": 6.9253
+  },
+  {
+   "utc": "2026-12-07T08:39:51Z",
+   "stockholm": "2026-12-07 09:39:51",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 688115483512,
+   "proceeds_sol": 0.172175829,
+   "px": 0.00025930270089668243,
+   "multiple_vs_entry_px": 7.1372
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T08:39:51Z",
+  "multiple": 7.1372,
+  "peak_multiple": 7.7183,
+  "migrated": false
+ },
+ "curve": "HLti1r9ZTEhMex9CVqttxcvc7B14NKSGdEMv5XvowtQj",
+ "creator": "FpvRSSH4jNRMi9sdWsTTrGDRCWb4oJ23wDNVBgTcXLj1",
+ "name": "1995 Shrek",
+ "source": "rpc_logs",
+ "why": "delay 9.0s, others 0.45 SOL, dev 9.8 %, top10ex 11.1 %, same-slot None",
+ "fill": {
+  "delay_s": 9.03,
+  "curve_px": 3.474936261584529e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 962469701753591,
+   "vs": 33445208673,
+   "rs": 3445208673
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.474936261584529e-05,
+ "exit": {
+  "utc": "2026-12-07T08:39:51Z",
+  "stockholm": "2026-12-07 09:39:51",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": 0.289046688,
+  "realised_pnl_pct": 572.37
+ }
+}

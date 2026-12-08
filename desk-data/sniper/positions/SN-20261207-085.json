@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-085",
+ "strategy": "Sniper",
+ "mint": "GwoX7UDu3NGyftMe5MMaMoFJbNCjkGGUSAk1dKX3pump",
+ "symbol": "Fiftylana",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:39:54Z",
+ "entry_stockholm": "2026-12-07 22:39:54",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1658891678894,
+ "tokens_left_raw": 0,
+ "entry_px": 3.0140605704487898e-05,
+ "peak_px": 3.0140605704487898e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.045104412,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:59:54Z",
+   "stockholm": "2026-12-07 22:59:54",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1658891678894,
+   "proceeds_sol": 0.045104412,
+   "px": 2.840701841567419e-05,
+   "multiple_vs_entry_px": 0.9425
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:59:54Z",
+  "multiple": 0.9425,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "FjTb3ahaT6PV8DKNv6BKC1dHT7EWfvLaebyxbKwCRbma",
+ "creator": "CnPVoat3VXwN98oSiqEumHgmU48Z4j7fn5CPoyhGEnDf",
+ "name": "50LANA",
+ "source": "pumpportal",
+ "why": "delay 7.8s, others 0.37 SOL, dev 0.3 %, top10ex 1.6 %, same-slot 0",
+ "fill": {
+  "delay_s": 7.76,
+  "curve_px": 2.882421026919606e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1056773172778051,
+   "vs": 30460652139,
+   "rs": 460652139
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.882421026919606e-05,
+ "exit": {
+  "utc": "2026-12-07T21:59:54Z",
+  "stockholm": "2026-12-07 22:59:54",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005395588,
+  "realised_pnl_pct": -10.68
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-093",
+ "strategy": "Sniper",
+ "mint": "25L6Kn6HUNobyboPQjmJbevbz1CJqbFpQ11h7ViJpump",
+ "symbol": "JDF",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:45:27Z",
+ "entry_stockholm": "2026-12-07 22:45:27",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1610942138627,
+ "tokens_left_raw": 0,
+ "entry_px": 3.103773798021996e-05,
+ "peak_px": 3.103773798021996e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.043065251,
+ "legs": [
+  {
+   "utc": "2026-12-07T22:05:37Z",
+   "stockholm": "2026-12-07 23:05:37",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1610942138627,
+   "proceeds_sol": 0.043065251,
+   "px": 2.7944548336102207e-05,
+   "multiple_vs_entry_px": 0.9003
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T22:05:37Z",
+  "multiple": 0.9003,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "HHxrpc42fD4AdaiUoV6oXN6kXSwK9iL7H1h7v8HB4Q3r",
+ "creator": "6gSEnzS2BksBQQw4V1uiQHPA29Nz1iMYUuzJa5unBHmu",
+ "name": "JUSTICE FOR DELMAR",
+ "source": "pumpportal",
+ "why": "delay 4.5s, others 0.81 SOL, dev 0.4 %, top10ex 3.2 %, same-slot 0",
+ "fill": {
+  "delay_s": 4.49,
+  "curve_px": 2.968286004322682e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1041376123930936,
+   "vs": 30911021739,
+   "rs": 911021739
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.968286004322682e-05,
+ "exit": {
+  "utc": "2026-12-07T22:05:37Z",
+  "stockholm": "2026-12-07 23:05:37",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.007434749,
+  "realised_pnl_pct": -14.72
+ }
+}

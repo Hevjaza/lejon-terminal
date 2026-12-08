@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-107",
+ "strategy": "Sniper",
+ "mint": "27MB5VxYpEAu6WhuLap6nyBPmWXi2QvbxQAYJKJBpump",
+ "symbol": "Xmas",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T22:26:07Z",
+ "entry_stockholm": "2026-12-07 23:26:07",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1004027124969,
+ "tokens_left_raw": 0,
+ "entry_px": 4.979945138588141e-05,
+ "peak_px": 4.979945138588141e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.027759728,
+ "legs": [
+  {
+   "utc": "2026-12-07T22:27:32Z",
+   "stockholm": "2026-12-07 23:27:32",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1004027124969,
+   "proceeds_sol": 0.027759728,
+   "px": 2.90843488211837e-05,
+   "multiple_vs_entry_px": 0.584
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T22:27:32Z",
+  "multiple": 0.584,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "VXn6JcnjXcya13yuXV2oKPZtsHfspksnBX9GCLZaYRp",
+ "creator": "5c7euxPjXMRBD1wCGS52mDm2pMSrHNZaDcHt4U6ffJao",
+ "name": "Xmas",
+ "source": "rpc_logs",
+ "why": "delay 9.6s, others 9.16 SOL, dev 0.0 %, top10ex 21.5 %, same-slot None",
+ "fill": {
+  "delay_s": 9.61,
+  "curve_px": 4.7641581975503745e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 821991642387856,
+   "vs": 39160982214,
+   "rs": 9160982214
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.7641581975503745e-05,
+ "exit": {
+  "utc": "2026-12-07T22:27:32Z",
+  "stockholm": "2026-12-07 23:27:32",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.022740272,
+  "realised_pnl_pct": -45.03
+ }
+}

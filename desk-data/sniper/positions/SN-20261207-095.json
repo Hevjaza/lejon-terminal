@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-095",
+ "strategy": "Sniper",
+ "mint": "BN4PZEU3zspFiG8r8knGjEfmajvyd4SW1YTPNZmf9bJG",
+ "symbol": "SUPRE",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T22:12:22Z",
+ "entry_stockholm": "2026-12-07 23:12:22",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1689219837725,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9599462949321492e-05,
+ "peak_px": 2.9599462949321492e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.045133914,
+ "legs": [
+  {
+   "utc": "2026-12-07T22:32:22Z",
+   "stockholm": "2026-12-07 23:32:22",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1689219837725,
+   "proceeds_sol": 0.045133914,
+   "px": 2.791504692540724e-05,
+   "multiple_vs_entry_px": 0.9431
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T22:32:22Z",
+  "multiple": 0.9431,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "AJGJ2QhzAnr3mbvjqNvx1mEMAa24b9yQYKgrguDs7EKd",
+ "creator": "9ByowjXKM8JaSNM5ytADuMmbF3agGoTKCeVx12VkhVep",
+ "name": "Supreme Court",
+ "source": "pumpportal",
+ "why": "delay 8.9s, others 0.17 SOL, dev 0.1 %, top10ex 0.7 %, same-slot 0",
+ "fill": {
+  "delay_s": 8.89,
+  "curve_px": 2.8306284819330118e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1066397337823239,
+   "vs": 30185746775,
+   "rs": 185746775
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8306284819330118e-05,
+ "exit": {
+  "utc": "2026-12-07T22:32:22Z",
+  "stockholm": "2026-12-07 23:32:22",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005366086,
+  "realised_pnl_pct": -10.63
+ }
+}

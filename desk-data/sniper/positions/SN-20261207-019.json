@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261207-019",
+ "strategy": "Sniper",
+ "mint": "7zdwMsMZrHexeBd44kfCGnkE4SqyVbRpEwr6o2GQpump",
+ "symbol": "LACUNA",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:43:18Z",
+ "entry_stockholm": "2026-12-07 09:43:18",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 970737987032,
+ "tokens_left_raw": 0,
+ "entry_px": 5.1507204485603146e-05,
+ "peak_px": 8.089222421700238e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.067417188,
+ "legs": [
+  {
+   "utc": "2026-12-07T08:45:07Z",
+   "stockholm": "2026-12-07 09:45:07",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 485368993516,
+   "proceeds_sol": 0.037525595,
+   "px": 8.089222421700238e-05,
+   "multiple_vs_entry_px": 1.5705
+  },
+  {
+   "utc": "2026-12-07T08:46:27Z",
+   "stockholm": "2026-12-07 09:46:27",
+   "reason": "TRAILING-STOP 20 % under peak (1.57x)",
+   "tokens_sold_raw": 485368993516,
+   "proceeds_sol": 0.029891593,
+   "px": 6.47020816311636e-05,
+   "multiple_vs_entry_px": 1.2562
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T08:46:27Z",
+  "multiple": 1.2562,
+  "peak_multiple": 1.5705,
+  "migrated": false
+ },
+ "curve": "ZR7nXj7S4YsWu6CeMfuBvw27cy6zwT2Xmdb5RCRD83J",
+ "creator": "8UFXUt7eoL24bosGsMgjkqkWxtYayu6tRKXZwAarVMMA",
+ "name": "Lacuna",
+ "source": "rpc_logs",
+ "why": "delay 6.3s, others 9.18 SOL, dev 2.3 %, top10ex 23.6 %, same-slot 3",
+ "fill": {
+  "delay_s": 6.3,
+  "curve_px": 4.9276374078023325e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 808241446031283,
+   "vs": 39827207840,
+   "rs": 9827207840
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.9276374078023325e-05,
+ "exit": {
+  "utc": "2026-12-07T08:46:27Z",
+  "stockholm": "2026-12-07 09:46:27",
+  "reason": "TRAILING-STOP 20 % under peak (1.57x)",
+  "realised_pnl_sol": 0.016917188,
+  "realised_pnl_pct": 33.5
+ }
+}

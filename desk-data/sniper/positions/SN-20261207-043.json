@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-043",
+ "strategy": "Sniper",
+ "mint": "GkqPQyZZ6FVzra6KTXc8M9pSnBzT1Ra62ozRnZNxpump",
+ "symbol": "MHM",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T20:24:49Z",
+ "entry_stockholm": "2026-12-07 21:24:49",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1677593178315,
+ "tokens_left_raw": 0,
+ "entry_px": 2.980460378971066e-05,
+ "peak_px": 2.980460378971066e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044919481,
+ "legs": [
+  {
+   "utc": "2026-12-07T20:46:17Z",
+   "stockholm": "2026-12-07 21:46:17",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1677593178315,
+   "proceeds_sol": 0.044919481,
+   "px": 2.7976432564842748e-05,
+   "multiple_vs_entry_px": 0.9387
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T20:46:17Z",
+  "multiple": 0.9387,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "BLhwQRXwYyCRzxbtcMyNmSDkj4woeBzySVVvUFmVD18f",
+ "creator": "3cwgtUGQJRmVGGKnTDBVStzAbnuq7MroAAEPvJb9wWTe",
+ "name": "MOONHAM",
+ "source": "rpc_logs",
+ "why": "delay 3.6s, others 0.27 SOL, dev 0.1 %, top10ex 1.0 %, same-slot 0",
+ "fill": {
+  "delay_s": 3.6,
+  "curve_px": 2.850262380289563e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1062718076850271,
+   "vs": 30290253553,
+   "rs": 290253553
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.850262380289563e-05,
+ "exit": {
+  "utc": "2026-12-07T20:46:17Z",
+  "stockholm": "2026-12-07 21:46:17",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005580519,
+  "realised_pnl_pct": -11.05
+ }
+}

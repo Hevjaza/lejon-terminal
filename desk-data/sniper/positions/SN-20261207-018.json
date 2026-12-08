@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-018",
+ "strategy": "Sniper",
+ "mint": "9KPNeNBBvHnLFyjVcPHnnBujuRCpbkUNVtYDr8x9pump",
+ "symbol": "saxon",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:43:10Z",
+ "entry_stockholm": "2026-12-07 09:43:10",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1451842964283,
+ "tokens_left_raw": 0,
+ "entry_px": 3.443898632982855e-05,
+ "peak_px": 3.443898632982855e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044970221,
+ "legs": [
+  {
+   "utc": "2026-12-07T10:34:56Z",
+   "stockholm": "2026-12-07 11:34:56",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1451842964283,
+   "proceeds_sol": 0.044970221,
+   "px": 3.236266230093657e-05,
+   "multiple_vs_entry_px": 0.9397
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T10:34:56Z",
+  "multiple": 0.9397,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "3cjhYGm2TfZ2egELoGAFZwsmG26noL8HjeontRNnr4xd",
+ "creator": "F5g5uDWeYF7Nk36yjiL9LfFVHU5uvj1HRspeirgFcU3H",
+ "name": "saxon coin",
+ "source": "rpc_logs",
+ "why": "delay 9.2s, others 1.57 SOL, dev 3.4 %, top10ex 8.4 %, same-slot None",
+ "fill": {
+  "delay_s": 9.22,
+  "curve_px": 3.2938298434679444e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 988575650001299,
+   "vs": 32561999785,
+   "rs": 2561999785
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.2938298434679444e-05,
+ "exit": {
+  "utc": "2026-12-07T10:34:56Z",
+  "stockholm": "2026-12-07 11:34:56",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005529779,
+  "realised_pnl_pct": -10.95
+ }
+}

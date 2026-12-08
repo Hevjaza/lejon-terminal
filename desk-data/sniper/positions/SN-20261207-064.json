@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-064",
+ "strategy": "Sniper",
+ "mint": "BWjxcX7L7rEj2UrBRxLvkSALdSenBcoBd72mYQFbVJFB",
+ "symbol": "QPIKA",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:18:48Z",
+ "entry_stockholm": "2026-12-07 22:18:48",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1629079243310,
+ "tokens_left_raw": 0,
+ "entry_px": 3.069218406982393e-05,
+ "peak_px": 3.069218406982393e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.043511691,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:38:48Z",
+   "stockholm": "2026-12-07 22:38:48",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1629079243310,
+   "proceeds_sol": 0.043511691,
+   "px": 2.7916609167251867e-05,
+   "multiple_vs_entry_px": 0.9096
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:38:48Z",
+  "multiple": 0.9096,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "avHLbXPExMb6aU7sDfab6dc8gHhLwDKEQUutGwHsR9d",
+ "creator": "79Zj1epQRzcLJYyVoHm5QqWLaHYUpGkZdBnUpVHgdCWy",
+ "name": "Qubit Pika",
+ "source": "pumpportal",
+ "why": "delay 7.6s, others 0.74 SOL, dev 0.0 %, top10ex 2.6 %, same-slot 1",
+ "fill": {
+  "delay_s": 7.56,
+  "curve_px": 2.9352127475197664e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1047226674726514,
+   "vs": 30738330852,
+   "rs": 738330852
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.9352127475197664e-05,
+ "exit": {
+  "utc": "2026-12-07T21:38:48Z",
+  "stockholm": "2026-12-07 22:38:48",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.006988309,
+  "realised_pnl_pct": -13.84
+ }
+}

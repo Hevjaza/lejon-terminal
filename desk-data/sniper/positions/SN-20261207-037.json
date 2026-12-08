@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-037",
+ "strategy": "Sniper",
+ "mint": "267fRYACPa5865vrEVFWDr13ErG8pmwVnG2dzHpxpump",
+ "symbol": "SMK",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T13:26:26Z",
+ "entry_stockholm": "2026-12-07 14:26:26",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1667095228638,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9992287867592e-05,
+ "peak_px": 2.9992287867592e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044537149,
+ "legs": [
+  {
+   "utc": "2026-12-07T14:36:26Z",
+   "stockholm": "2026-12-07 15:36:26",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1667095228638,
+   "proceeds_sol": 0.044537149,
+   "px": 2.7915621626636162e-05,
+   "multiple_vs_entry_px": 0.9308
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T14:36:26Z",
+  "multiple": 0.9308,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "2RvLC73koo7PrZyAnW3yBdc7VYt1yP7oT78oWACnuQUZ",
+ "creator": "83Q7yFQdKgo19HfTdBXrimLsFueZg7QqwZJ2NmyXXzGz",
+ "name": "So Many Keys Oalgo",
+ "source": "rpc_logs",
+ "why": "delay 8.7s, others 0.16 SOL, dev 0.8 %, top10ex 1.4 %, same-slot 0",
+ "fill": {
+  "delay_s": 8.65,
+  "curve_px": 2.8682255513509623e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1059385045840907,
+   "vs": 30385552572,
+   "rs": 385552572
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8682255513509623e-05,
+ "exit": {
+  "utc": "2026-12-07T14:36:26Z",
+  "stockholm": "2026-12-07 15:36:26",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005962851,
+  "realised_pnl_pct": -11.81
+ }
+}

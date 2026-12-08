@@ -1,0 +1,44 @@
+{
+ "ticket": "SN-20261208-002",
+ "strategy": "Sniper",
+ "mint": "Hm213sw4ywFofFS4uvzmkxdPin9dh5gr7CecRef9pump",
+ "symbol": "whitepill",
+ "status": "OPEN",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T08:14:38Z",
+ "entry_stockholm": "2026-12-08 09:14:38",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 837032963410,
+ "tokens_left_raw": 837032963410,
+ "entry_px": 5.973480398705484e-05,
+ "peak_px": 8.621663136018384e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0,
+ "legs": [],
+ "last_mark": {
+  "utc": "2026-12-08T08:15:21Z",
+  "multiple": 1.4273,
+  "peak_multiple": 1.4433,
+  "migrated": false
+ },
+ "curve": "7QCJ2gKAWFNC8dGPvMEhKWHDS6bWrxMHnKeUQtzJgHHu",
+ "creator": "9QQz7nwLUw75XuiCMiVFLLFW8HE4Nu3wQrFoZzgZaPwY",
+ "name": "white pill",
+ "source": "pumpportal",
+ "why": "delay 4.6s, others 12.61 SOL, dev 1.0 %, top10ex 24.2 %, same-slot None",
+ "fill": {
+  "delay_s": 4.55,
+  "curve_px": 5.7152684603790274e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 750485267163731,
+   "vs": 42892247774,
+   "rs": 12892247774
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.7152684603790274e-05
+}

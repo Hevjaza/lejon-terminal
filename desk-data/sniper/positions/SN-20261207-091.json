@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-091",
+ "strategy": "Sniper",
+ "mint": "4Yq53MiVKWzWwD6t2ypTgo7aqg53xfKBsy6a1dwNpump",
+ "symbol": "MSANTA",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:44:09Z",
+ "entry_stockholm": "2026-12-07 22:44:09",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1674303787318,
+ "tokens_left_raw": 0,
+ "entry_px": 2.986315887160059e-05,
+ "peak_px": 2.986315887160059e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044731587,
+ "legs": [
+  {
+   "utc": "2026-12-07T22:04:15Z",
+   "stockholm": "2026-12-07 23:04:15",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1674303787318,
+   "proceeds_sol": 0.044731587,
+   "px": 2.791543437697881e-05,
+   "multiple_vs_entry_px": 0.9348
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T22:04:15Z",
+  "multiple": 0.9348,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "3Uwx4AFzmHtXuy2jbbwnuQYP5rUxvrNRNrT2aGrKfGSh",
+ "creator": "bj5XjRKXhPiL6QRByCTYXceQJAkf7SSQrTmphLG9eEg",
+ "name": "META SANTA",
+ "source": "pumpportal",
+ "why": "delay 8.1s, others 0.18 SOL, dev 0.5 %, top10ex 1.1 %, same-slot 1",
+ "fill": {
+  "delay_s": 8.08,
+  "curve_px": 2.8558666597763425e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1061674839446969,
+   "vs": 30320017775,
+   "rs": 320017775
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8558666597763425e-05,
+ "exit": {
+  "utc": "2026-12-07T22:04:15Z",
+  "stockholm": "2026-12-07 23:04:15",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005768413,
+  "realised_pnl_pct": -11.42
+ }
+}

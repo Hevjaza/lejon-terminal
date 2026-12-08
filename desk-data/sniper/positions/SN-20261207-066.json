@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-066",
+ "strategy": "Sniper",
+ "mint": "4vaSsSVLSdiXMV3E4EsXNKcLj8EW7VC8ET4qezgmpump",
+ "symbol": "REIND",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:20:07Z",
+ "entry_stockholm": "2026-12-07 22:20:07",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1677508582829,
+ "tokens_left_raw": 0,
+ "entry_px": 2.98061068132829e-05,
+ "peak_px": 2.98061068132829e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.04496725,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:40:09Z",
+   "stockholm": "2026-12-07 22:40:09",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1677508582829,
+   "proceeds_sol": 0.04496725,
+   "px": 2.8007268570877876e-05,
+   "multiple_vs_entry_px": 0.9396
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:40:09Z",
+  "multiple": 0.9396,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "6wxRYBeoWh9FRyBWezNukBYEvV62SHahUBu6CZ8eDZoi",
+ "creator": "CsNN3Ke5FQicziWwQrRtu5Uf1kpZs5ZDoQ4NpghiZi7B",
+ "name": "Santa Legendary",
+ "source": "pumpportal",
+ "why": "delay 7.1s, others 0.20 SOL, dev 0.3 %, top10ex 1.0 %, same-slot 0",
+ "fill": {
+  "delay_s": 7.08,
+  "curve_px": 2.8504062339161164e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1062691259988713,
+   "vs": 30291017922,
+   "rs": 291017922
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8504062339161164e-05,
+ "exit": {
+  "utc": "2026-12-07T21:40:09Z",
+  "stockholm": "2026-12-07 22:40:09",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.00553275,
+  "realised_pnl_pct": -10.96
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-016",
+ "strategy": "Sniper",
+ "mint": "BMo32JgxhuLnm1acpwyeMiBRJwq4WBBsQg3eS2Mqpump",
+ "symbol": "SUMMER",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:14:13Z",
+ "entry_stockholm": "2026-12-07 09:14:13",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1680798189614,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9747771213082184e-05,
+ "peak_px": 2.9747771213082184e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044936639,
+ "legs": [
+  {
+   "utc": "2026-12-07T08:39:51Z",
+   "stockholm": "2026-12-07 09:39:51",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1680798189614,
+   "proceeds_sol": 0.044936639,
+   "px": 2.793363474071151e-05,
+   "multiple_vs_entry_px": 0.939
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T08:39:51Z",
+  "multiple": 0.939,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "tmNCeHFkBMWtPxzLE5QZUQ5aDdi6CBnZ9dXJ4v6Zg3p",
+ "creator": "58QVVuG7bkNtn2HjCLTC6eksoamxvYe9zb6GMqNp1zVu",
+ "name": "Cypherpunk Summer",
+ "source": "rpc_logs",
+ "why": "delay 4.8s, others 0.25 SOL, dev 0.0 %, top10ex 0.9 %, same-slot 1",
+ "fill": {
+  "delay_s": 4.82,
+  "curve_px": 2.8448229652644577e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1063733571315109,
+   "vs": 30261336926,
+   "rs": 261336926
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8448229652644577e-05,
+ "exit": {
+  "utc": "2026-12-07T08:39:51Z",
+  "stockholm": "2026-12-07 09:39:51",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005563361,
+  "realised_pnl_pct": -11.02
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-068",
+ "strategy": "Sniper",
+ "mint": "H4tX1JQURnVQVPWAfvSNVki2ZSRcHwRbKmPmEaTKpump",
+ "symbol": "STI",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:21:28Z",
+ "entry_stockholm": "2026-12-07 22:21:28",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1324883619597,
+ "tokens_left_raw": 0,
+ "entry_px": 3.773916384837551e-05,
+ "peak_px": 3.813219951716241e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.035577303,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:22:00Z",
+   "stockholm": "2026-12-07 22:22:00",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1324883619597,
+   "proceeds_sol": 0.035577303,
+   "px": 2.8137995651061077e-05,
+   "multiple_vs_entry_px": 0.7456
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:22:00Z",
+  "multiple": 0.7456,
+  "peak_multiple": 1.0104,
+  "migrated": false
+ },
+ "curve": "CrEJchjo6EJcyVm9XvU5if8xagcBqJ4PWNnZc23t3Azm",
+ "creator": "6RKmwcPZhNB1f5C57CFk3DyTxVZK8N1our94ufqRyBpa",
+ "name": "Stupid Inu",
+ "source": "pumpportal",
+ "why": "delay 4.3s, others 4.09 SOL, dev 0.0 %, top10ex 12.9 %, same-slot None",
+ "fill": {
+  "delay_s": 4.32,
+  "curve_px": 3.609711587781794e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 944330977920239,
+   "vs": 34087624737,
+   "rs": 4087624737
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.609711587781794e-05,
+ "exit": {
+  "utc": "2026-12-07T21:22:00Z",
+  "stockholm": "2026-12-07 22:22:00",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.014922697,
+  "realised_pnl_pct": -29.55
+ }
+}

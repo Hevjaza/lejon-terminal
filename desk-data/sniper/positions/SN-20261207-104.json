@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-104",
+ "strategy": "Sniper",
+ "mint": "2GLzvYwrEPRB33sD4ydchFaXr1ejbZjXUmQfikPApump",
+ "symbol": "Fog",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T22:24:55Z",
+ "entry_stockholm": "2026-12-07 23:24:55",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1361566881930,
+ "tokens_left_raw": 0,
+ "entry_px": 3.672239730825839e-05,
+ "peak_px": 3.672239730825839e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0364568,
+ "legs": [
+  {
+   "utc": "2026-12-07T22:45:08Z",
+   "stockholm": "2026-12-07 23:45:08",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1361566881930,
+   "proceeds_sol": 0.0364568,
+   "px": 2.8047373999136132e-05,
+   "multiple_vs_entry_px": 0.7638
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T22:45:08Z",
+  "multiple": 0.7638,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "5DdqwVC8EtpweRjoSFz3c9QvG9hPWXHRSL5DTbnuH8PD",
+ "creator": "3mwkkPg7WvSXyRskPKqj3b1v4cVSqegdodz96fuT7s6Z",
+ "name": "The fog is coming",
+ "source": "rpc_logs",
+ "why": "delay 5.3s, others 2.88 SOL, dev 2.6 %, top10ex 11.6 %, same-slot None",
+ "fill": {
+  "delay_s": 5.34,
+  "curve_px": 3.512389028974046e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 957324521048903,
+   "vs": 33624961449,
+   "rs": 3624961449
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.512389028974046e-05,
+ "exit": {
+  "utc": "2026-12-07T22:45:08Z",
+  "stockholm": "2026-12-07 23:45:08",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.0140432,
+  "realised_pnl_pct": -27.81
+ }
+}

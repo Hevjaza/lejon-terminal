@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-079",
+ "strategy": "Sniper",
+ "mint": "tSjfWtZCGnzku5HwbfEEuwGzU24cDFekRAi4WNSpump",
+ "symbol": "QSED",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:32:28Z",
+ "entry_stockholm": "2026-12-07 22:32:28",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 862264277976,
+ "tokens_left_raw": 0,
+ "entry_px": 5.798686235427195e-05,
+ "peak_px": 5.9897531460205874e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.025917367,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:34:05Z",
+   "stockholm": "2026-12-07 22:34:05",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 862264277976,
+   "proceeds_sol": 0.025917367,
+   "px": 3.1658181126149826e-05,
+   "multiple_vs_entry_px": 0.546
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:34:05Z",
+  "multiple": 0.546,
+  "peak_multiple": 1.033,
+  "migrated": false
+ },
+ "curve": "58zdXwXCMHdE8JH9GmtLrqrFczbQXyrmVyfYhYBk7WdQ",
+ "creator": "QysY8ShBRnwoJGsmErWjfnMB6EwDVXcRHGtVCWve9ki",
+ "name": "QSEED",
+ "source": "pumpportal",
+ "why": "delay 8.7s, others 11.77 SOL, dev 1.7 %, top10ex 21.1 %, same-slot None",
+ "fill": {
+  "delay_s": 8.7,
+  "curve_px": 5.547934529137928e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 761719063789431,
+   "vs": 42259674955,
+   "rs": 12259674955
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.547934529137928e-05,
+ "exit": {
+  "utc": "2026-12-07T21:34:05Z",
+  "stockholm": "2026-12-07 22:34:05",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.024582633,
+  "realised_pnl_pct": -48.68
+ }
+}

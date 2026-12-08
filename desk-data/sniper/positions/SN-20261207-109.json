@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-109",
+ "strategy": "Sniper",
+ "mint": "7aUFH8s4LTUQoN1amUqUfp1CPjj1yPQiisJQBDBLpump",
+ "symbol": "LAMP",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T22:26:41Z",
+ "entry_stockholm": "2026-12-07 23:26:41",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 872331337617,
+ "tokens_left_raw": 0,
+ "entry_px": 5.7317670297834314e-05,
+ "peak_px": 5.7317670297834314e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.031016267,
+ "legs": [
+  {
+   "utc": "2026-12-07T22:26:45Z",
+   "stockholm": "2026-12-07 23:26:45",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 872331337617,
+   "proceeds_sol": 0.031016267,
+   "px": 3.7332761092033094e-05,
+   "multiple_vs_entry_px": 0.6513
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T22:26:45Z",
+  "multiple": 0.6513,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "Gv64T3tJz2BtC3Nqq6kVeTvPK6h16X7psa89hpX74MXJ",
+ "creator": "QSe3qLAxvtYSMi5XDCPcZMX9ZgzVn8NhTeqcfkRfwNn",
+ "name": "Lamp",
+ "source": "rpc_logs",
+ "why": "delay 9.6s, others 10.04 SOL, dev 6.6 %, top10ex 22.6 %, same-slot None",
+ "fill": {
+  "delay_s": 9.65,
+  "curve_px": 5.4838718282143995e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 766155353975158,
+   "vs": 42014977617,
+   "rs": 12014977617
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.4838718282143995e-05,
+ "exit": {
+  "utc": "2026-12-07T22:26:45Z",
+  "stockholm": "2026-12-07 23:26:45",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.019483733,
+  "realised_pnl_pct": -38.58
+ }
+}

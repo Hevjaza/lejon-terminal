@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-033",
+ "strategy": "Sniper",
+ "mint": "F4aT4Dh2QSNG5e9EuQ8L9KMiUf2NKee2wPCzNuvRpump",
+ "symbol": "LCNA",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T10:50:04Z",
+ "entry_stockholm": "2026-12-07 11:50:04",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1609134268180,
+ "tokens_left_raw": 0,
+ "entry_px": 3.107260903501368e-05,
+ "peak_px": 3.107260903501368e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042973659,
+ "legs": [
+  {
+   "utc": "2026-12-07T12:37:20Z",
+   "stockholm": "2026-12-07 13:37:20",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1609134268180,
+   "proceeds_sol": 0.042973659,
+   "px": 2.7917127301761106e-05,
+   "multiple_vs_entry_px": 0.8984
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T12:37:20Z",
+  "multiple": 0.8984,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "8Xbn2oMe6kTZTdeKBsxcVkYQVmBVaTKg4TZQXvUY8noh",
+ "creator": "E8MbY2Cb3f9PSwH4yE4aXmHkNvHk1hgp9b4cVchvG5cP",
+ "name": "Lacuna Chain",
+ "source": "pumpportal",
+ "why": "delay 9.7s, others 0.93 SOL, dev 0.0 %, top10ex 3.2 %, same-slot 1",
+ "fill": {
+  "delay_s": 9.72,
+  "curve_px": 2.971623550657047e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1040791154490666,
+   "vs": 30928395060,
+   "rs": 928395060
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.971623550657047e-05,
+ "exit": {
+  "utc": "2026-12-07T12:37:20Z",
+  "stockholm": "2026-12-07 13:37:20",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.007526341,
+  "realised_pnl_pct": -14.9
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-015",
+ "strategy": "Sniper",
+ "mint": "2WmUkqvafzghbNnBF2veqNsNgF5sUZkCTdGtX4Hgpump",
+ "symbol": "Baxter",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:13:45Z",
+ "entry_stockholm": "2026-12-07 09:13:45",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1676924581155,
+ "tokens_left_raw": 0,
+ "entry_px": 2.981648701551143e-05,
+ "peak_px": 3.0274669424414825e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.047643691,
+ "legs": [
+  {
+   "utc": "2026-12-07T08:39:51Z",
+   "stockholm": "2026-12-07 09:39:51",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1676924581155,
+   "proceeds_sol": 0.047643691,
+   "px": 2.966625163006849e-05,
+   "multiple_vs_entry_px": 0.995
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T08:39:51Z",
+  "multiple": 0.995,
+  "peak_multiple": 1.0154,
+  "migrated": false
+ },
+ "curve": "36M1bTc8GktrZPe54WmMU2gRLy1Pdw9zggQxtSFzibji",
+ "creator": "264JZ3GyCgPQJHyCDsfxNbF13iJ6M9wdjFefEriTS9SC",
+ "name": "BaxterMonk",
+ "source": "rpc_logs",
+ "why": "delay 7.0s, others 0.30 SOL, dev 0.0 %, top10ex 1.0 %, same-slot 1",
+ "fill": {
+  "delay_s": 7.01,
+  "curve_px": 2.8513997179075186e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1062506112514900,
+   "vs": 30296296295,
+   "rs": 296296295
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8513997179075186e-05,
+ "exit": {
+  "utc": "2026-12-07T08:39:51Z",
+  "stockholm": "2026-12-07 09:39:51",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.002856309,
+  "realised_pnl_pct": -5.66
+ }
+}

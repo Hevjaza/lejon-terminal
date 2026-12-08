@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261207-099",
+ "strategy": "Sniper",
+ "mint": "32xj57SDsgW2Tjhn2vsG9G2zBF4KBR3YvyoAVJcqpump",
+ "symbol": "AXOL",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T22:20:28Z",
+ "entry_stockholm": "2026-12-07 23:20:28",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1252410857095,
+ "tokens_left_raw": 0,
+ "entry_px": 3.99230010796747e-05,
+ "peak_px": 7.274307295492524e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.07110822,
+ "legs": [
+  {
+   "utc": "2026-12-07T22:28:58Z",
+   "stockholm": "2026-12-07 23:28:58",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 626205428547,
+   "proceeds_sol": 0.037420522,
+   "px": 6.251949402669072e-05,
+   "multiple_vs_entry_px": 1.566
+  },
+  {
+   "utc": "2026-12-07T22:31:00Z",
+   "stockholm": "2026-12-07 23:31:00",
+   "reason": "TRAILING-STOP 20 % under peak (1.82x)",
+   "tokens_sold_raw": 626205428548,
+   "proceeds_sol": 0.033687698,
+   "px": 5.6414383931034804e-05,
+   "multiple_vs_entry_px": 1.4131
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T22:31:00Z",
+  "multiple": 1.4131,
+  "peak_multiple": 1.8221,
+  "migrated": false
+ },
+ "curve": "CwTY7dDLwZDkxrugcXsN5UYP7xawRBcUNdnAGRBPirZU",
+ "creator": "81pWuyQpLyH427XMBP3Kkzgu4RXfQTcNJyU9fw9wVhUo",
+ "name": "Axolotl",
+ "source": "pumpportal",
+ "why": "delay 6.1s, others 3.86 SOL, dev 4.1 %, top10ex 15.5 %, same-slot None",
+ "fill": {
+  "delay_s": 6.08,
+  "curve_px": 3.8187466362484585e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 918121306744867,
+   "vs": 35060726518,
+   "rs": 5060726518
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.8187466362484585e-05,
+ "exit": {
+  "utc": "2026-12-07T22:31:00Z",
+  "stockholm": "2026-12-07 23:31:00",
+  "reason": "TRAILING-STOP 20 % under peak (1.82x)",
+  "realised_pnl_sol": 0.02060822,
+  "realised_pnl_pct": 40.81
+ }
+}

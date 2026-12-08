@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-103",
+ "strategy": "Sniper",
+ "mint": "9Wee7MqPD1d6uWqgzpzBmLe47VVuzee2pt1u4vH6u28i",
+ "symbol": "JUMP",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T22:24:37Z",
+ "entry_stockholm": "2026-12-07 23:24:37",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1483571526345,
+ "tokens_left_raw": 0,
+ "entry_px": 3.370245324347958e-05,
+ "peak_px": 3.370245324347958e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.039746194,
+ "legs": [
+  {
+   "utc": "2026-12-07T22:44:37Z",
+   "stockholm": "2026-12-07 23:44:37",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1483571526345,
+   "proceeds_sol": 0.039746194,
+   "px": 2.8031939293567655e-05,
+   "multiple_vs_entry_px": 0.8317
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T22:44:37Z",
+  "multiple": 0.8317,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "7qwunohxrzjzMm6UDB77xLXLfo1M8srucqFqTinmWSm5",
+ "creator": "BwaimgvqcfdbjVPKAUXU3xaCFeqEhzk8KB7eqSzF3tDp",
+ "name": "JUMP COIN",
+ "source": "rpc_logs",
+ "why": "delay 7.5s, others 0.21 SOL, dev 6.7 %, top10ex 7.4 %, same-slot 0",
+ "fill": {
+  "delay_s": 7.45,
+  "curve_px": 3.223332918127752e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 999327656347390,
+   "vs": 32211657307,
+   "rs": 2211657307
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.223332918127752e-05,
+ "exit": {
+  "utc": "2026-12-07T22:44:37Z",
+  "stockholm": "2026-12-07 23:44:37",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.010753806,
+  "realised_pnl_pct": -21.29
+ }
+}

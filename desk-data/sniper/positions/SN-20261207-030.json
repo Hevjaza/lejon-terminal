@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-030",
+ "strategy": "Sniper",
+ "mint": "2BZtu6wLZ1omTvkai878H41LNb9Q9mXQ8Dv6dFU4pump",
+ "symbol": "BROWN",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T10:42:16Z",
+ "entry_stockholm": "2026-12-07 11:42:16",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1599471445063,
+ "tokens_left_raw": 0,
+ "entry_px": 3.1260326750022475e-05,
+ "peak_px": 3.1260326750022475e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.04284784,
+ "legs": [
+  {
+   "utc": "2026-12-07T12:37:20Z",
+   "stockholm": "2026-12-07 13:37:20",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1599471445063,
+   "proceeds_sol": 0.04284784,
+   "px": 2.8004497687214992e-05,
+   "multiple_vs_entry_px": 0.8958
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T12:37:20Z",
+  "multiple": 0.8958,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "HAngKYF5j6989q4hjkFTCNrxHvfek2KUW4HATttfScTU",
+ "creator": "Qs23xF9r5xwP1m9rU8diEqJsUnjH57RE3PPxzZj9hjC",
+ "name": "Justice for Michael Brown",
+ "source": "pumpportal",
+ "why": "delay 3.3s, others 1.02 SOL, dev 0.0 %, top10ex 3.5 %, same-slot 4",
+ "fill": {
+  "delay_s": 3.29,
+  "curve_px": 2.9895902416197982e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1037658994337365,
+   "vs": 31021752036,
+   "rs": 1021752036
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.9895902416197982e-05,
+ "exit": {
+  "utc": "2026-12-07T12:37:20Z",
+  "stockholm": "2026-12-07 13:37:20",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.00765216,
+  "realised_pnl_pct": -15.15
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-028",
+ "strategy": "Sniper",
+ "mint": "FZ4PhaUpdaxYihvDgn42cVW65WB6CpTW23vF9GqDpump",
+ "symbol": "T37",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T10:40:38Z",
+ "entry_stockholm": "2026-12-07 11:40:38",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1556541706718,
+ "tokens_left_raw": 0,
+ "entry_px": 3.2122492949723794e-05,
+ "peak_px": 3.2122492949723794e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.041554834,
+ "legs": [
+  {
+   "utc": "2026-12-07T12:37:20Z",
+   "stockholm": "2026-12-07 13:37:20",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1556541706718,
+   "proceeds_sol": 0.041554834,
+   "px": 2.7918493671213764e-05,
+   "multiple_vs_entry_px": 0.8691
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T12:37:20Z",
+  "multiple": 0.8691,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "APV4zV62a1BUtijJHsJnj2AQAdXo2HC1PirdHqx8AHMG",
+ "creator": "3N2kMgU52nC8QsjYdK9VCBUNLAJSCpXbcM4FxMiBZyX3",
+ "name": "The Rogue Tiger",
+ "source": "pumpportal",
+ "why": "delay 9.7s, others 0.36 SOL, dev 3.7 %, top10ex 4.9 %, same-slot None",
+ "fill": {
+  "delay_s": 9.72,
+  "curve_px": 3.0721097634126884e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1023627922690717,
+   "vs": 31446973354,
+   "rs": 1446973354
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.0721097634126884e-05,
+ "exit": {
+  "utc": "2026-12-07T12:37:20Z",
+  "stockholm": "2026-12-07 13:37:20",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.008945166,
+  "realised_pnl_pct": -17.71
+ }
+}

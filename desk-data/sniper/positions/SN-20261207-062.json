@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-062",
+ "strategy": "Sniper",
+ "mint": "hxw28GapojCAnT271PSi5Jatbn39oJCKHszdodMpump",
+ "symbol": "FINE",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:14:46Z",
+ "entry_stockholm": "2026-12-07 22:14:46",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1574391396977,
+ "tokens_left_raw": 0,
+ "entry_px": 3.175830361878587e-05,
+ "peak_px": 3.175830361878587e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042036393,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:34:46Z",
+   "stockholm": "2026-12-07 22:34:46",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1574391396977,
+   "proceeds_sol": 0.042036393,
+   "px": 2.7918029928109706e-05,
+   "multiple_vs_entry_px": 0.8791
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:34:46Z",
+  "multiple": 0.8791,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "PcsJ4CVnYw5KxeyAniLyeRdZVtcT9q3xJvM5YnFCp2Q",
+ "creator": "2MAdULFqM2vt6ThQ5DXB3QLmEBd2yHdMb1e1PYDgeWMX",
+ "name": "Musk is fine",
+ "source": "pumpportal",
+ "why": "delay 3.7s, others 1.27 SOL, dev 0.0 %, top10ex 4.4 %, same-slot 3",
+ "fill": {
+  "delay_s": 3.67,
+  "curve_px": 3.0372524207582466e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1029485051630775,
+   "vs": 31268059652,
+   "rs": 1268059652
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.0372524207582466e-05,
+ "exit": {
+  "utc": "2026-12-07T21:34:46Z",
+  "stockholm": "2026-12-07 22:34:46",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.008463607,
+  "realised_pnl_pct": -16.76
+ }
+}

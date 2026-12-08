@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-057",
+ "strategy": "Sniper",
+ "mint": "BSwfvhc9gMNZMuvYd6fWa4J1kh6XtAbQpsWRe3jppump",
+ "symbol": "$GRINCH",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:10:43Z",
+ "entry_stockholm": "2026-12-07 22:10:43",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1593962356136,
+ "tokens_left_raw": 0,
+ "entry_px": 3.1368369401901925e-05,
+ "peak_px": 3.1368369401901925e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.04256437,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:30:44Z",
+   "stockholm": "2026-12-07 22:30:44",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1593962356136,
+   "proceeds_sol": 0.04256437,
+   "px": 2.7917521461057996e-05,
+   "multiple_vs_entry_px": 0.89
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:30:44Z",
+  "multiple": 0.89,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "58aRmdpM1PFZkPc9SqMz6ofWzPLZgAZD3hfYPtQANVcc",
+ "creator": "F8326TqwhE4DmxtNdLfyE5QJGsxi9iCVnPbRTn9eTUuG",
+ "name": "BABY GRINCH",
+ "source": "rpc_logs",
+ "why": "delay 7.4s, others 0.84 SOL, dev 0.8 %, top10ex 3.7 %, same-slot 0",
+ "fill": {
+  "delay_s": 7.42,
+  "curve_px": 2.9999311548116165e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1035869018932583,
+   "vs": 31075357422,
+   "rs": 1075357422
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.9999311548116165e-05,
+ "exit": {
+  "utc": "2026-12-07T21:30:44Z",
+  "stockholm": "2026-12-07 22:30:44",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.00793563,
+  "realised_pnl_pct": -15.71
+ }
+}

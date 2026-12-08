@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-073",
+ "strategy": "Sniper",
+ "mint": "7aaKWapndcgg6CsH58uAZFynebVJ5pVAVKUuHVSgpump",
+ "symbol": "KOLLESS",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:27:47Z",
+ "entry_stockholm": "2026-12-07 22:27:47",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1506824761222,
+ "tokens_left_raw": 0,
+ "entry_px": 3.318235888256253e-05,
+ "peak_px": 4.3911406888412625e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.050567998,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:51:03Z",
+   "stockholm": "2026-12-07 22:51:03",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1506824761222,
+   "proceeds_sol": 0.050567998,
+   "px": 3.5020545179950406e-05,
+   "multiple_vs_entry_px": 1.0554
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:51:03Z",
+  "multiple": 1.0554,
+  "peak_multiple": 1.3233,
+  "migrated": false
+ },
+ "curve": "E4HMEAp6XV9xQzPzXXZEGRZbaNZmxCQx8qCcKZWQ4Bin",
+ "creator": "HNtxPo1v2stGxmx8j9XepSCJyay4tQossdkyQHj2LPJG",
+ "name": "KOLLESS",
+ "source": "pumpportal",
+ "why": "delay 7.6s, others 1.29 SOL, dev 2.3 %, top10ex 6.6 %, same-slot None",
+ "fill": {
+  "delay_s": 7.55,
+  "curve_px": 3.173552680308817e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1007134869142610,
+   "vs": 31961955634,
+   "rs": 1961955634
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.173552680308817e-05,
+ "exit": {
+  "utc": "2026-12-07T21:51:03Z",
+  "stockholm": "2026-12-07 22:51:03",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": 6.7998e-05,
+  "realised_pnl_pct": 0.13
+ }
+}

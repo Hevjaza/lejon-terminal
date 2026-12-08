@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-077",
+ "strategy": "Sniper",
+ "mint": "8MW9trDKkEa7PFFrkdM8zvAGPVYH4Pks1HQrZqidpump",
+ "symbol": "MUGI",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:30:28Z",
+ "entry_stockholm": "2026-12-07 22:30:28",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1195496661205,
+ "tokens_left_raw": 0,
+ "entry_px": 4.182362161480446e-05,
+ "peak_px": 4.182362161480446e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.031810931,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:30:44Z",
+   "stockholm": "2026-12-07 22:30:44",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1195496661205,
+   "proceeds_sol": 0.031810931,
+   "px": 2.792787730468695e-05,
+   "multiple_vs_entry_px": 0.6678
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:30:44Z",
+  "multiple": 0.6678,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "6VgbFPKrAEfve12zpw636m1NCqjZY8fBAFQUq1P4kGe1",
+ "creator": "B4tp4tfJU9kWBdYdMmW6yAxgHfYNPjfchaT4abCpkyJZ",
+ "name": "Mugicoin",
+ "source": "pumpportal",
+ "why": "delay 5.1s, others 2.92 SOL, dev 9.6 %, top10ex 17.6 %, same-slot None",
+ "fill": {
+  "delay_s": 5.15,
+  "curve_px": 4.0006757134877265e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 897002830722188,
+   "vs": 35886174398,
+   "rs": 5886174398
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.0006757134877265e-05,
+ "exit": {
+  "utc": "2026-12-07T21:30:44Z",
+  "stockholm": "2026-12-07 22:30:44",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.018689069,
+  "realised_pnl_pct": -37.01
+ }
+}

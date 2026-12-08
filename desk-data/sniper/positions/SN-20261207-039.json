@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-039",
+ "strategy": "Sniper",
+ "mint": "6pCE5QmiAr9At1VYPVs7dAV5oRjJUGDuysWQ1aUFpump",
+ "symbol": "pengi",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T14:36:27Z",
+ "entry_stockholm": "2026-12-07 15:36:27",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 599350243457,
+ "tokens_left_raw": 0,
+ "entry_px": 8.342367513126273e-05,
+ "peak_px": 8.342367513126273e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.016579206,
+ "legs": [
+  {
+   "utc": "2026-12-07T14:36:37Z",
+   "stockholm": "2026-12-07 15:36:37",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 599350243457,
+   "proceeds_sol": 0.016579206,
+   "px": 2.944583037636826e-05,
+   "multiple_vs_entry_px": 0.353
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T14:36:37Z",
+  "multiple": 0.353,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "57jWxMe8Lm7VaQkpVxXUKvofJW27DQq2xsC1Lx6BPdML",
+ "creator": "92buZpwFswt7fCJX28UXkMonzML2Mo6G91YPbGG1VcPz",
+ "name": "pengi.xyz",
+ "source": "rpc_logs",
+ "why": "delay 6.4s, others 20.55 SOL, dev 0.5 %, top10ex 23.0 %, same-slot None",
+ "fill": {
+  "delay_s": 6.37,
+  "curve_px": 7.983169674692639e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 634998661993887,
+   "vs": 50693020619,
+   "rs": 20693020619
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 7.983169674692639e-05,
+ "exit": {
+  "utc": "2026-12-07T14:36:37Z",
+  "stockholm": "2026-12-07 15:36:37",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.033920794,
+  "realised_pnl_pct": -67.17
+ }
+}

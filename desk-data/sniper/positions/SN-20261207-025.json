@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-025",
+ "strategy": "Sniper",
+ "mint": "87ar6k4G3K2VidSrQD3y2kjCzQwA3dUCXdAYsDay3qqy",
+ "symbol": "EI",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T10:34:55Z",
+ "entry_stockholm": "2026-12-07 11:34:55",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 535374509342,
+ "tokens_left_raw": 0,
+ "entry_px": 9.339256749719427e-05,
+ "peak_px": 9.339256749719427e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.015897169,
+ "legs": [
+  {
+   "utc": "2026-12-07T10:34:59Z",
+   "stockholm": "2026-12-07 11:34:59",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 535374509342,
+   "proceeds_sol": 0.015897169,
+   "px": 3.1648126224184146e-05,
+   "multiple_vs_entry_px": 0.3389
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T10:34:59Z",
+  "multiple": 0.3389,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "3cViALUFnPsYNinP3EHr6EMQAZ3du9CqEatRGBBRNCpH",
+ "creator": "7L8oGb2c3RqKKzcAcu2tCh7opUjxiTWTSMS32h6QoVz3",
+ "name": "Encrypted Inu",
+ "source": "rpc_logs",
+ "why": "delay 8.2s, others 22.14 SOL, dev 5.1 %, top10ex 29.4 %, same-slot None",
+ "fill": {
+  "delay_s": 8.18,
+  "curve_px": 8.937613257885393e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 600136042076747,
+   "vs": 53637838462,
+   "rs": 23637838462
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 8.937613257885393e-05,
+ "exit": {
+  "utc": "2026-12-07T10:34:59Z",
+  "stockholm": "2026-12-07 11:34:59",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.034602831,
+  "realised_pnl_pct": -68.52
+ }
+}

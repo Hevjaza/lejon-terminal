@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-024",
+ "strategy": "Sniper",
+ "mint": "9rr3kdNJSMBeZ7sJR3QcCpTeR17cQjf8ykiZ88Lrpump",
+ "symbol": "Rip ",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T10:34:55Z",
+ "entry_stockholm": "2026-12-07 11:34:55",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1672784628340,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9890279449553446e-05,
+ "peak_px": 2.9890279449553446e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044690611,
+ "legs": [
+  {
+   "utc": "2026-12-07T10:57:52Z",
+   "stockholm": "2026-12-07 11:57:52",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1672784628340,
+   "proceeds_sol": 0.044690611,
+   "px": 2.7915473852234455e-05,
+   "multiple_vs_entry_px": 0.9339
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T10:57:52Z",
+  "multiple": 0.9339,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "67JK8ThZByBRbXmhddwXiJq3AAdSWBaJMTpY9GHpBAYA",
+ "creator": "Coqm7pfLKLyi2mx3vv34DcqWusMVftL4MU2RyKMvCvSo",
+ "name": "Rip the market",
+ "source": "rpc_logs",
+ "why": "delay 7.1s, others 0.25 SOL, dev 0.3 %, top10ex 2.0 %, same-slot 0",
+ "fill": {
+  "delay_s": 7.13,
+  "curve_px": 2.8584623591166913e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1061192689533040,
+   "vs": 30333793588,
+   "rs": 333793588
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8584623591166913e-05,
+ "exit": {
+  "utc": "2026-12-07T10:57:52Z",
+  "stockholm": "2026-12-07 11:57:52",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005809389,
+  "realised_pnl_pct": -11.5
+ }
+}

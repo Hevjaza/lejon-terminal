@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-012",
+ "strategy": "Sniper",
+ "mint": "54WV3skLzTBHfWrqPt8xUKAgc64eMKXmngy7isbrpump",
+ "symbol": "MEMEBIT",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:12:30Z",
+ "entry_stockholm": "2026-12-07 09:12:30",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1133699393768,
+ "tokens_left_raw": 0,
+ "entry_px": 4.4103401902525834e-05,
+ "peak_px": 5.2548638739389274e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.030238786,
+ "legs": [
+  {
+   "utc": "2026-12-07T08:39:51Z",
+   "stockholm": "2026-12-07 09:39:51",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1133699393768,
+   "proceeds_sol": 0.030238786,
+   "px": 2.8017257470033384e-05,
+   "multiple_vs_entry_px": 0.6353
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T08:39:51Z",
+  "multiple": 0.6353,
+  "peak_multiple": 1.1915,
+  "migrated": false
+ },
+ "curve": "CBXh3cMb8TQTfCiyqR6Q9vubUzVBucye33nmN72re6Rq",
+ "creator": "ASSBsnMqgUhU4ztLhvLnnYJ56i4v8J8dQbbBRSt9ooAg",
+ "name": "memebit",
+ "source": "rpc_logs",
+ "why": "delay 4.3s, others 6.11 SOL, dev 2.6 %, top10ex 16.5 %, same-slot 7",
+ "fill": {
+  "delay_s": 4.27,
+  "curve_px": 4.218902034642657e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 873495693320155,
+   "vs": 36851927578,
+   "rs": 6851927578
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.218902034642657e-05,
+ "exit": {
+  "utc": "2026-12-07T08:39:51Z",
+  "stockholm": "2026-12-07 09:39:51",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.020261214,
+  "realised_pnl_pct": -40.12
+ }
+}

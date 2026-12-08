@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-106",
+ "strategy": "Sniper",
+ "mint": "2nYtNFnhXxD4fetpwp3GhkWBo6CrysZkLCtvkRFBpump",
+ "symbol": "Santa",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T22:26:06Z",
+ "entry_stockholm": "2026-12-07 23:26:06",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 677194293566,
+ "tokens_left_raw": 0,
+ "entry_px": 7.383405394145861e-05,
+ "peak_px": 7.383405394145861e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.035041457,
+ "legs": [
+  {
+   "utc": "2026-12-07T22:26:16Z",
+   "stockholm": "2026-12-07 23:26:16",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 677194293566,
+   "proceeds_sol": 0.035041457,
+   "px": 5.4232391487588094e-05,
+   "multiple_vs_entry_px": 0.7345
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T22:26:16Z",
+  "multiple": 0.7345,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "42cyycCusTMnPuYdo7M9jQiYJF5HuDpAFrYs7SBHSDik",
+ "creator": "7ZJbsA4x1D6FC4Ms3EdoAdfvEab1NUEkzuAeSEXGT5ZA",
+ "name": "The Bagholder",
+ "source": "rpc_logs",
+ "why": "delay 3.8s, others 15.69 SOL, dev 6.7 %, top10ex 28.7 %, same-slot None",
+ "fill": {
+  "delay_s": 3.84,
+  "curve_px": 7.065064604312145e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 674997897724716,
+   "vs": 47689037552,
+   "rs": 17689037552
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 7.065064604312145e-05,
+ "exit": {
+  "utc": "2026-12-07T22:26:16Z",
+  "stockholm": "2026-12-07 23:26:16",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.015458543,
+  "realised_pnl_pct": -30.61
+ }
+}

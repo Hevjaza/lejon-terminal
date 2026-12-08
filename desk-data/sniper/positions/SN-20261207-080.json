@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-080",
+ "strategy": "Sniper",
+ "mint": "fQtRXJgRzv5dTyfp9LVFk22yCGW4QPFjT5ZWa8fpump",
+ "symbol": "ANON",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:33:03Z",
+ "entry_stockholm": "2026-12-07 22:33:03",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1537505600768,
+ "tokens_left_raw": 0,
+ "entry_px": 3.252020673942552e-05,
+ "peak_px": 3.252020673942552e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.041084603,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:56:07Z",
+   "stockholm": "2026-12-07 22:56:07",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1537505600768,
+   "proceeds_sol": 0.041084603,
+   "px": 2.7948124761911482e-05,
+   "multiple_vs_entry_px": 0.8594
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:56:07Z",
+  "multiple": 0.8594,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "Eyg1UQNugs9h8iU2WwfKH6k1MRewXTKr1St6u95NRCs7",
+ "creator": "CCk3ctAJ2PToCv63KFfzG4BmZQVKnyZMd8mfmUrimzmr",
+ "name": "Anon Chain",
+ "source": "pumpportal",
+ "why": "delay 4.2s, others 0.65 SOL, dev 3.4 %, top10ex 3.7 %, same-slot 7",
+ "fill": {
+  "delay_s": 4.22,
+  "curve_px": 3.110175981098144e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1017344418781991,
+   "vs": 31641201758,
+   "rs": 1641201758
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.110175981098144e-05,
+ "exit": {
+  "utc": "2026-12-07T21:56:07Z",
+  "stockholm": "2026-12-07 22:56:07",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.009415397,
+  "realised_pnl_pct": -18.64
+ }
+}

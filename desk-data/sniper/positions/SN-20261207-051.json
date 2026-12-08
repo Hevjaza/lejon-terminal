@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-051",
+ "strategy": "Sniper",
+ "mint": "2pDgCHVEWFLJ31AZ9t49J96Frm3p43pcj4QnLwNcpump",
+ "symbol": "MCGA",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T20:36:55Z",
+ "entry_stockholm": "2026-12-07 21:36:55",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1137102015216,
+ "tokens_left_raw": 0,
+ "entry_px": 4.397142853581362e-05,
+ "peak_px": 4.397142853581362e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.030296018,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:07:34Z",
+   "stockholm": "2026-12-07 22:07:34",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1137102015216,
+   "proceeds_sol": 0.030296018,
+   "px": 2.798542787240454e-05,
+   "multiple_vs_entry_px": 0.6364
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:07:34Z",
+  "multiple": 0.6364,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "GJdm1rwzoWAKgjLP7AsLxXUrdAQQ2zKMcrKt6kYQGSx3",
+ "creator": "DnNa54CHZd54UaVaK2nuX8fRba8vqQJ4iuhZRwJ9AJXd",
+ "name": "MAKE CAPI GREAT AGAIN",
+ "source": "rpc_logs",
+ "why": "delay 7.8s, others 6.30 SOL, dev 1.7 %, top10ex 19.8 %, same-slot None",
+ "fill": {
+  "delay_s": 7.79,
+  "curve_px": 4.2062691050978293e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 874806425994092,
+   "vs": 36796712426,
+   "rs": 6796712426
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.2062691050978293e-05,
+ "exit": {
+  "utc": "2026-12-07T21:07:34Z",
+  "stockholm": "2026-12-07 22:07:34",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.020203982,
+  "realised_pnl_pct": -40.01
+ }
+}

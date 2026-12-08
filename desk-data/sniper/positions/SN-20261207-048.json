@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-048",
+ "strategy": "Sniper",
+ "mint": "8Vn8aUZaFpuGz6cLqcbAdwYkRMpWigQ6DLJSUzG6pump",
+ "symbol": "miao",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T20:33:59Z",
+ "entry_stockholm": "2026-12-07 21:33:59",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1597532257153,
+ "tokens_left_raw": 0,
+ "entry_px": 3.1298272555138375e-05,
+ "peak_px": 3.1298272555138375e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042660675,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:07:34Z",
+   "stockholm": "2026-12-07 22:07:34",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1597532257153,
+   "proceeds_sol": 0.042660675,
+   "px": 2.7917428761431728e-05,
+   "multiple_vs_entry_px": 0.892
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:07:34Z",
+  "multiple": 0.892,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "FKyvcWPsLHPy8VphippDE8Y3zhrYMBkyfWEMDUnfYsKj",
+ "creator": "BqG8Je3s7dYrum5z13EooMnAb6eujgqfjtEky75N3TPZ",
+ "name": "miaomiao",
+ "source": "rpc_logs",
+ "why": "delay 3.4s, others 1.02 SOL, dev 0.1 %, top10ex 3.6 %, same-slot 0",
+ "fill": {
+  "delay_s": 3.45,
+  "curve_px": 2.993222086037904e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1037029278375000,
+   "vs": 31040589399,
+   "rs": 1040589399
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.993222086037904e-05,
+ "exit": {
+  "utc": "2026-12-07T21:07:34Z",
+  "stockholm": "2026-12-07 22:07:34",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.007839325,
+  "realised_pnl_pct": -15.52
+ }
+}

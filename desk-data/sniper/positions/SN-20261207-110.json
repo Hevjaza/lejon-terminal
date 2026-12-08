@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-110",
+ "strategy": "Sniper",
+ "mint": "Es44KEV1DHfU3w6qWrwmKHwckX5gT4FwjeU6upVzpump",
+ "symbol": "QSOL",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T22:26:43Z",
+ "entry_stockholm": "2026-12-07 23:26:43",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1385910053825,
+ "tokens_left_raw": 0,
+ "entry_px": 3.607737736082081e-05,
+ "peak_px": 3.651988049941713e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.037204675,
+ "legs": [
+  {
+   "utc": "2026-12-07T22:46:45Z",
+   "stockholm": "2026-12-07 23:46:45",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1385910053825,
+   "proceeds_sol": 0.037204675,
+   "px": 2.8112338897888964e-05,
+   "multiple_vs_entry_px": 0.7792
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T22:46:45Z",
+  "multiple": 0.7792,
+  "peak_multiple": 1.0123,
+  "migrated": false
+ },
+ "curve": "JCYyycS6b9ByfoByPT43w7gHxf4g4NqZpVUBrUTat6Ed",
+ "creator": "38nD3XgdonFkngC9WR3CBeLngUVReMYtvuZc9KwQQGDH",
+ "name": "Quantum SOL",
+ "source": "rpc_logs",
+ "why": "delay 3.5s, others 0.17 SOL, dev 10.2 %, top10ex 10.8 %, same-slot None",
+ "fill": {
+  "delay_s": 3.54,
+  "curve_px": 3.45064971082042e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 965850816079386,
+   "vs": 33328128392,
+   "rs": 3328128392
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.45064971082042e-05,
+ "exit": {
+  "utc": "2026-12-07T22:46:45Z",
+  "stockholm": "2026-12-07 23:46:45",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.013295325,
+  "realised_pnl_pct": -26.33
+ }
+}

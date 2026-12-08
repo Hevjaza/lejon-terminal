@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-078",
+ "strategy": "Sniper",
+ "mint": "5brvwmSxWtSJoUNv47Upuy7S12FTjLrQMFUGXSBzpump",
+ "symbol": "INTERN",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:31:32Z",
+ "entry_stockholm": "2026-12-07 22:31:32",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1554498019973,
+ "tokens_left_raw": 0,
+ "entry_px": 3.216472414732857e-05,
+ "peak_px": 3.216472414732857e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.045706349,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:56:07Z",
+   "stockholm": "2026-12-07 22:56:07",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1554498019973,
+   "proceeds_sol": 0.045706349,
+   "px": 3.071484338456689e-05,
+   "multiple_vs_entry_px": 0.9549
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:56:07Z",
+  "multiple": 0.9549,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "4zhb6ge1zanXZ43Pxy2FjXe5KiD5C3LD5MXNDnbJT3YC",
+ "creator": "HGtrHub98qpcpz9KgfYV7UKi7n1S34pzxJ5ravoRhwx1",
+ "name": "The Intern",
+ "source": "pumpportal",
+ "why": "delay 7.4s, others 1.47 SOL, dev 0.0 %, top10ex 5.0 %, same-slot 0",
+ "fill": {
+  "delay_s": 7.39,
+  "curve_px": 3.076151812080183e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1022955180411615,
+   "vs": 31467654319,
+   "rs": 1467654319
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.076151812080183e-05,
+ "exit": {
+  "utc": "2026-12-07T21:56:07Z",
+  "stockholm": "2026-12-07 22:56:07",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.004793651,
+  "realised_pnl_pct": -9.49
+ }
+}

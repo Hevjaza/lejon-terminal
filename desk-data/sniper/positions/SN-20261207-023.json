@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-023",
+ "strategy": "Sniper",
+ "mint": "FgWxQKrdcjx2KqV9uu7C4Z2Nr6V9QDfNhz5sriSYpump",
+ "symbol": "Avengers",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:51:47Z",
+ "entry_stockholm": "2026-12-07 09:51:47",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1680152864864,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9759196943099132e-05,
+ "peak_px": 2.9759196943099132e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.045160696,
+ "legs": [
+  {
+   "utc": "2026-12-07T10:34:56Z",
+   "stockholm": "2026-12-07 11:34:56",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1680152864864,
+   "proceeds_sol": 0.045160696,
+   "px": 2.808216288216837e-05,
+   "multiple_vs_entry_px": 0.9436
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T10:34:56Z",
+  "multiple": 0.9436,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "8PDF1pm264uWgmTQwGoobChHeZehVQmATpwvXeok2KZ9",
+ "creator": "554Gbh9NfWvE3P9RKwxnfGoseTvC6sGkr8iDQ7g9JhZU",
+ "name": "AvengersCoin",
+ "source": "rpc_logs",
+ "why": "delay 3.5s, others 0.25 SOL, dev 0.0 %, top10ex 0.9 %, same-slot 0",
+ "fill": {
+  "delay_s": 3.52,
+  "curve_px": 2.845916515335974e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1063529180631176,
+   "vs": 30267152597,
+   "rs": 267152597
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.845916515335974e-05,
+ "exit": {
+  "utc": "2026-12-07T10:34:56Z",
+  "stockholm": "2026-12-07 11:34:56",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005339304,
+  "realised_pnl_pct": -10.57
+ }
+}

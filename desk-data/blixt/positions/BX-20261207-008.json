@@ -1,0 +1,73 @@
+{
+ "ticket": "BX-20261207-008",
+ "strategy": "Blixt",
+ "mint": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+ "symbol": "TENDIES",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Blixt SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T22:32:58Z",
+ "entry_stockholm": "2026-12-07 23:32:58",
+ "size_sol": 0.05,
+ "cost_sol": 0.0501,
+ "tokens_raw": 18063830938,
+ "tokens_left_raw": 0,
+ "entry_px": 0.0001576867843856908,
+ "peak_px": 0.0001677750933472389,
+ "tp_done": false,
+ "proceeds_sol": 0.036853412,
+ "legs": [
+  {
+   "utc": "2026-12-08T08:11:01Z",
+   "stockholm": "2026-12-08 09:11:01",
+   "reason": "STOP-LOSS -15 %",
+   "tokens_sold_raw": 18063830938,
+   "proceeds_sol": 0.036853412,
+   "px": 0.00012373343005292445,
+   "multiple_vs_entry_px": 0.7847
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T08:10:59Z",
+  "multiple": 0.7847,
+  "peak_multiple": 1.064
+ },
+ "why": "TENDIES 5m +23 % (DS/GT +12, own 23), vol5 2,028 vs prior avg 290 (DS h1), liq 24,733, buys5 32/11 sells (prior avg 3), buyers5 None, dex raydium",
+ "trigger": {
+  "m5": 11.87,
+  "v5": 2027.87,
+  "prior_vol": 289.5072727272727,
+  "liq": 24733.05,
+  "b5": 32,
+  "s5": 11,
+  "px": 0.0001515
+ },
+ "gate": {
+  "verdict": "PASS",
+  "tags": [
+   "age 79.3 h >= 48 h",
+   "factory_check AVOID (history unverified): smjqvQ7d.. AVOID (0 mints, max 0/7d)",
+   "soft-flag Misstänkt bundling (informational)",
+   "vol1h 5212.45 buys/sells1h 61/58 (informational)"
+  ],
+  "sec": 156.1
+ },
+ "fill": {
+  "jup_out_raw": "18338914658",
+  "extra_slippage": 0.015,
+  "price_impact_pct": "0.0247544659099066946857953324",
+  "route": [
+   "Meteora DLMM Pro"
+  ]
+ },
+ "fees_sol": 0.0001,
+ "pool": "7zgFCRquMiYRm4dNQdTMhPTUc7PZQZT4juRciHRpYG4E",
+ "dex": "raydium",
+ "exit": {
+  "utc": "2026-12-08T08:11:01Z",
+  "stockholm": "2026-12-08 09:11:01",
+  "reason": "STOP-LOSS -15 %",
+  "realised_pnl_sol": -0.013246588,
+  "realised_pnl_pct": -26.44
+ }
+}

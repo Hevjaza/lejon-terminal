@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-101",
+ "strategy": "Sniper",
+ "mint": "8KZN6WmF1jLmpfrse5L6MAfCrsCjzuLyUiadScYcpump",
+ "symbol": "BACKROOMS",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T22:21:28Z",
+ "entry_stockholm": "2026-12-07 23:21:28",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 693771455057,
+ "tokens_left_raw": 0,
+ "entry_px": 7.206984322508919e-05,
+ "peak_px": 7.206984322508919e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.022676651,
+ "legs": [
+  {
+   "utc": "2026-12-07T22:24:31Z",
+   "stockholm": "2026-12-07 23:24:31",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 693771455057,
+   "proceeds_sol": 0.022676651,
+   "px": 3.4520022692756353e-05,
+   "multiple_vs_entry_px": 0.479
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T22:24:31Z",
+  "multiple": 0.479,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "Ghb2AQHsCMMoraXSe3nunxPsnVPetdKvMvruKXvQLdum",
+ "creator": "46eKZxHiC2LjagLum6KFvfL7F2UCu3Cngqqt34jp1VFX",
+ "name": "Backrooms",
+ "source": "rpc_logs",
+ "why": "delay 4.6s, others 14.03 SOL, dev 10.0 %, top10ex 26.9 %, same-slot None",
+ "fill": {
+  "delay_s": 4.65,
+  "curve_px": 6.896163235521017e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 683213945057383,
+   "vs": 47115548899,
+   "rs": 17115548899
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 6.896163235521017e-05,
+ "exit": {
+  "utc": "2026-12-07T22:24:31Z",
+  "stockholm": "2026-12-07 23:24:31",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.027823349,
+  "realised_pnl_pct": -55.1
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261207-087",
+ "strategy": "Sniper",
+ "mint": "DZorP8YXVLjBMgguRQHxwKNMmCD6aACDzexhvKu8pump",
+ "symbol": "IShaoSpeed",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:42:09Z",
+ "entry_stockholm": "2026-12-07 22:42:09",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 886520122679,
+ "tokens_left_raw": 0,
+ "entry_px": 5.640029901284542e-05,
+ "peak_px": 0.00010496740770572087,
+ "tp_done": true,
+ "proceeds_sol": 0.068064873,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:42:30Z",
+   "stockholm": "2026-12-07 22:42:30",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 443260061339,
+   "proceeds_sol": 0.036337039,
+   "px": 8.581214025171099e-05,
+   "multiple_vs_entry_px": 1.5215
+  },
+  {
+   "utc": "2026-12-07T21:42:37Z",
+   "stockholm": "2026-12-07 22:42:37",
+   "reason": "TRAILING-STOP 20 % under peak (1.86x)",
+   "tokens_sold_raw": 443260061340,
+   "proceeds_sol": 0.031727834,
+   "px": 7.512929836078716e-05,
+   "multiple_vs_entry_px": 1.3321
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:42:37Z",
+  "multiple": 1.3321,
+  "peak_multiple": 1.8611,
+  "migrated": false
+ },
+ "curve": "CmtQ84UE3T93QQR6EGbAz4DgPYE7tr3WYyiEg2YWZXzC",
+ "creator": "BrYdPRJst3Yp2WrSjgw4fdpaErPkfy5hpk56d6rvFArG",
+ "name": "IShaoSpeed",
+ "source": "pumpportal",
+ "why": "delay 7.3s, others 11.18 SOL, dev 1.7 %, top10ex 26.1 %, same-slot None",
+ "fill": {
+  "delay_s": 7.27,
+  "curve_px": 5.39605093703047e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 772364791740376,
+   "vs": 41677197582,
+   "rs": 11677197582
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.39605093703047e-05,
+ "exit": {
+  "utc": "2026-12-07T21:42:37Z",
+  "stockholm": "2026-12-07 22:42:37",
+  "reason": "TRAILING-STOP 20 % under peak (1.86x)",
+  "realised_pnl_sol": 0.017564873,
+  "realised_pnl_pct": 34.78
+ }
+}

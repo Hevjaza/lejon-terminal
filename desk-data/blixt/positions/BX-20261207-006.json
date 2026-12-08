@@ -1,0 +1,82 @@
+{
+ "ticket": "BX-20261207-006",
+ "strategy": "Blixt",
+ "mint": "9wXJRgWqNaS9SCxyRgMGGdcbY31mtUeSaAsHhU4rpump",
+ "symbol": "GOV WASTE",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Blixt SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T22:22:12Z",
+ "entry_stockholm": "2026-12-07 23:22:12",
+ "size_sol": 0.05,
+ "cost_sol": 0.0501,
+ "tokens_raw": 79112266342,
+ "tokens_left_raw": 0,
+ "entry_px": 3.7987943474988443e-05,
+ "peak_px": 6.582131539621039e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.032442956,
+ "legs": [
+  {
+   "utc": "2026-12-07T22:46:02Z",
+   "stockholm": "2026-12-07 23:46:02",
+   "reason": "TAKE-PROFIT +30 % (sells 50 %)",
+   "tokens_sold_raw": 39556133171,
+   "proceeds_sol": 0.031757245,
+   "px": 4.955033450295682e-05,
+   "multiple_vs_entry_px": 1.3044
+  },
+  {
+   "utc": "2026-12-08T08:10:59Z",
+   "stockholm": "2026-12-08 09:10:59",
+   "reason": "STOP-LOSS -15 %",
+   "tokens_sold_raw": 39556133171,
+   "proceeds_sol": 0.000685711,
+   "px": 1.1987883186741254e-06,
+   "multiple_vs_entry_px": 0.0316
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T08:10:59Z",
+  "multiple": 0.0316,
+  "peak_multiple": 1.7327
+ },
+ "why": "GOV WASTE 5m +15 % (DS/GT +11, own 15), vol5 7,682 vs prior avg 0 (GT m30), liq 10,661, buys5 1211/908 sells (prior avg 34), buyers5 721, dex pumpswap",
+ "trigger": {
+  "m5": 11.23,
+  "v5": 7681.5988654131,
+  "prior_vol": 0.0,
+  "liq": 10661.44,
+  "b5": 1211,
+  "s5": 908,
+  "px": 3.239e-05
+ },
+ "gate": {
+  "verdict": "PASS",
+  "tags": [
+   "top-10 read failed: HTTP 429",
+   "soft-flag Misstänkt bundling (informational)",
+   "vol1h 7949.11 buys/sells1h 1585/1150 (informational)",
+   "Rule 12: no socials on DexScreener (informational)"
+  ],
+  "sec": 29.5
+ },
+ "fill": {
+  "jup_out_raw": "80317021668",
+  "extra_slippage": 0.015,
+  "price_impact_pct": "0",
+  "route": [
+   "Pump.fun Amm"
+  ]
+ },
+ "fees_sol": 0.0001,
+ "pool": "2iSwqCUZa6nFDEvMrzGdijQ35nme4fN3JgJ2JtyrLivz",
+ "dex": "pumpswap",
+ "exit": {
+  "utc": "2026-12-08T08:10:59Z",
+  "stockholm": "2026-12-08 09:10:59",
+  "reason": "STOP-LOSS -15 %",
+  "realised_pnl_sol": -0.017657044,
+  "realised_pnl_pct": -35.24
+ }
+}

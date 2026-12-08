@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-042",
+ "strategy": "Sniper",
+ "mint": "HpBvWq68Nf5Rd4XtA4mmuLmHUDKRrXvhFU5UKjgupump",
+ "symbol": "BFD",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T20:24:30Z",
+ "entry_stockholm": "2026-12-07 21:24:30",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1353119693839,
+ "tokens_left_raw": 0,
+ "entry_px": 3.695164605737326e-05,
+ "peak_px": 3.695164605737326e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.036065675,
+ "legs": [
+  {
+   "utc": "2026-12-07T20:46:17Z",
+   "stockholm": "2026-12-07 21:46:17",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1353119693839,
+   "proceeds_sol": 0.036065675,
+   "px": 2.79237798653674e-05,
+   "multiple_vs_entry_px": 0.7557
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T20:46:17Z",
+  "multiple": 0.7557,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "yA9qBqFandYnvPBWJXXxkRi9p1a8Y225WKVhzaTCiWL",
+ "creator": "6n7YnVKj57h3bD268hBw9RGhjKxs6Lg5FifoqP1NUH6W",
+ "name": "Blurred Face Dog",
+ "source": "rpc_logs",
+ "why": "delay 5.5s, others 3.30 SOL, dev 1.5 %, top10ex 11.9 %, same-slot 0",
+ "fill": {
+  "delay_s": 5.51,
+  "curve_px": 3.534332107961952e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 954348093718054,
+   "vs": 33729831098,
+   "rs": 3729831098
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.534332107961952e-05,
+ "exit": {
+  "utc": "2026-12-07T20:46:17Z",
+  "stockholm": "2026-12-07 21:46:17",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.014434325,
+  "realised_pnl_pct": -28.58
+ }
+}

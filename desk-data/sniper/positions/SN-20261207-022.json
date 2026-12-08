@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-022",
+ "strategy": "Sniper",
+ "mint": "9NHhQFFT3295rYW2ds3Ceume2NTSt2D3ZbskQnwepump",
+ "symbol": "stick",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:51:43Z",
+ "entry_stockholm": "2026-12-07 09:51:43",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1595350076960,
+ "tokens_left_raw": 0,
+ "entry_px": 3.1341083516463605e-05,
+ "peak_px": 3.1341083516463605e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042682352,
+ "legs": [
+  {
+   "utc": "2026-12-07T10:34:56Z",
+   "stockholm": "2026-12-07 11:34:56",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1595350076960,
+   "proceeds_sol": 0.042682352,
+   "px": 2.796965556683963e-05,
+   "multiple_vs_entry_px": 0.8924
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T10:34:56Z",
+  "multiple": 0.8924,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "9RfGJ7mJqRDZ7fNxrKCUr7nJv3FtphfDEbEhkxyVT9dq",
+ "creator": "Fz6p417u5w2N7fSBZZCZixzXMBmW5uZdttvG2oeY3Cj8",
+ "name": "stick",
+ "source": "rpc_logs",
+ "why": "delay 7.1s, others 0.21 SOL, dev 3.0 %, top10ex 0.1 %, same-slot 1",
+ "fill": {
+  "delay_s": 7.09,
+  "curve_px": 2.997319583249277e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1036320198172765,
+   "vs": 31061828245,
+   "rs": 1061828245
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.997319583249277e-05,
+ "exit": {
+  "utc": "2026-12-07T10:34:56Z",
+  "stockholm": "2026-12-07 11:34:56",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.007817648,
+  "realised_pnl_pct": -15.48
+ }
+}

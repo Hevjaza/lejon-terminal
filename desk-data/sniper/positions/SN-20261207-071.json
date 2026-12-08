@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-071",
+ "strategy": "Sniper",
+ "mint": "DWmGztWknrqCtUEmcncuqE73E8ousErLtH1y6rspump",
+ "symbol": "QUANTCOIN",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:23:36Z",
+ "entry_stockholm": "2026-12-07 22:23:36",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1549272190318,
+ "tokens_left_raw": 0,
+ "entry_px": 3.227321855544126e-05,
+ "peak_px": 3.394812278510013e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.041494343,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:43:37Z",
+   "stockholm": "2026-12-07 22:43:37",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1549272190318,
+   "proceeds_sol": 0.041494343,
+   "px": 2.8009147277146386e-05,
+   "multiple_vs_entry_px": 0.8679
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:43:37Z",
+  "multiple": 0.8679,
+  "peak_multiple": 1.0519,
+  "migrated": false
+ },
+ "curve": "HUjBX5B6Yter3TyzZh3C3eFskZNsq1PARDbNaU5dt5iZ",
+ "creator": "Z1U9JoqVXdDzLuPqgP3MHu82zw9ZiDDkdaxHKFTbqp2",
+ "name": "quantcoin",
+ "source": "pumpportal",
+ "why": "delay 7.4s, others 1.27 SOL, dev 0.9 %, top10ex 5.2 %, same-slot 2",
+ "fill": {
+  "delay_s": 7.39,
+  "curve_px": 3.0865360802310795e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1021232927678595,
+   "vs": 31520722776,
+   "rs": 1520722776
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.0865360802310795e-05,
+ "exit": {
+  "utc": "2026-12-07T21:43:37Z",
+  "stockholm": "2026-12-07 22:43:37",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.009005657,
+  "realised_pnl_pct": -17.83
+ }
+}

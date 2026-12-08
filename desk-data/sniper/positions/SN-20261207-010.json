@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261207-010",
+ "strategy": "Sniper",
+ "mint": "5PjNPqxgA8mWEtHZzwCcpoR5RTwUFZT1WkMyHC1pump",
+ "symbol": "RAPIST",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:11:39Z",
+ "entry_stockholm": "2026-12-07 09:11:39",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1162316539768,
+ "tokens_left_raw": 0,
+ "entry_px": 4.30175415123836e-05,
+ "peak_px": 7.020341725940363e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.068606065,
+ "legs": [
+  {
+   "utc": "2026-12-07T08:13:22Z",
+   "stockholm": "2026-12-07 09:13:22",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 581158269884,
+   "proceeds_sol": 0.037772335,
+   "px": 6.799245103861396e-05,
+   "multiple_vs_entry_px": 1.5806
+  },
+  {
+   "utc": "2026-12-07T08:13:34Z",
+   "stockholm": "2026-12-07 09:13:34",
+   "reason": "TRAILING-STOP 20 % under peak (1.63x)",
+   "tokens_sold_raw": 581158269884,
+   "proceeds_sol": 0.03083373,
+   "px": 5.571273641453198e-05,
+   "multiple_vs_entry_px": 1.2951
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T08:13:34Z",
+  "multiple": 1.2951,
+  "peak_multiple": 1.632,
+  "migrated": false
+ },
+ "curve": "CkKPRGJ7mJJr2Apf3nqi8afdvzDPfyXzgnxSEGN7Kzef",
+ "creator": "24CnPGWwHz7QDQsp73YAii7Skywq7vwNemXSHB8xt2yA",
+ "name": "The Rapist ",
+ "source": "rpc_logs",
+ "why": "delay 5.2s, others 6.30 SOL, dev 0.4 %, top10ex 19.3 %, same-slot None",
+ "fill": {
+  "delay_s": 5.18,
+  "curve_px": 4.114960248481955e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 884458920239302,
+   "vs": 36395132982,
+   "rs": 6395132982
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.114960248481955e-05,
+ "exit": {
+  "utc": "2026-12-07T08:13:34Z",
+  "stockholm": "2026-12-07 09:13:34",
+  "reason": "TRAILING-STOP 20 % under peak (1.63x)",
+  "realised_pnl_sol": 0.018106065,
+  "realised_pnl_pct": 35.85
+ }
+}

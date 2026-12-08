@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-055",
+ "strategy": "Sniper",
+ "mint": "E5mhqMv31kRM9np8yNaCjoVKQDroYqRRpVuUN6grpump",
+ "symbol": "HODL",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:08:30Z",
+ "entry_stockholm": "2026-12-07 22:08:30",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1639189981976,
+ "tokens_left_raw": 0,
+ "entry_px": 3.0502870655496765e-05,
+ "peak_px": 3.0502870655496765e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044386995,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:28:31Z",
+   "stockholm": "2026-12-07 22:28:31",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1639189981976,
+   "proceeds_sol": 0.044386995,
+   "px": 2.829619660798224e-05,
+   "multiple_vs_entry_px": 0.9277
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:28:31Z",
+  "multiple": 0.9277,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "DD5pDGhidRToMfp51fhkwYuPiPow65UMpTqT61euzgaG",
+ "creator": "43q1MKPkYGbifSACcs7z6awWmT2CNVn1bVATrxuJjYrL",
+ "name": "HODLWOOF",
+ "source": "rpc_logs",
+ "why": "delay 7.3s, others 0.23 SOL, dev 1.5 %, top10ex 2.3 %, same-slot None",
+ "fill": {
+  "delay_s": 7.32,
+  "curve_px": 2.9170934638848988e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1050474021089134,
+   "vs": 30643309009,
+   "rs": 643309009
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.9170934638848988e-05,
+ "exit": {
+  "utc": "2026-12-07T21:28:31Z",
+  "stockholm": "2026-12-07 22:28:31",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.006113005,
+  "realised_pnl_pct": -12.1
+ }
+}

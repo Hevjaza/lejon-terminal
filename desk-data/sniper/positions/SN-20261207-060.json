@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-060",
+ "strategy": "Sniper",
+ "mint": "E2Uudb6MdK1iKMjiSCYiLbgnoKW3yCj151LQttS1pump",
+ "symbol": "CSSTR",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:11:47Z",
+ "entry_stockholm": "2026-12-07 22:11:47",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1162731704364,
+ "tokens_left_raw": 0,
+ "entry_px": 4.300218168330534e-05,
+ "peak_px": 4.982952157022605e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.034625536,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:17:28Z",
+   "stockholm": "2026-12-07 22:17:28",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1162731704364,
+   "proceeds_sol": 0.034625536,
+   "px": 3.121621684303525e-05,
+   "multiple_vs_entry_px": 0.7259
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:17:28Z",
+  "multiple": 0.7259,
+  "peak_multiple": 1.1588,
+  "migrated": false
+ },
+ "curve": "HZZWwLpRqYEXfVBtqDRxsxcqusWaNPDYYZ4aNk245Btb",
+ "creator": "AKv27bfFrix4yz8nYMwt6d1e3q4JzZZHmzr8BYLgnRYC",
+ "name": "CS Strategy",
+ "source": "pumpportal",
+ "why": "delay 6.1s, others 6.11 SOL, dev 1.0 %, top10ex 18.4 %, same-slot None",
+ "fill": {
+  "delay_s": 6.14,
+  "curve_px": 4.113489966265365e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 884616971997557,
+   "vs": 36388630383,
+   "rs": 6388630383
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.113489966265365e-05,
+ "exit": {
+  "utc": "2026-12-07T21:17:28Z",
+  "stockholm": "2026-12-07 22:17:28",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.015874464,
+  "realised_pnl_pct": -31.43
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-084",
+ "strategy": "Sniper",
+ "mint": "DtAe576RNx5Euo3eSGQAqPTJz2VqJoA3jUVgsisEpump",
+ "symbol": "SpaceX",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:39:18Z",
+ "entry_stockholm": "2026-12-07 22:39:18",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1010049949051,
+ "tokens_left_raw": 0,
+ "entry_px": 4.950250237325181e-05,
+ "peak_px": 4.950250237325181e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.027368935,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:51:03Z",
+   "stockholm": "2026-12-07 22:51:03",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1010049949051,
+   "proceeds_sol": 0.027368935,
+   "px": 2.8511124598714686e-05,
+   "multiple_vs_entry_px": 0.576
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:51:03Z",
+  "multiple": 0.576,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "2181a94XmxBL8Zh7HLMBBdsL7d8n3574PVmUubLWyihp",
+ "creator": "FosGisRUv4MmwcYNKUD2HuWJUSdwp1w4fNZUSvC6qBuf",
+ "name": "SpaceX",
+ "source": "pumpportal",
+ "why": "delay 6.6s, others 9.04 SOL, dev 0.0 %, top10ex 24.8 %, same-slot 1",
+ "fill": {
+  "delay_s": 6.63,
+  "curve_px": 4.735732140893414e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 824454937639995,
+   "vs": 39043977469,
+   "rs": 9043977469
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.735732140893414e-05,
+ "exit": {
+  "utc": "2026-12-07T21:51:03Z",
+  "stockholm": "2026-12-07 22:51:03",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.023131065,
+  "realised_pnl_pct": -45.8
+ }
+}

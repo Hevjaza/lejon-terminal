@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-086",
+ "strategy": "Sniper",
+ "mint": "4LLhir2MThmZBECSt1wH2ZVGdTgtNRZtN8PRFj8Apump",
+ "symbol": "HOT",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:40:17Z",
+ "entry_stockholm": "2026-12-07 22:40:17",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1039549264183,
+ "tokens_left_raw": 0,
+ "entry_px": 4.80977686413889e-05,
+ "peak_px": 4.8889776711909456e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.03433266,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:40:54Z",
+   "stockholm": "2026-12-07 22:40:54",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1039549264183,
+   "proceeds_sol": 0.03433266,
+   "px": 3.462409105579268e-05,
+   "multiple_vs_entry_px": 0.7199
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:40:54Z",
+  "multiple": 0.7199,
+  "peak_multiple": 1.0165,
+  "migrated": false
+ },
+ "curve": "GGDQZArz59LAoe6mwWGEjVEvSsPo4SkVT8sahTx6UuXQ",
+ "creator": "F3C6EwhR7LdFDomybxcocnSpbHQr3xHxrBD1Qqg2v285",
+ "name": "horse on a tree",
+ "source": "pumpportal",
+ "why": "delay 9.1s, others 5.52 SOL, dev 9.6 %, top10ex 20.8 %, same-slot None",
+ "fill": {
+  "delay_s": 9.13,
+  "curve_px": 4.6012618463941524e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 836415388012744,
+   "vs": 38485662126,
+   "rs": 8485662126
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.6012618463941524e-05,
+ "exit": {
+  "utc": "2026-12-07T21:40:54Z",
+  "stockholm": "2026-12-07 22:40:54",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.01616734,
+  "realised_pnl_pct": -32.01
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-083",
+ "strategy": "Sniper",
+ "mint": "CHw25TDmGa8CrVVnpWK9W2yo7crnwEQv4Dbf2wyZpump",
+ "symbol": "threadguy",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T21:38:25Z",
+ "entry_stockholm": "2026-12-07 22:38:25",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1572178856408,
+ "tokens_left_raw": 0,
+ "entry_px": 3.1802997347411456e-05,
+ "peak_px": 3.1802997347411456e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.041976702,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:58:25Z",
+   "stockholm": "2026-12-07 22:58:25",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1572178856408,
+   "proceeds_sol": 0.041976702,
+   "px": 2.7918087409380053e-05,
+   "multiple_vs_entry_px": 0.8778
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:58:25Z",
+  "multiple": 0.8778,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "89KFacgvsgF1rbLF1j6TiL15pD1sV3yEZJj38N66vHCG",
+ "creator": "Ei4hGa5knRxNnMWxPqqFAbQrS8fs4s4w2UhpJchTHTGP",
+ "name": "low cortisol threadguy",
+ "source": "pumpportal",
+ "why": "delay 7.7s, others 0.50 SOL, dev 2.8 %, top10ex 4.4 %, same-slot None",
+ "fill": {
+  "delay_s": 7.75,
+  "curve_px": 3.0415301450279523e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1028760843490257,
+   "vs": 31290071175,
+   "rs": 1290071175
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.0415301450279523e-05,
+ "exit": {
+  "utc": "2026-12-07T21:58:25Z",
+  "stockholm": "2026-12-07 22:58:25",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.008523298,
+  "realised_pnl_pct": -16.88
+ }
+}

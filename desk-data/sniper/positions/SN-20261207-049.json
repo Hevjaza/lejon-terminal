@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-049",
+ "strategy": "Sniper",
+ "mint": "GfNKX955877nFtPQy59gNZ5hKTQgvmCPYCCTFWYCpump",
+ "symbol": "$COUCH",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T20:34:35Z",
+ "entry_stockholm": "2026-12-07 21:34:35",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1611802760754,
+ "tokens_left_raw": 0,
+ "entry_px": 3.10211653791994e-05,
+ "peak_px": 3.10211653791994e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.043045645,
+ "legs": [
+  {
+   "utc": "2026-12-07T21:07:34Z",
+   "stockholm": "2026-12-07 22:07:34",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1611802760754,
+   "proceeds_sol": 0.043045645,
+   "px": 2.7917057981243024e-05,
+   "multiple_vs_entry_px": 0.8999
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T21:07:34Z",
+  "multiple": 0.8999,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "3UzmKUQbDLzkveUVrMhW824MGRUNhiK1QqcFQ7xodeKm",
+ "creator": "6y1ejNidZyFQ1jqvkZ3h8gpweA2hGzzUdeYguMTRke8Q",
+ "name": "Smoking Couch ",
+ "source": "rpc_logs",
+ "why": "delay 9.2s, others 0.41 SOL, dev 1.7 %, top10ex 3.1 %, same-slot 0",
+ "fill": {
+  "delay_s": 9.18,
+  "curve_px": 2.9666998232977232e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1041654478734863,
+   "vs": 30902761580,
+   "rs": 902761580
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.9666998232977232e-05,
+ "exit": {
+  "utc": "2026-12-07T21:07:34Z",
+  "stockholm": "2026-12-07 22:07:34",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.007454355,
+  "realised_pnl_pct": -14.76
+ }
+}

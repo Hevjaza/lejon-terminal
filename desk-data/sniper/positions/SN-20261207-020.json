@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261207-020",
+ "strategy": "Sniper",
+ "mint": "9ECvSJuKpmctzgcjdMFrvet2ZFXhLnDdfrSZJYTbpump",
+ "symbol": "SBABY",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-07T08:43:42Z",
+ "entry_stockholm": "2026-12-07 09:43:42",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1552925478267,
+ "tokens_left_raw": 0,
+ "entry_px": 3.219729516950029e-05,
+ "peak_px": 3.219729516950029e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042254247,
+ "legs": [
+  {
+   "utc": "2026-12-07T10:34:56Z",
+   "stockholm": "2026-12-07 11:34:56",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1552925478267,
+   "proceeds_sol": 0.042254247,
+   "px": 2.8448898934598196e-05,
+   "multiple_vs_entry_px": 0.8836
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-07T10:34:56Z",
+  "multiple": 0.8836,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "J5bsa64cgToEbLTgbP4Pj9VCxY1AS1vZEE6UAHzdP2Gd",
+ "creator": "HazbSPRAQSGBhKML2z4hxGzPdt1LXfCn3FNF5jcEHTWV",
+ "name": "SPACE BABY",
+ "source": "rpc_logs",
+ "why": "delay 7.7s, others 1.20 SOL, dev 1.0 %, top10ex 5.1 %, same-slot 3",
+ "fill": {
+  "delay_s": 7.72,
+  "curve_px": 3.079269263732187e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1022437229501675,
+   "vs": 31483595349,
+   "rs": 1483595349
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.079269263732187e-05,
+ "exit": {
+  "utc": "2026-12-07T10:34:56Z",
+  "stockholm": "2026-12-07 11:34:56",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.008245753,
+  "realised_pnl_pct": -16.33
+ }
+}
