@@ -145,23 +145,39 @@
     "Pump.fun Amm"
    ],
    "context_slot": 478919541
+  },
+  {
+   "utc": "2026-12-08T08:16:19Z",
+   "exit_value_sol": 0.030905243,
+   "remaining_cost_basis_sol": 0.010002,
+   "unrealised_pnl_sol": 0.020903243,
+   "realised_partial_pnl_sol": 0.080252254,
+   "trade_total_pnl_sol": 0.101155497,
+   "pct": 208.991,
+   "multiple": 3.0899,
+   "tokens_held_frac": 0.2,
+   "price_sol_per_token": 3.006416786389112e-06,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 478920903
   }
  ],
  "last_mark": {
-  "utc": "2026-12-08T08:11:27Z",
-  "exit_value_sol": 0.030064292,
+  "utc": "2026-12-08T08:16:19Z",
+  "exit_value_sol": 0.030905243,
   "remaining_cost_basis_sol": 0.010002,
-  "unrealised_pnl_sol": 0.020062292,
+  "unrealised_pnl_sol": 0.020903243,
   "realised_partial_pnl_sol": 0.080252254,
-  "trade_total_pnl_sol": 0.100314546,
-  "pct": 200.583,
-  "multiple": 3.0058,
+  "trade_total_pnl_sol": 0.101155497,
+  "pct": 208.991,
+  "multiple": 3.0899,
   "tokens_held_frac": 0.2,
-  "price_sol_per_token": 2.9246103044620578e-06,
+  "price_sol_per_token": 3.006416786389112e-06,
   "route": [
    "Pump.fun Amm"
   ],
-  "context_slot": 478919541
+  "context_slot": 478920903
  },
  "exit": null,
  "notes": "a3_loop (script, A-3 extrem, Hevar t465u)",

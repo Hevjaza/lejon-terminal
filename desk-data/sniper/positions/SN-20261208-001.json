@@ -11,16 +11,26 @@
  "size_sol": 0.05,
  "cost_sol": 0.0505,
  "tokens_raw": 953030112356,
- "tokens_left_raw": 953030112356,
+ "tokens_left_raw": 476515056178,
  "entry_px": 5.2464239431421796e-05,
- "peak_px": 5.2464239431421796e-05,
- "tp_done": false,
- "proceeds_sol": 0.0,
- "legs": [],
+ "peak_px": 0.00033315286820840477,
+ "tp_done": true,
+ "proceeds_sol": 0.148822674,
+ "legs": [
+  {
+   "utc": "2026-12-08T08:15:48Z",
+   "stockholm": "2026-12-08 09:15:48",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 476515056178,
+   "proceeds_sol": 0.148822674,
+   "px": 0.00032331851727383,
+   "multiple_vs_entry_px": 6.1626
+  }
+ ],
  "last_mark": {
-  "utc": "2026-12-08T08:15:21Z",
-  "multiple": 0.9553,
-  "peak_multiple": 1.0,
+  "utc": "2026-12-08T08:16:43Z",
+  "multiple": 6.2431,
+  "peak_multiple": 6.3501,
   "migrated": false
  },
  "curve": "BQ8YHgsLyNYVSAzrhW79HZJqNjgA99MGp42cvZN5rzwY",
