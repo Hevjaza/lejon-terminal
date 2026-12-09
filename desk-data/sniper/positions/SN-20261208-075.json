@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-075",
+ "strategy": "Sniper",
+ "mint": "D2T912todca2LpfGWnSmkziQaaU2FHcsF5FtUc4Wpump",
+ "symbol": "SATOSHI",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T19:32:35Z",
+ "entry_stockholm": "2026-12-08 20:32:35",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1540128055700,
+ "tokens_left_raw": 0,
+ "entry_px": 3.2464832917594385e-05,
+ "peak_px": 3.2464832917594385e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.041112004,
+ "legs": [
+  {
+   "utc": "2026-12-08T19:52:38Z",
+   "stockholm": "2026-12-08 20:52:38",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1540128055700,
+   "proceeds_sol": 0.041112004,
+   "px": 2.791892012007185e-05,
+   "multiple_vs_entry_px": 0.86
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T19:52:38Z",
+  "multiple": 0.86,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "4Hh9jJpR6w8MrdLqaVrU5obmAxBCbHRd5b25utu4vtv7",
+ "creator": "5LDMG3u39NJkwf16n9EA53y8FcH1FdTh5QJssjnM3F86",
+ "name": "ALL NETFLIXES POSTING ITS REAL",
+ "source": "pumpportal",
+ "why": "delay 3.8s, others 1.61 SOL, dev 0.0 %, top10ex 5.5 %, same-slot None",
+ "fill": {
+  "delay_s": 3.77,
+  "curve_px": 3.104875998123926e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1018212345230612,
+   "vs": 31614230717,
+   "rs": 1614230717
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.104875998123926e-05,
+ "exit": {
+  "utc": "2026-12-08T19:52:38Z",
+  "stockholm": "2026-12-08 20:52:38",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.009387996,
+  "realised_pnl_pct": -18.59
+ }
+}

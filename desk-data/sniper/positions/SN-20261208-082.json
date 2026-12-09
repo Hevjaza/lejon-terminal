@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261208-082",
+ "strategy": "Sniper",
+ "mint": "FLHJRkZyMbuR6TzDkqjK46PtvQhug9mMz7Jn9WrWpump",
+ "symbol": "LASTSOL",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T19:38:21Z",
+ "entry_stockholm": "2026-12-08 20:38:21",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1538795385210,
+ "tokens_left_raw": 0,
+ "entry_px": 3.249294901750468e-05,
+ "peak_px": 7.260510161654444e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.079379844,
+ "legs": [
+  {
+   "utc": "2026-12-08T19:43:56Z",
+   "stockholm": "2026-12-08 20:43:56",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 769397692605,
+   "proceeds_sol": 0.038175477,
+   "px": 5.189166131622468e-05,
+   "multiple_vs_entry_px": 1.597
+  },
+  {
+   "utc": "2026-12-08T19:46:39Z",
+   "stockholm": "2026-12-08 20:46:39",
+   "reason": "TRAILING-STOP 20 % under peak (2.23x)",
+   "tokens_sold_raw": 769397692605,
+   "proceeds_sol": 0.041204367,
+   "px": 5.601024576032753e-05,
+   "multiple_vs_entry_px": 1.7238
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T19:46:39Z",
+  "multiple": 1.7238,
+  "peak_multiple": 2.2345,
+  "migrated": false
+ },
+ "curve": "3QURfntYoC62ySdkg7DvE7evjhe5AufkrTETbvNdwuM1",
+ "creator": "BhCvgBgzEEz6AYnY3rSnzDgdMQQ6Yo4h457Wbrjyq1Yn",
+ "name": "SANTA'S LAST SOL",
+ "source": "rpc_logs",
+ "why": "delay 8.6s, others 1.55 SOL, dev 0.3 %, top10ex 6.4 %, same-slot 0",
+ "fill": {
+  "delay_s": 8.59,
+  "curve_px": 3.107567068047537e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1017771377525622,
+   "vs": 31627928156,
+   "rs": 1627928156
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.107567068047537e-05,
+ "exit": {
+  "utc": "2026-12-08T19:46:39Z",
+  "stockholm": "2026-12-08 20:46:39",
+  "reason": "TRAILING-STOP 20 % under peak (2.23x)",
+  "realised_pnl_sol": 0.028879844,
+  "realised_pnl_pct": 57.19
+ }
+}

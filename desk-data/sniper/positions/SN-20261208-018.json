@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261208-018",
+ "strategy": "Sniper",
+ "mint": "7CuRzeTTyT2B9YmLM7nycG2FqbdKNSanQNPrFfGpump",
+ "symbol": "Weave",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:43:36Z",
+ "entry_stockholm": "2026-12-08 17:43:36",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1007148180768,
+ "tokens_left_raw": 0,
+ "entry_px": 4.964512765328389e-05,
+ "peak_px": 8.32729931838232e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.053492121,
+ "legs": [
+  {
+   "utc": "2026-12-08T16:44:35Z",
+   "stockholm": "2026-12-08 17:44:35",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 503574090384,
+   "proceeds_sol": 0.040114615,
+   "px": 8.32729931838232e-05,
+   "multiple_vs_entry_px": 1.6774
+  },
+  {
+   "utc": "2026-12-08T16:44:39Z",
+   "stockholm": "2026-12-08 17:44:39",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 503574090384,
+   "proceeds_sol": 0.013377506,
+   "px": 2.847638642046063e-05,
+   "multiple_vs_entry_px": 0.5736
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T16:44:39Z",
+  "multiple": 0.5736,
+  "peak_multiple": 1.6774,
+  "migrated": false
+ },
+ "curve": "7u5CmzaVCGUP9NCH7o8rFYVLDaCXhq1xweRCiwMoAWAH",
+ "creator": "4rNL5m5SootS4H4BqHofzCANeMRWqKP6G8x6nV8vaEFW",
+ "name": "Weave",
+ "source": "rpc_logs",
+ "why": "delay 7.6s, others 8.61 SOL, dev 1.7 %, top10ex 20.6 %, same-slot None",
+ "fill": {
+  "delay_s": 7.57,
+  "curve_px": 4.749385233272713e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 823269051583267,
+   "vs": 39100218766,
+   "rs": 9100218766
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.749385233272713e-05,
+ "exit": {
+  "utc": "2026-12-08T16:44:39Z",
+  "stockholm": "2026-12-08 17:44:39",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": 0.002992121,
+  "realised_pnl_pct": 5.92
+ }
+}

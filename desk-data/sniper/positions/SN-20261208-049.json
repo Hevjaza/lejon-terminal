@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-049",
+ "strategy": "Sniper",
+ "mint": "EWZSJjdxpKDhVBbZ3R7LqdxknakDDZruidtCaPhwpump",
+ "symbol": "GTA 6",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T17:49:31Z",
+ "entry_stockholm": "2026-12-08 18:49:31",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 951654657614,
+ "tokens_left_raw": 0,
+ "entry_px": 5.254006755492649e-05,
+ "peak_px": 5.254006755492649e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.026004772,
+ "legs": [
+  {
+   "utc": "2026-12-08T17:50:44Z",
+   "stockholm": "2026-12-08 18:50:44",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 951654657614,
+   "proceeds_sol": 0.026004772,
+   "px": 2.8779385594020293e-05,
+   "multiple_vs_entry_px": 0.5478
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T17:50:44Z",
+  "multiple": 0.5478,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "PydSYAetVQckv7Qnm35JndhchA1aksWYz4D8Fvu5CvX",
+ "creator": "GhQLkX8A75DG2vsAYA4EzQLtpZBM8ZHvFDUacVWLerCg",
+ "name": "GTA 6",
+ "source": "pumpportal",
+ "why": "delay 6.0s, others 10.22 SOL, dev 0.0 %, top10ex 27.3 %, same-slot None",
+ "fill": {
+  "delay_s": 6.02,
+  "curve_px": 5.026511794657612e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 800252676612688,
+   "vs": 40224795177,
+   "rs": 10224795177
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.026511794657612e-05,
+ "exit": {
+  "utc": "2026-12-08T17:50:44Z",
+  "stockholm": "2026-12-08 18:50:44",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.024495228,
+  "realised_pnl_pct": -48.51
+ }
+}

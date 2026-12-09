@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-085",
+ "strategy": "Sniper",
+ "mint": "CAdSStgvEojhzwFwsS8QGfrqq82QUVGDhwUpiYUUpump",
+ "symbol": "SATOSHI",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T19:38:51Z",
+ "entry_stockholm": "2026-12-08 20:38:51",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1671475596125,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9913688309847622e-05,
+ "peak_px": 3.2907472502698075e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.045550084,
+ "legs": [
+  {
+   "utc": "2026-12-08T21:20:00Z",
+   "stockholm": "2026-12-08 22:20:00",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1671475596125,
+   "proceeds_sol": 0.045550084,
+   "px": 2.8468671932251632e-05,
+   "multiple_vs_entry_px": 0.9517
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T21:20:00Z",
+  "multiple": 0.9517,
+  "peak_multiple": 1.1001,
+  "migrated": false
+ },
+ "curve": "4y9okqtGqFUEE3Jn1UKjd44uRSgNpcevDAieRaCsVMjt",
+ "creator": "CKkosNJpjvc2qTmzgVup5w4zw7wmiQ3XjiD9QnUUAt9M",
+ "name": "21 Million Secrets",
+ "source": "rpc_logs",
+ "why": "delay 7.9s, others 0.35 SOL, dev 0.0 %, top10ex 1.2 %, same-slot None",
+ "fill": {
+  "delay_s": 7.91,
+  "curve_px": 2.8607028122640957e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1060777054642142,
+   "vs": 30345679034,
+   "rs": 345679034
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8607028122640957e-05,
+ "exit": {
+  "utc": "2026-12-08T21:20:00Z",
+  "stockholm": "2026-12-08 22:20:00",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.004949916,
+  "realised_pnl_pct": -9.8
+ }
+}

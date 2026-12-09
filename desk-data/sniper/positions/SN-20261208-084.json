@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261208-084",
+ "strategy": "Sniper",
+ "mint": "6ZhCY7YzcvAnBWAh5fXyi2GJoQVDGe2RGfY3SCdzpump",
+ "symbol": "SJONES",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T19:38:26Z",
+ "entry_stockholm": "2026-12-08 20:38:26",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 778426322675,
+ "tokens_left_raw": 0,
+ "entry_px": 6.423215472490574e-05,
+ "peak_px": 9.75252570269356e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.063930869,
+ "legs": [
+  {
+   "utc": "2026-12-08T19:38:57Z",
+   "stockholm": "2026-12-08 20:38:57",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 389213161337,
+   "proceeds_sol": 0.03625885,
+   "px": 9.75252570269356e-05,
+   "multiple_vs_entry_px": 1.5183
+  },
+  {
+   "utc": "2026-12-08T19:40:42Z",
+   "stockholm": "2026-12-08 20:40:42",
+   "reason": "TRAILING-STOP 20 % under peak (1.52x)",
+   "tokens_sold_raw": 389213161338,
+   "proceeds_sol": 0.027672019,
+   "px": 7.479408943301182e-05,
+   "multiple_vs_entry_px": 1.1644
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T19:40:42Z",
+  "multiple": 1.1644,
+  "peak_multiple": 1.5183,
+  "migrated": false
+ },
+ "curve": "GJackfV3ZRW1HQrDCCT6LsMMWPJWMbrcWG164iVdP42M",
+ "creator": "7mPJhdUiet2pfqLGHwURoTNr6KT5fc9gUCAJXQNPEv8o",
+ "name": "Justice for Sam Jones",
+ "source": "rpc_logs",
+ "why": "delay 4.8s, others 13.49 SOL, dev 3.4 %, top10ex 29.9 %, same-slot None",
+ "fill": {
+  "delay_s": 4.84,
+  "curve_px": 6.14581513346348e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 723720279606492,
+   "vs": 44478510468,
+   "rs": 14478510468
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 6.14581513346348e-05,
+ "exit": {
+  "utc": "2026-12-08T19:40:42Z",
+  "stockholm": "2026-12-08 20:40:42",
+  "reason": "TRAILING-STOP 20 % under peak (1.52x)",
+  "realised_pnl_sol": 0.013430869,
+  "realised_pnl_pct": 26.6
+ }
+}

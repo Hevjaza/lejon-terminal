@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-069",
+ "strategy": "Sniper",
+ "mint": "D381fM8mypMhNBHdamG7mZtWEmMtPAJgQwQib4dgWDjh",
+ "symbol": "GETCLUDY",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T19:20:51Z",
+ "entry_stockholm": "2026-12-08 20:20:51",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1655287054378,
+ "tokens_left_raw": 0,
+ "entry_px": 3.0206241188050782e-05,
+ "peak_px": 3.0206241188050782e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044218639,
+ "legs": [
+  {
+   "utc": "2026-12-08T19:40:53Z",
+   "stockholm": "2026-12-08 20:40:53",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1655287054378,
+   "proceeds_sol": 0.044218639,
+   "px": 2.791592835711061e-05,
+   "multiple_vs_entry_px": 0.9242
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T19:40:53Z",
+  "multiple": 0.9242,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "5sap7JRnzv36RXFG3GgQo9D4kwpymNsrgo12X8UJmc9a",
+ "creator": "6jo8MnBHpKWHGmhxh84RCaE29i1iC83bx6xprc1MDctL",
+ "name": "Cludy",
+ "source": "pumpportal",
+ "why": "delay 8.7s, others 0.49 SOL, dev 0.0 %, top10ex 0.0 %, same-slot None",
+ "fill": {
+  "delay_s": 8.67,
+  "curve_px": 2.8887029972117544e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1055623481868277,
+   "vs": 30493827160,
+   "rs": 493827160
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8887029972117544e-05,
+ "exit": {
+  "utc": "2026-12-08T19:40:53Z",
+  "stockholm": "2026-12-08 20:40:53",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.006281361,
+  "realised_pnl_pct": -12.44
+ }
+}

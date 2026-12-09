@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-076",
+ "strategy": "Sniper",
+ "mint": "CAXVjAyJctEQkW6WqzxFBqoX4G3rYrScDhLFTDMDpump",
+ "symbol": "BANANAS?",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T19:32:46Z",
+ "entry_stockholm": "2026-12-08 20:32:46",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1526294364747,
+ "tokens_left_raw": 0,
+ "entry_px": 3.275908052526162e-05,
+ "peak_px": 3.275908052526162e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.040738769,
+ "legs": [
+  {
+   "utc": "2026-12-08T19:52:48Z",
+   "stockholm": "2026-12-08 20:52:48",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1526294364747,
+   "proceeds_sol": 0.040738769,
+   "px": 2.791927956191601e-05,
+   "multiple_vs_entry_px": 0.8523
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T19:52:48Z",
+  "multiple": 0.8523,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "AqNzvB3tJJAEe8RFJ55qY1DDbZwTsXzyBeWGEvGJgQak",
+ "creator": "EfEsALs14wbedKE5mp7BK3YVaa7npy7uJhwJdNqVdAQ7",
+ "name": "Nano Banana x SpaceX cult",
+ "source": "pumpportal",
+ "why": "delay 8.6s, others 1.19 SOL, dev 2.0 %, top10ex 5.9 %, same-slot 0",
+ "fill": {
+  "delay_s": 8.64,
+  "curve_px": 3.133039297816278e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1013625592380369,
+   "vs": 31757288142,
+   "rs": 1757288142
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.133039297816278e-05,
+ "exit": {
+  "utc": "2026-12-08T19:52:48Z",
+  "stockholm": "2026-12-08 20:52:48",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.009761231,
+  "realised_pnl_pct": -19.33
+ }
+}

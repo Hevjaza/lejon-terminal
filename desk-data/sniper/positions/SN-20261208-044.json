@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-044",
+ "strategy": "Sniper",
+ "mint": "4m7XJXiC62UH7PQygjKajYt538M4KKoEqhAKiazkpump",
+ "symbol": "Cook",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T17:01:57Z",
+ "entry_stockholm": "2026-12-08 18:01:57",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1601990103283,
+ "tokens_left_raw": 0,
+ "entry_px": 3.121117908127753e-05,
+ "peak_px": 3.121117908127753e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042780934,
+ "legs": [
+  {
+   "utc": "2026-12-08T17:27:53Z",
+   "stockholm": "2026-12-08 18:27:53",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1601990103283,
+   "proceeds_sol": 0.042780934,
+   "px": 2.7917312904024465e-05,
+   "multiple_vs_entry_px": 0.8945
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T17:27:53Z",
+  "multiple": 0.8945,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "HZh1pmDuYjdKac74yccft9w5Gy8u5UVZQcNagwvLdPtU",
+ "creator": "CKqNjDB8nm6LNqYskeLqCrNgfSKXpBEcUaawScosx4vY",
+ "name": "TheDungeonCook",
+ "source": "pumpportal",
+ "why": "delay 9.7s, others 0.50 SOL, dev 1.7 %, top10ex 3.5 %, same-slot 0",
+ "fill": {
+  "delay_s": 9.73,
+  "curve_px": 2.9848862542648104e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1038476313853198,
+   "vs": 30997336746,
+   "rs": 997336746
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.9848862542648104e-05,
+ "exit": {
+  "utc": "2026-12-08T17:27:53Z",
+  "stockholm": "2026-12-08 18:27:53",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.007719066,
+  "realised_pnl_pct": -15.29
+ }
+}

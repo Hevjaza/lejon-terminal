@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-030",
+ "strategy": "Sniper",
+ "mint": "3HDyrZ4QHG5vrEBtx6o965yfv8Pze984umGws3rYmBb9",
+ "symbol": "WICK",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:48:48Z",
+ "entry_stockholm": "2026-12-08 17:48:48",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1569148587167,
+ "tokens_left_raw": 0,
+ "entry_px": 3.1864413866803965e-05,
+ "peak_px": 3.1864413866803965e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.041894951,
+ "legs": [
+  {
+   "utc": "2026-12-08T17:08:49Z",
+   "stockholm": "2026-12-08 18:08:49",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1569148587167,
+   "proceeds_sol": 0.041894951,
+   "px": 2.7918166128669692e-05,
+   "multiple_vs_entry_px": 0.8762
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T17:08:49Z",
+  "multiple": 0.8762,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "6Z22CaAabzGtoZVnS53iyK1niJzZViJpmo6V2nj5KgCA",
+ "creator": "EM4wVbP9V6VgrhxBP9UGrBKGRZfNvSfZeaCM9ip8XaBV",
+ "name": "John Wick",
+ "source": "rpc_logs",
+ "why": "delay 9.2s, others 1.32 SOL, dev 0.0 %, top10ex 4.5 %, same-slot 4",
+ "fill": {
+  "delay_s": 9.23,
+  "curve_px": 3.0474084442080498e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1027768150164702,
+   "vs": 31320293395,
+   "rs": 1320293395
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.0474084442080498e-05,
+ "exit": {
+  "utc": "2026-12-08T17:08:49Z",
+  "stockholm": "2026-12-08 18:08:49",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.008605049,
+  "realised_pnl_pct": -17.04
+ }
+}

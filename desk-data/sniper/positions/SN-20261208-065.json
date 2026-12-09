@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-065",
+ "strategy": "Sniper",
+ "mint": "AXiCNMCeEirGmRiz2iBDRTBPcbXfEXX2HCyNnnN2pump",
+ "symbol": "Dogemas",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T18:10:35Z",
+ "entry_stockholm": "2026-12-08 19:10:35",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1547096627471,
+ "tokens_left_raw": 0,
+ "entry_px": 3.2318601897370654e-05,
+ "peak_px": 3.2318601897370654e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.041300013,
+ "legs": [
+  {
+   "utc": "2026-12-08T19:17:26Z",
+   "stockholm": "2026-12-08 20:17:26",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1547096627471,
+   "proceeds_sol": 0.041300013,
+   "px": 2.7918739063328633e-05,
+   "multiple_vs_entry_px": 0.8639
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T19:17:26Z",
+  "multiple": 0.8639,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "JCH7Urf15834x8A2u64k5eeEwxSNhjUtNoC9PMSPHKco",
+ "creator": "s3Evx7iN1syov29SfhjsB6rGcUA9R1cc7c97RGeZzRK",
+ "name": "Dogemas",
+ "source": "pumpportal",
+ "why": "delay 7.3s, others 0.56 SOL, dev 3.4 %, top10ex 5.2 %, same-slot 0",
+ "fill": {
+  "delay_s": 7.26,
+  "curve_px": 3.090879836196829e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1020515082489002,
+   "vs": 31542894910,
+   "rs": 1542894910
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.090879836196829e-05,
+ "exit": {
+  "utc": "2026-12-08T19:17:26Z",
+  "stockholm": "2026-12-08 20:17:26",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.009199987,
+  "realised_pnl_pct": -18.22
+ }
+}

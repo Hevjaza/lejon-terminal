@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-009",
+ "strategy": "Sniper",
+ "mint": "866whZdx138RhBirbo82JjCwfgC3H96LNpvfjKA2hMX1",
+ "symbol": "AGENT",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:39:04Z",
+ "entry_stockholm": "2026-12-08 17:39:04",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1376239204121,
+ "tokens_left_raw": 0,
+ "entry_px": 3.6330893532374596e-05,
+ "peak_px": 3.6330893532374596e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.037384822,
+ "legs": [
+  {
+   "utc": "2026-12-08T16:59:06Z",
+   "stockholm": "2026-12-08 17:59:06",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1376239204121,
+   "proceeds_sol": 0.037384822,
+   "px": 2.8445144302745263e-05,
+   "multiple_vs_entry_px": 0.7829
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T16:59:06Z",
+  "multiple": 0.7829,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "EpS3qoxZC24nHE8EZA1FVMoATJmYJfeKwH4WEfrrxri3",
+ "creator": "G73eRcQHULNixKsqbfZs85sSaSRYJJqqzFfWHjLFFYaH",
+ "name": "AI Agent Army",
+ "source": "pumpportal",
+ "why": "delay 9.8s, others 0.19 SOL, dev 10.5 %, top10ex 11.1 %, same-slot 1",
+ "fill": {
+  "delay_s": 9.77,
+  "curve_px": 3.474915447976205e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 962472584030166,
+   "vs": 33445108505,
+   "rs": 3445108505
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.474915447976205e-05,
+ "exit": {
+  "utc": "2026-12-08T16:59:06Z",
+  "stockholm": "2026-12-08 17:59:06",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.013115178,
+  "realised_pnl_pct": -25.97
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-050",
+ "strategy": "Sniper",
+ "mint": "1CRRY1WrbAiaJm15jkDYqeEfrXG5BnzUKxV1butpump",
+ "symbol": "HEDJ",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T17:50:23Z",
+ "entry_stockholm": "2026-12-08 18:50:23",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 905296992769,
+ "tokens_left_raw": 0,
+ "entry_px": 5.523049385933202e-05,
+ "peak_px": 6.868718161430308e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.024865818,
+ "legs": [
+  {
+   "utc": "2026-12-08T17:50:51Z",
+   "stockholm": "2026-12-08 18:50:51",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 905296992769,
+   "proceeds_sol": 0.024865818,
+   "px": 2.895306984272211e-05,
+   "multiple_vs_entry_px": 0.5242
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T17:50:51Z",
+  "multiple": 0.5242,
+  "peak_multiple": 1.2436,
+  "migrated": false
+ },
+ "curve": "2KcSPkoMKpqxLLGrS7mg9uhnS6APF2zPVRuBAkgxvP4d",
+ "creator": "9Gh2V4NitZc1NNpBGQVS4rYzpsNFQ33CLyzwoNEeg6Ey",
+ "name": "The Hedj",
+ "source": "pumpportal",
+ "why": "delay 9.4s, others 10.75 SOL, dev 1.7 %, top10ex 27.5 %, same-slot None",
+ "fill": {
+  "delay_s": 9.41,
+  "curve_px": 5.2840649086305425e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 780506306719247,
+   "vs": 41242459863,
+   "rs": 11242459863
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.2840649086305425e-05,
+ "exit": {
+  "utc": "2026-12-08T17:50:51Z",
+  "stockholm": "2026-12-08 18:50:51",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.025634182,
+  "realised_pnl_pct": -50.76
+ }
+}

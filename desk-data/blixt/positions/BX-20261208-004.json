@@ -1,0 +1,74 @@
+{
+ "ticket": "BX-20261208-004",
+ "strategy": "Blixt",
+ "mint": "Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump",
+ "symbol": "SHIPORDIE",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Blixt SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T17:09:30Z",
+ "entry_stockholm": "2026-12-08 18:09:30",
+ "size_sol": 0.05,
+ "cost_sol": 0.0501,
+ "tokens_raw": 72392067031,
+ "tokens_left_raw": 0,
+ "entry_px": 4.113535170822685e-05,
+ "peak_px": 4.113535170822685e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.034870653,
+ "legs": [
+  {
+   "utc": "2026-12-08T17:10:29Z",
+   "stockholm": "2026-12-08 18:10:29",
+   "reason": "STOP-LOSS -15 %",
+   "tokens_sold_raw": 72392067031,
+   "proceeds_sol": 0.034870653,
+   "px": 2.705224247524273e-05,
+   "multiple_vs_entry_px": 0.6576
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T17:10:28Z",
+  "multiple": 0.6576,
+  "peak_multiple": 1.0
+ },
+ "why": "SHIPORDIE 5m +26 % (DS/GT +26, own None), vol5 54,403 vs prior avg 0 (GT m30), liq 11,000, buys5 904/728 sells (prior avg 0), buyers5 78, dex pumpswap",
+ "trigger": {
+  "m5": 26.16,
+  "v5": 54403.24,
+  "prior_vol": 0.0,
+  "liq": 11000.32,
+  "b5": 904,
+  "s5": 728,
+  "px": 3.134e-05
+ },
+ "gate": {
+  "verdict": "PASS",
+  "tags": [
+   "age 1.8 min < 5 min (or unknown)",
+   "measured slippage 5.41 % > 3.0 %",
+   "soft-flag Misstänkt bundling (informational)",
+   "vol1h 36001.72 buys/sells1h 594/498 (informational)",
+   "Rule 12: no socials on DexScreener (informational)"
+  ],
+  "sec": 44.8
+ },
+ "fill": {
+  "jup_out_raw": "73494484296",
+  "extra_slippage": 0.015,
+  "price_impact_pct": "0",
+  "route": [
+   "Pump.fun Amm"
+  ]
+ },
+ "fees_sol": 0.0001,
+ "pool": "FTNHUCVmRkSGZR7Embw1eyR3EANSSBh4Z3qTiS2XT7z2",
+ "dex": "pumpswap",
+ "exit": {
+  "utc": "2026-12-08T17:10:29Z",
+  "stockholm": "2026-12-08 18:10:29",
+  "reason": "STOP-LOSS -15 %",
+  "realised_pnl_sol": -0.015229347,
+  "realised_pnl_pct": -30.4
+ }
+}

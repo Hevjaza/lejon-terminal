@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-053",
+ "strategy": "Sniper",
+ "mint": "HEqXnttbMEMsGWNAJAV8KUg1YTbDoDaao5Ti45kYpump",
+ "symbol": "N874TW",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T17:53:43Z",
+ "entry_stockholm": "2026-12-08 18:53:43",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1663049393525,
+ "tokens_left_raw": 0,
+ "entry_px": 3.0065252538302537e-05,
+ "peak_px": 3.0065252538302537e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.045399663,
+ "legs": [
+  {
+   "utc": "2026-12-08T18:13:44Z",
+   "stockholm": "2026-12-08 19:13:44",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1663049393525,
+   "proceeds_sol": 0.045399663,
+   "px": 2.851945131532634e-05,
+   "multiple_vs_entry_px": 0.9486
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T18:13:44Z",
+  "multiple": 0.9486,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "9qRwZEcSTjHpe7LZqcQuiBieU3pk2TnXxCjwRrVa8k4A",
+ "creator": "AUpqqYcsR4WwBScAtmhRWDmK724Ep712uqMdXFUHcRur",
+ "name": "The Missing Plane",
+ "source": "pumpportal",
+ "why": "delay 7.1s, others 0.35 SOL, dev 0.2 %, top10ex 1.5 %, same-slot 0",
+ "fill": {
+  "delay_s": 7.08,
+  "curve_px": 2.8752089843307322e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1058097723358412,
+   "vs": 30422520805,
+   "rs": 422520805
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8752089843307322e-05,
+ "exit": {
+  "utc": "2026-12-08T18:13:44Z",
+  "stockholm": "2026-12-08 19:13:44",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005100337,
+  "realised_pnl_pct": -10.1
+ }
+}

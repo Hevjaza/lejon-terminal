@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-066",
+ "strategy": "Sniper",
+ "mint": "31vCWxsgDWyaUykat8xUizAqVmJS74J2QGQ6LXSCpump",
+ "symbol": "CYRIAK",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T18:13:43Z",
+ "entry_stockholm": "2026-12-08 19:13:43",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 792649173087,
+ "tokens_left_raw": 0,
+ "entry_px": 6.30796091103877e-05,
+ "peak_px": 6.30796091103877e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.032241955,
+ "legs": [
+  {
+   "utc": "2026-12-08T18:13:54Z",
+   "stockholm": "2026-12-08 19:13:54",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 792649173087,
+   "proceeds_sol": 0.032241955,
+   "px": 4.268353909463453e-05,
+   "multiple_vs_entry_px": 0.6767
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T18:13:54Z",
+  "multiple": 0.6767,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "E2i6ZDdNaCq63DAetC1w7fAjJHS9vJx8mjrLN1LDkiPG",
+ "creator": "DYmsQudNqJyyDvq86XmzAvrU9T7xwfQEwh6gPQw9TPNF",
+ "name": "Cyriak Skeletons",
+ "source": "pumpportal",
+ "why": "delay 7.6s, others 13.09 SOL, dev 3.4 %, top10ex 29.3 %, same-slot None",
+ "fill": {
+  "delay_s": 7.61,
+  "curve_px": 6.0354771901294583e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 730305686202992,
+   "vs": 44077433109,
+   "rs": 14077433109
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 6.0354771901294583e-05,
+ "exit": {
+  "utc": "2026-12-08T18:13:54Z",
+  "stockholm": "2026-12-08 19:13:54",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.018258045,
+  "realised_pnl_pct": -36.15
+ }
+}

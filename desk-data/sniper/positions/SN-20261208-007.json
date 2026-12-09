@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-007",
+ "strategy": "Sniper",
+ "mint": "5VtCxALv733FrzjEMRForMvgi3Yjh5qCkLT4mfT6pump",
+ "symbol": "BROCOLLI",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T13:27:43Z",
+ "entry_stockholm": "2026-12-08 14:27:43",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1492113260476,
+ "tokens_left_raw": 0,
+ "entry_px": 3.350952057355852e-05,
+ "peak_px": 3.350952057355852e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.039816516,
+ "legs": [
+  {
+   "utc": "2026-12-08T16:38:23Z",
+   "stockholm": "2026-12-08 17:38:23",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1492113260476,
+   "proceeds_sol": 0.039816516,
+   "px": 2.7920167714368574e-05,
+   "multiple_vs_entry_px": 0.8332
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T16:38:23Z",
+  "multiple": 0.8332,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "6WF9Fp1kpMY5GBXfd4A2j6Pnkw2XVbSYLNtCBFX8serM",
+ "creator": "HM25Q5xs6pvKShU15xLv1yuAqMsVDGYjWvZ5j8hLhare",
+ "name": "Brocolli in Hot Tub",
+ "source": "pumpportal",
+ "why": "delay 5.3s, others 2.12 SOL, dev 0.0 %, top10ex 7.1 %, same-slot 2",
+ "fill": {
+  "delay_s": 5.3,
+  "curve_px": 3.204866553235576e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1002202572103134,
+   "vs": 32119255029,
+   "rs": 2119255029
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.204866553235576e-05,
+ "exit": {
+  "utc": "2026-12-08T16:38:23Z",
+  "stockholm": "2026-12-08 17:38:23",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.010683484,
+  "realised_pnl_pct": -21.16
+ }
+}

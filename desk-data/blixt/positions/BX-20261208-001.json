@@ -1,0 +1,82 @@
+{
+ "ticket": "BX-20261208-001",
+ "strategy": "Blixt",
+ "mint": "9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT",
+ "symbol": "FIREGOAT",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Blixt SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T08:19:14Z",
+ "entry_stockholm": "2026-12-08 09:19:14",
+ "size_sol": 0.05,
+ "cost_sol": 0.0501,
+ "tokens_raw": 135713892686,
+ "tokens_left_raw": 0,
+ "entry_px": 2.074201258269447e-05,
+ "peak_px": 2.70483089611317e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.055673837,
+ "legs": [
+  {
+   "utc": "2026-12-08T08:23:09Z",
+   "stockholm": "2026-12-08 09:23:09",
+   "reason": "TAKE-PROFIT +30 % (sells 50 %)",
+   "tokens_sold_raw": 67856946343,
+   "proceeds_sol": 0.02997711,
+   "px": 2.70483089611317e-05,
+   "multiple_vs_entry_px": 1.304
+  },
+  {
+   "utc": "2026-12-08T08:26:47Z",
+   "stockholm": "2026-12-08 09:26:47",
+   "reason": "TRAILING-STOP 18 % under peak (1.30x)",
+   "tokens_sold_raw": 67856946343,
+   "proceeds_sol": 0.025696727,
+   "px": 2.2125754974662044e-05,
+   "multiple_vs_entry_px": 1.0667
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T08:26:46Z",
+  "multiple": 1.0667,
+  "peak_multiple": 1.304
+ },
+ "why": "FIREGOAT 5m +27 % (DS/GT -13, own 27), vol5 5,872 vs prior avg 0 (GT m30), liq 8,482, buys5 204/106 sells (prior avg 0), buyers5 134, dex pumpswap",
+ "trigger": {
+  "m5": -12.61,
+  "v5": 5871.88,
+  "prior_vol": 0.0,
+  "liq": 8481.71,
+  "b5": 204,
+  "s5": 106,
+  "px": 2.155e-05
+ },
+ "gate": {
+  "verdict": "PASS",
+  "tags": [
+   "age 2.5 min < 5 min (or unknown)",
+   "factory_check AVOID (history unverified): ETNGKHDP.. PASS (1 mints, max 1/7d); G5Ga66o2.. AVOID (0 mints, max 0/7d)",
+   "rule1-hit (informational)",
+   "vol1h 6646.44 buys/sells1h 244/126 (informational)"
+  ],
+  "sec": 169.7
+ },
+ "fill": {
+  "jup_out_raw": "137780601712",
+  "extra_slippage": 0.015,
+  "price_impact_pct": "0.0487083305787546716485365026",
+  "route": [
+   "Pump.fun Amm"
+  ]
+ },
+ "fees_sol": 0.0001,
+ "pool": "AuBab6oGZeSY1dzDgizMeZXb7nHs3g2RzAMEcXWDbxyv",
+ "dex": "pumpswap",
+ "exit": {
+  "utc": "2026-12-08T08:26:47Z",
+  "stockholm": "2026-12-08 09:26:47",
+  "reason": "TRAILING-STOP 18 % under peak (1.30x)",
+  "realised_pnl_sol": 0.005573837,
+  "realised_pnl_pct": 11.13
+ }
+}

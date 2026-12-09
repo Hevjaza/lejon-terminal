@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-042",
+ "strategy": "Sniper",
+ "mint": "2duiMLZw1Bg8cf4S4oQWS9CqRmhwnGSLh1Dri2Fmpump",
+ "symbol": "BILLY",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:54:45Z",
+ "entry_stockholm": "2026-12-08 17:54:45",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1498004120739,
+ "tokens_left_raw": 0,
+ "entry_px": 3.3377745299748474e-05,
+ "peak_px": 3.3377745299748474e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.039975463,
+ "legs": [
+  {
+   "utc": "2026-12-08T17:14:46Z",
+   "stockholm": "2026-12-08 18:14:46",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1498004120739,
+   "proceeds_sol": 0.039975463,
+   "px": 2.7920014635623954e-05,
+   "multiple_vs_entry_px": 0.8365
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T17:14:46Z",
+  "multiple": 0.8365,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "FWZFQkxKrJRwLsjTJBYqUs5SQdEREXUbfNa4uEdPPMjM",
+ "creator": "2p2edabGnPTwCAb22RQXoV22x3hWnDnMrJSJZPrQqJ8T",
+ "name": "year of the goat",
+ "source": "rpc_logs",
+ "why": "delay 4.2s, others 1.96 SOL, dev 0.4 %, top10ex 6.9 %, same-slot 3",
+ "fill": {
+  "delay_s": 4.2,
+  "curve_px": 3.192253833142485e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1004180491105990,
+   "vs": 32055990219,
+   "rs": 2055990219
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.192253833142485e-05,
+ "exit": {
+  "utc": "2026-12-08T17:14:46Z",
+  "stockholm": "2026-12-08 18:14:46",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.010524537,
+  "realised_pnl_pct": -20.84
+ }
+}

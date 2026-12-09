@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-083",
+ "strategy": "Sniper",
+ "mint": "8ih8vM82sHRFTbFqR8dqhydi8VL1ce4UWAmjyhSWyKXD",
+ "symbol": "FIGHT",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T19:38:24Z",
+ "entry_stockholm": "2026-12-08 20:38:24",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1318838324046,
+ "tokens_left_raw": 0,
+ "entry_px": 3.791215275471176e-05,
+ "peak_px": 3.791215275471176e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.035140419,
+ "legs": [
+  {
+   "utc": "2026-12-08T21:20:00Z",
+   "stockholm": "2026-12-08 22:20:00",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1318838324046,
+   "proceeds_sol": 0.035140419,
+   "px": 2.79246709755197e-05,
+   "multiple_vs_entry_px": 0.7366
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T21:20:00Z",
+  "multiple": 0.7366,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "4voLSgMqXPC9fRYMDD5qTiRMUj1q21pH4mNWyBTRm5tt",
+ "creator": "7VzKD7nTQg9ypcJtT1cA34aa9wLGRHzjGvZNQx53r8WA",
+ "name": "Fight Videos",
+ "source": "rpc_logs",
+ "why": "delay 9.0s, others 1.20 SOL, dev 9.6 %, top10ex 10.3 %, same-slot None",
+ "fill": {
+  "delay_s": 8.96,
+  "curve_px": 3.6262697843263955e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 942172520027947,
+   "vs": 34165717410,
+   "rs": 4165717410
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.6262697843263955e-05,
+ "exit": {
+  "utc": "2026-12-08T21:20:00Z",
+  "stockholm": "2026-12-08 22:20:00",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.015359581,
+  "realised_pnl_pct": -30.42
+ }
+}

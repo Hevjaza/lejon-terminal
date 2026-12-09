@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-057",
+ "strategy": "Sniper",
+ "mint": "5b5CQrBdXWjov3udvBbkHb8DEvthtXu36dqNib87pump",
+ "symbol": "CUBE",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T17:56:14Z",
+ "entry_stockholm": "2026-12-08 18:56:14",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1525075569019,
+ "tokens_left_raw": 0,
+ "entry_px": 3.2785260622962006e-05,
+ "peak_px": 3.2785260622962006e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.040705885,
+ "legs": [
+  {
+   "utc": "2026-12-08T18:16:17Z",
+   "stockholm": "2026-12-08 19:16:17",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1525075569019,
+   "proceeds_sol": 0.040705885,
+   "px": 2.7919311228835453e-05,
+   "multiple_vs_entry_px": 0.8516
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T18:16:17Z",
+  "multiple": 0.8516,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "4VGAgQdTmevsvb3K3fYzxTSGby7EKdBdiL4BctqyB9ys",
+ "creator": "EeTfh9c3TUZUnFuxGqZbFJ8JUq8kN1AwNJMDhuMeuL8H",
+ "name": "Cube Bot",
+ "source": "pumpportal",
+ "why": "delay 9.8s, others 0.78 SOL, dev 3.4 %, top10ex 6.0 %, same-slot 1",
+ "fill": {
+  "delay_s": 9.82,
+  "curve_px": 3.135545076370246e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1013220490734498,
+   "vs": 31769985210,
+   "rs": 1769985210
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.135545076370246e-05,
+ "exit": {
+  "utc": "2026-12-08T18:16:17Z",
+  "stockholm": "2026-12-08 19:16:17",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.009794115,
+  "realised_pnl_pct": -19.39
+ }
+}

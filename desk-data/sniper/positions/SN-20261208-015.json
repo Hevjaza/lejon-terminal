@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-015",
+ "strategy": "Sniper",
+ "mint": "KE7WjysMJcN3duqTdxyRgj7QxAmVzm91oiEDpzVpump",
+ "symbol": "TTP",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:42:47Z",
+ "entry_stockholm": "2026-12-08 17:42:47",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1324326704304,
+ "tokens_left_raw": 0,
+ "entry_px": 3.7755034190205734e-05,
+ "peak_px": 3.7755034190205734e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.035288555,
+ "legs": [
+  {
+   "utc": "2026-12-08T16:44:25Z",
+   "stockholm": "2026-12-08 17:44:25",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1324326704304,
+   "proceeds_sol": 0.035288555,
+   "px": 2.7924528245608438e-05,
+   "multiple_vs_entry_px": 0.7396
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T16:44:25Z",
+  "multiple": 0.7396,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "BsHkMuGUtsEJxtzcgcztRnpQskZdctioF2i8pUe1FGEQ",
+ "creator": "98S4mmy9kGepQ1QCjixFnE8S8gQE4kzkfgrtFicvSckD",
+ "name": "TrendTrader Pro",
+ "source": "rpc_logs",
+ "why": "delay 9.0s, others 0.14 SOL, dev 12.5 %, top10ex 12.9 %, same-slot 1",
+ "fill": {
+  "delay_s": 8.97,
+  "curve_px": 3.611230668090351e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 944132338520198,
+   "vs": 34094796556,
+   "rs": 4094796556
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.611230668090351e-05,
+ "exit": {
+  "utc": "2026-12-08T16:44:25Z",
+  "stockholm": "2026-12-08 17:44:25",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.015211445,
+  "realised_pnl_pct": -30.12
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-024",
+ "strategy": "Sniper",
+ "mint": "8v8Lms4gAoKrh1waX1XEU1TpBbqb3Bn7suKHiiCRpump",
+ "symbol": "SPACEDOG",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:45:48Z",
+ "entry_stockholm": "2026-12-08 17:45:48",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1342653631702,
+ "tokens_left_raw": 0,
+ "entry_px": 3.7239686259678194e-05,
+ "peak_px": 3.7239686259678194e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.035783202,
+ "legs": [
+  {
+   "utc": "2026-12-08T16:46:16Z",
+   "stockholm": "2026-12-08 17:46:16",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1342653631702,
+   "proceeds_sol": 0.035783202,
+   "px": 2.7924051894047455e-05,
+   "multiple_vs_entry_px": 0.7498
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T16:46:16Z",
+  "multiple": 0.7498,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "GFaJbAXi6wMqq7zVP8BnmnJVJY8h4JCRDy1FCtrVxkC8",
+ "creator": "9mfofNX81kqDdyXrXrnBf1g3a7yDoygi7ordYqaggN8K",
+ "name": "Space Dog",
+ "source": "rpc_logs",
+ "why": "delay 8.7s, others 0.86 SOL, dev 9.8 %, top10ex 11.2 %, same-slot None",
+ "fill": {
+  "delay_s": 8.74,
+  "curve_px": 3.5619026186670907e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 950647406039171,
+   "vs": 33861134850,
+   "rs": 3861134850
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.5619026186670907e-05,
+ "exit": {
+  "utc": "2026-12-08T16:46:16Z",
+  "stockholm": "2026-12-08 17:46:16",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.014716798,
+  "realised_pnl_pct": -29.14
+ }
+}

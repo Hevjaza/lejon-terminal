@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-079",
+ "strategy": "Sniper",
+ "mint": "CgB9rXfEHK6YJmZLnEhCFDjVmwQUzcx7m19LsRiFYE9t",
+ "symbol": "NOKYC",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T19:37:37Z",
+ "entry_stockholm": "2026-12-08 20:37:37",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1093386000931,
+ "tokens_left_raw": 0,
+ "entry_px": 4.57295044544432e-05,
+ "peak_px": 4.57295044544432e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.029479643,
+ "legs": [
+  {
+   "utc": "2026-12-08T19:39:25Z",
+   "stockholm": "2026-12-08 20:39:25",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1093386000931,
+   "proceeds_sol": 0.029479643,
+   "px": 2.833281759684273e-05,
+   "multiple_vs_entry_px": 0.6196
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T19:39:25Z",
+  "multiple": 0.6196,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "BuubQyrASUALzEXu1ekCoB691dEGuxHiXTy3KNvWFNy4",
+ "creator": "DLTFRrE3uZTDFyPx1bzDXDLySfVvTf4K29o1M5BipQep",
+ "name": "NoKYC",
+ "source": "rpc_logs",
+ "why": "delay 6.2s, others 7.24 SOL, dev 1.0 %, top10ex 12.1 %, same-slot None",
+ "fill": {
+  "delay_s": 6.16,
+  "curve_px": 4.374559001044029e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 857814433455902,
+   "vs": 37525598511,
+   "rs": 7525598511
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.374559001044029e-05,
+ "exit": {
+  "utc": "2026-12-08T19:39:25Z",
+  "stockholm": "2026-12-08 20:39:25",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.021020357,
+  "realised_pnl_pct": -41.62
+ }
+}

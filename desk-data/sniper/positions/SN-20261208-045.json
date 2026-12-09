@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-045",
+ "strategy": "Sniper",
+ "mint": "GRagBiifMT1jgNkLFYr5f9Uuu5CShiryK5Rr6w63pump",
+ "symbol": "INUKIN",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T17:02:17Z",
+ "entry_stockholm": "2026-12-08 18:02:17",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1289804367517,
+ "tokens_left_raw": 0,
+ "entry_px": 3.876556884068776e-05,
+ "peak_px": 4.134688953052546e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.035766044,
+ "legs": [
+  {
+   "utc": "2026-12-08T17:03:58Z",
+   "stockholm": "2026-12-08 18:03:58",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1289804367517,
+   "proceeds_sol": 0.035766044,
+   "px": 2.9054483464265024e-05,
+   "multiple_vs_entry_px": 0.7495
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T17:03:58Z",
+  "multiple": 0.7495,
+  "peak_multiple": 1.0666,
+  "migrated": false
+ },
+ "curve": "ABDm8ZDGM1q79DyXE9U8vrjHQpucrM16qxzQqtZ67ono",
+ "creator": "Ba5UdRJmmVX7EpWS44XKTgqF6vfbuTPSXTP5xXoyis5M",
+ "name": "Inukin",
+ "source": "pumpportal",
+ "why": "delay 4.8s, others 0.60 SOL, dev 12.5 %, top10ex 15.8 %, same-slot None",
+ "fill": {
+  "delay_s": 4.83,
+  "curve_px": 3.707957680252104e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 931736489388710,
+   "vs": 34548394718,
+   "rs": 4548394718
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.707957680252104e-05,
+ "exit": {
+  "utc": "2026-12-08T17:03:58Z",
+  "stockholm": "2026-12-08 18:03:58",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.014733956,
+  "realised_pnl_pct": -29.18
+ }
+}

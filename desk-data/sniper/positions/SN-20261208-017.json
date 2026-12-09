@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261208-017",
+ "strategy": "Sniper",
+ "mint": "HYn8YFyS6DSVBeTuEJ1N1EgKVNSa9MJV3D6pwvXSRjun",
+ "symbol": "Olive",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:43:26Z",
+ "entry_stockholm": "2026-12-08 17:43:26",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1239258001692,
+ "tokens_left_raw": 0,
+ "entry_px": 4.03467235488763e-05,
+ "peak_px": 7.402060738563658e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.069104809,
+ "legs": [
+  {
+   "utc": "2026-12-08T16:44:14Z",
+   "stockholm": "2026-12-08 17:44:14",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 619629000846,
+   "proceeds_sol": 0.038393807,
+   "px": 6.480431020820634e-05,
+   "multiple_vs_entry_px": 1.6062
+  },
+  {
+   "utc": "2026-12-08T16:44:32Z",
+   "stockholm": "2026-12-08 17:44:32",
+   "reason": "TRAILING-STOP 20 % under peak (1.83x)",
+   "tokens_sold_raw": 619629000846,
+   "proceeds_sol": 0.030711002,
+   "px": 5.2049048409915964e-05,
+   "multiple_vs_entry_px": 1.29
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T16:44:32Z",
+  "multiple": 1.29,
+  "peak_multiple": 1.8346,
+  "migrated": false
+ },
+ "curve": "9wdhzFGL6JgJvNuvJ2jbFPdCdQm1eTHpbJPfiTPYoEh",
+ "creator": "5zwN9NQei4fctQ8AfEk67PVoH1jSCSYCpfYkeamkpznj",
+ "name": "Olive",
+ "source": "rpc_logs",
+ "why": "delay 7.7s, others 2.25 SOL, dev 9.8 %, top10ex 12.0 %, same-slot None",
+ "fill": {
+  "delay_s": 7.65,
+  "curve_px": 3.859305468785956e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 913284129931484,
+   "vs": 35246424372,
+   "rs": 5246424372
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.859305468785956e-05,
+ "exit": {
+  "utc": "2026-12-08T16:44:32Z",
+  "stockholm": "2026-12-08 17:44:32",
+  "reason": "TRAILING-STOP 20 % under peak (1.83x)",
+  "realised_pnl_sol": 0.018604809,
+  "realised_pnl_pct": 36.84
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "ticket": "SN-20261209-004",
+ "strategy": "Sniper",
+ "mint": "CvmSzFHgygA43sqXPWY4ms8gGPFyjV3qYDJrBxZNpump",
+ "symbol": "TEMPCAT",
+ "status": "OPEN",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T08:03:49Z",
+ "entry_stockholm": "2026-12-09 09:03:49",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1656259669627,
+ "tokens_left_raw": 1656259669627,
+ "entry_px": 3.0188502996791746e-05,
+ "peak_px": 3.0188502996791746e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0,
+ "legs": [],
+ "last_mark": {
+  "utc": "2026-12-09T08:09:26Z",
+  "multiple": 0.9424,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "F55LKBTL5Qz3Y6qCmJTE765PogeRPGAmh5pW1WxuDwdz",
+ "creator": "8KfhquJjmqsA7Q4np4pe4D6dxoPkXwNroqjHWtJxkoAt",
+ "name": "Tempura Cat",
+ "source": "rpc_logs",
+ "why": "delay 8.6s, others 0.45 SOL, dev 0.1 %, top10ex 1.7 %, same-slot 0",
+ "fill": {
+  "delay_s": 8.57,
+  "curve_px": 2.887005274877941e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1055933819424312,
+   "vs": 30484865066,
+   "rs": 484865066
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.887005274877941e-05
+}

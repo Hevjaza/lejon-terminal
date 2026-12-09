@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-086",
+ "strategy": "Sniper",
+ "mint": "FpMhaJfqQDSwJPMAyhG6S4ttDMCrPYFmbLqCMExsQZ1k",
+ "symbol": "PQM",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T19:38:54Z",
+ "entry_stockholm": "2026-12-08 20:38:54",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1436734902982,
+ "tokens_left_raw": 0,
+ "entry_px": 3.480113129862929e-05,
+ "peak_px": 4.1921565808898426e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.038322208,
+ "legs": [
+  {
+   "utc": "2026-12-08T21:20:00Z",
+   "stockholm": "2026-12-08 22:20:00",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1436734902982,
+   "proceeds_sol": 0.038322208,
+   "px": 2.792160677353382e-05,
+   "multiple_vs_entry_px": 0.8023
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T21:20:00Z",
+  "multiple": 0.8023,
+  "peak_multiple": 1.2046,
+  "migrated": false
+ },
+ "curve": "AAaftVDpFWFk5w3XbrSHAW84bnwvcdaiJeqBov5ExTi4",
+ "creator": "7j1uoRpdTxNrGghsbFKK7vVgLAfdcHSVDzhmr7mXFt9F",
+ "name": "Post-Quantum Meme",
+ "source": "rpc_logs",
+ "why": "delay 6.4s, others 1.73 SOL, dev 3.5 %, top10ex 9.0 %, same-slot 2",
+ "fill": {
+  "delay_s": 6.35,
+  "curve_px": 3.328492593215577e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 983414688971188,
+   "vs": 32732885083,
+   "rs": 2732885083
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.328492593215577e-05,
+ "exit": {
+  "utc": "2026-12-08T21:20:00Z",
+  "stockholm": "2026-12-08 22:20:00",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.012177792,
+  "realised_pnl_pct": -24.11
+ }
+}

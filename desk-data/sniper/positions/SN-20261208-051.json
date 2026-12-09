@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-051",
+ "strategy": "Sniper",
+ "mint": "FUXA6g53CDb7VAEjkAfG5pFwUGe1ciy2TRP5MfQ1pump",
+ "symbol": "GTA 6",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T17:50:30Z",
+ "entry_stockholm": "2026-12-08 18:50:30",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 960545827313,
+ "tokens_left_raw": 0,
+ "entry_px": 5.205373713388396e-05,
+ "peak_px": 5.205373713388396e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.026234295,
+ "legs": [
+  {
+   "utc": "2026-12-08T17:53:16Z",
+   "stockholm": "2026-12-08 18:53:16",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 960545827313,
+   "proceeds_sol": 0.026234295,
+   "px": 2.8759906151813273e-05,
+   "multiple_vs_entry_px": 0.5525
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T17:53:16Z",
+  "multiple": 0.5525,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "7cE8mzoQNJRFmU46SN8tJSnFHPkQWTsRYWRb31yARCqK",
+ "creator": "5RNEf3KZ4ZGvuwnaVqD6ZCaikvzKLGLSsaYMnJsCPhzG",
+ "name": "GTA 6 Intel",
+ "source": "pumpportal",
+ "why": "delay 3.7s, others 10.04 SOL, dev 0.0 %, top10ex 26.9 %, same-slot None",
+ "fill": {
+  "delay_s": 3.72,
+  "curve_px": 4.9799560589618294e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 803984605405268,
+   "vs": 40038080070,
+   "rs": 10038080070
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.9799560589618294e-05,
+ "exit": {
+  "utc": "2026-12-08T17:53:16Z",
+  "stockholm": "2026-12-08 18:53:16",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.024265705,
+  "realised_pnl_pct": -48.05
+ }
+}

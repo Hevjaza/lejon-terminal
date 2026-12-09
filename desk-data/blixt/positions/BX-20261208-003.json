@@ -1,0 +1,81 @@
+{
+ "ticket": "BX-20261208-003",
+ "strategy": "Blixt",
+ "mint": "Dx45QV8NPsHifstHErmEVuWRHJZ4nrnEEquDxaNMpump",
+ "symbol": "POPDOG",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Blixt SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T17:00:20Z",
+ "entry_stockholm": "2026-12-08 18:00:20",
+ "size_sol": 0.05,
+ "cost_sol": 0.0501,
+ "tokens_raw": 90381762919,
+ "tokens_left_raw": 0,
+ "entry_px": 3.125970750070573e-05,
+ "peak_px": 4.741642438930719e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.056769536,
+ "legs": [
+  {
+   "utc": "2026-12-08T17:01:55Z",
+   "stockholm": "2026-12-08 18:01:55",
+   "reason": "TAKE-PROFIT +30 % (sells 50 %)",
+   "tokens_sold_raw": 45190881459,
+   "proceeds_sol": 0.032316387,
+   "px": 4.309292025826421e-05,
+   "multiple_vs_entry_px": 1.3785
+  },
+  {
+   "utc": "2026-12-08T17:11:24Z",
+   "stockholm": "2026-12-08 18:11:24",
+   "reason": "TRAILING-STOP 18 % under peak (1.52x)",
+   "tokens_sold_raw": 45190881460,
+   "proceeds_sol": 0.024453149,
+   "px": 3.804043821569212e-05,
+   "multiple_vs_entry_px": 1.2169
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T17:11:11Z",
+  "multiple": 1.2169,
+  "peak_multiple": 1.5169
+ },
+ "why": "POPDOG 5m +52 % (DS/GT +52, own 33), vol5 5,035 vs prior avg 0 (GT m30), liq 10,256, buys5 136/107 sells (prior avg 0), buyers5 65, dex pumpswap",
+ "trigger": {
+  "m5": 52.464,
+  "v5": 5035.05,
+  "prior_vol": 0.0,
+  "liq": 10256.19,
+  "b5": 136,
+  "s5": 107,
+  "px": 3.048e-05
+ },
+ "gate": {
+  "verdict": "PASS",
+  "tags": [
+   "age 3.3 min < 5 min (or unknown)",
+   "vol1h 5035.05 buys/sells1h 136/107 (informational)",
+   "deployer has 1 dead prior launch (informational)"
+  ],
+  "sec": 45.1
+ },
+ "fill": {
+  "jup_out_raw": "91758134944",
+  "extra_slippage": 0.015,
+  "price_impact_pct": "0.0109315130247451649335762353",
+  "route": [
+   "Pump.fun Amm"
+  ]
+ },
+ "fees_sol": 0.0001,
+ "pool": "G3BG98pMF3rXVJsvZDY3gHWsFcPNyW841R8MCdsuu2Kz",
+ "dex": "pumpswap",
+ "exit": {
+  "utc": "2026-12-08T17:11:24Z",
+  "stockholm": "2026-12-08 18:11:24",
+  "reason": "TRAILING-STOP 18 % under peak (1.52x)",
+  "realised_pnl_sol": 0.006669536,
+  "realised_pnl_pct": 13.31
+ }
+}

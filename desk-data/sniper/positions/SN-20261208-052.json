@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-052",
+ "strategy": "Sniper",
+ "mint": "wDkYHDfkrmSsJ89eB7hp6Wa5LKeCxYVbtgWdMrGpump",
+ "symbol": "SKINER",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T17:50:41Z",
+ "entry_stockholm": "2026-12-08 18:50:41",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1655496636580,
+ "tokens_left_raw": 0,
+ "entry_px": 3.0202417144919284e-05,
+ "peak_px": 3.0202417144919284e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044224292,
+ "legs": [
+  {
+   "utc": "2026-12-08T18:10:43Z",
+   "stockholm": "2026-12-08 19:10:43",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1655496636580,
+   "proceeds_sol": 0.044224292,
+   "px": 2.791592291845424e-05,
+   "multiple_vs_entry_px": 0.9243
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T18:10:43Z",
+  "multiple": 0.9243,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "2a4CK5qFoKV4QdCgUH3gk7cf1XjQRhFp7vvfe67KApAk",
+ "creator": "Bpzr9YG3xqGRN24eWETaRQMFVfieCCAYjuWkxHwsF7LJ",
+ "name": "MISTER SKINER",
+ "source": "pumpportal",
+ "why": "delay 9.7s, others 0.39 SOL, dev 0.4 %, top10ex 1.7 %, same-slot 3",
+ "fill": {
+  "delay_s": 9.67,
+  "curve_px": 2.888336997998721e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1055690362140128,
+   "vs": 30491895314,
+   "rs": 491895314
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.888336997998721e-05,
+ "exit": {
+  "utc": "2026-12-08T18:10:43Z",
+  "stockholm": "2026-12-08 19:10:43",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.006275708,
+  "realised_pnl_pct": -12.43
+ }
+}

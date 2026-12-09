@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-070",
+ "strategy": "Sniper",
+ "mint": "Chg2ZHVTURUgHxHhk86gWtDyzJiScLwWmq6QeKEgVTw2",
+ "symbol": "TariffsDon",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T19:22:38Z",
+ "entry_stockholm": "2026-12-08 20:22:38",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1436304354833,
+ "tokens_left_raw": 0,
+ "entry_px": 3.4811563323438876e-05,
+ "peak_px": 3.4811563323438876e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.039047307,
+ "legs": [
+  {
+   "utc": "2026-12-08T19:42:40Z",
+   "stockholm": "2026-12-08 20:42:40",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1436304354833,
+   "proceeds_sol": 0.039047307,
+   "px": 2.8451637256463597e-05,
+   "multiple_vs_entry_px": 0.8173
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T19:42:40Z",
+  "multiple": 0.8173,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "8ANFidiNhv5y4pUU7C8BYYXXrC4aCv9C1TtpyN6Zn4Mk",
+ "creator": "Z6xiWRYgzCZNXqRMFu7sGv9LwMintTVkXDUBUAwFrtP",
+ "name": "Tax the world.",
+ "source": "pumpportal",
+ "why": "delay 8.3s, others 2.74 SOL, dev 0.0 %, top10ex 9.0 %, same-slot None",
+ "fill": {
+  "delay_s": 8.35,
+  "curve_px": 3.3294910977652766e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 983267216391517,
+   "vs": 32737794437,
+   "rs": 2737794437
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.3294910977652766e-05,
+ "exit": {
+  "utc": "2026-12-08T19:42:40Z",
+  "stockholm": "2026-12-08 20:42:40",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.011452693,
+  "realised_pnl_pct": -22.68
+ }
+}

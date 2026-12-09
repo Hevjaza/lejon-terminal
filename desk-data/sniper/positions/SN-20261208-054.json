@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-054",
+ "strategy": "Sniper",
+ "mint": "6weLMjWKfSUcReSfxzcrn5XBRZxJtLHuXYegvQEtf4d5",
+ "symbol": "Mymo",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T17:53:50Z",
+ "entry_stockholm": "2026-12-08 18:53:50",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1682529100746,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9717168028672428e-05,
+ "peak_px": 2.9717168028672428e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044970275,
+ "legs": [
+  {
+   "utc": "2026-12-08T18:13:51Z",
+   "stockholm": "2026-12-08 19:13:51",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1682529100746,
+   "proceeds_sol": 0.044970275,
+   "px": 2.7925555009338348e-05,
+   "multiple_vs_entry_px": 0.9397
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T18:13:51Z",
+  "multiple": 0.9397,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "AQKqzSa37o6rBWWYDwMtHH2Am6BkHtt37rWzVfjAUabk",
+ "creator": "4YiGHW88muyj2y1VXAzwbxRruPPr6Rj59U5uXKcBUxe5",
+ "name": "Mymo",
+ "source": "pumpportal",
+ "why": "delay 4.5s, others 0.20 SOL, dev 0.2 %, top10ex 0.9 %, same-slot 1",
+ "fill": {
+  "delay_s": 4.52,
+  "curve_px": 2.8418939528704582e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1064281601375387,
+   "vs": 30245754471,
+   "rs": 245754471
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8418939528704582e-05,
+ "exit": {
+  "utc": "2026-12-08T18:13:51Z",
+  "stockholm": "2026-12-08 19:13:51",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005529725,
+  "realised_pnl_pct": -10.95
+ }
+}

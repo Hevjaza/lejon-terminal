@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-074",
+ "strategy": "Sniper",
+ "mint": "6ePukLRmHkCD88EFKfpnSC8YkArELsDK9P1Yo7x1pump",
+ "symbol": "SMOOTH",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T19:29:13Z",
+ "entry_stockholm": "2026-12-08 20:29:13",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1525851431549,
+ "tokens_left_raw": 0,
+ "entry_px": 3.27685900253352e-05,
+ "peak_px": 3.27685900253352e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.040726818,
+ "legs": [
+  {
+   "utc": "2026-12-08T19:49:15Z",
+   "stockholm": "2026-12-08 20:49:15",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1525851431549,
+   "proceeds_sol": 0.040726818,
+   "px": 2.7919291065015766e-05,
+   "multiple_vs_entry_px": 0.852
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T19:49:15Z",
+  "multiple": 0.852,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "EhCVE43sx5EtgxNiNRSELR9qsiUP5ryWvWYQiKxVokE8",
+ "creator": "3RDT9kF2tpP8x1AWms8SH1DMnabSopAt2jZNwn4n51fk",
+ "name": "Smooth Brain Capital",
+ "source": "pumpportal",
+ "why": "delay 3.7s, others 0.97 SOL, dev 2.8 %, top10ex 6.0 %, same-slot None",
+ "fill": {
+  "delay_s": 3.69,
+  "curve_px": 3.133949481545267e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1013478389490154,
+   "vs": 31761900733,
+   "rs": 1761900733
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.133949481545267e-05,
+ "exit": {
+  "utc": "2026-12-08T19:49:15Z",
+  "stockholm": "2026-12-08 20:49:15",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.009773182,
+  "realised_pnl_pct": -19.35
+ }
+}

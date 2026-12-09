@@ -1,0 +1,73 @@
+{
+ "ticket": "BX-20261208-006",
+ "strategy": "Blixt",
+ "mint": "DRm6AZTc1j9fH3msuD7uwP5JauH9ivvfezTf89Fy5WV4",
+ "symbol": "ECCHI",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Blixt SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T18:15:46Z",
+ "entry_stockholm": "2026-12-08 19:15:46",
+ "size_sol": 0.05,
+ "cost_sol": 0.0501,
+ "tokens_raw": 57128996010,
+ "tokens_left_raw": 0,
+ "entry_px": 5.556432454908097e-05,
+ "peak_px": 5.556432454908097e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.018223818,
+ "legs": [
+  {
+   "utc": "2026-12-08T19:17:29Z",
+   "stockholm": "2026-12-08 20:17:29",
+   "reason": "STOP-LOSS -15 %",
+   "tokens_sold_raw": 57128996010,
+   "proceeds_sol": 0.018223818,
+   "px": 2.0122865103857455e-05,
+   "multiple_vs_entry_px": 0.3622
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T19:17:28Z",
+  "multiple": 0.3622,
+  "peak_multiple": 1.0
+ },
+ "why": "ECCHI 5m +39 % (DS/GT +11, own 39), vol5 5,349 vs prior avg 0 (DS h1), liq 18,733, buys5 74/48 sells (prior avg 0), buyers5 None, dex pumpswap",
+ "trigger": {
+  "m5": 11.41,
+  "v5": 5349.3,
+  "prior_vol": 0.0,
+  "liq": 18732.65,
+  "b5": 74,
+  "s5": 48,
+  "px": 5.416e-05
+ },
+ "gate": {
+  "verdict": "PASS",
+  "tags": [
+   "age 2.6 min < 5 min (or unknown)",
+   "vol1h 5349.3 buys/sells1h 74/48 (informational)"
+  ],
+  "sec": 76.3
+ },
+ "fill": {
+  "jup_out_raw": "57998980721",
+  "extra_slippage": 0.015,
+  "price_impact_pct": "0.0223979858718187593877988967",
+  "route": [
+   "BisonFi",
+   "Meteora",
+   "Pump.fun Amm"
+  ]
+ },
+ "fees_sol": 0.0001,
+ "pool": "4MRWEkr7Ab2mz2Sv8z9wwkFfVLFtR7Bo6VT3pf4VKUDr",
+ "dex": "pumpswap",
+ "exit": {
+  "utc": "2026-12-08T19:17:29Z",
+  "stockholm": "2026-12-08 20:17:29",
+  "reason": "STOP-LOSS -15 %",
+  "realised_pnl_sol": -0.031876182,
+  "realised_pnl_pct": -63.63
+ }
+}

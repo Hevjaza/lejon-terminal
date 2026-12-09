@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-039",
+ "strategy": "Sniper",
+ "mint": "BZ7pszdVLaidSbCwJX27yqVj9BiDKNFDhaa5CtceHTbH",
+ "symbol": "Dude",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:53:50Z",
+ "entry_stockholm": "2026-12-08 17:53:50",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1182100435595,
+ "tokens_left_raw": 0,
+ "entry_px": 4.229759036915754e-05,
+ "peak_px": 4.229759036915754e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.031449267,
+ "legs": [
+  {
+   "utc": "2026-12-08T16:53:56Z",
+   "stockholm": "2026-12-08 17:53:56",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1182100435595,
+   "proceeds_sol": 0.031449267,
+   "px": 2.792822557258649e-05,
+   "multiple_vs_entry_px": 0.6603
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T16:53:56Z",
+  "multiple": 0.6603,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "Gsy2RPw2ajMsfTzDA6u5Vnt1MViN687ydoqsyccU7KXY",
+ "creator": "7j1uoRpdTxNrGghsbFKK7vVgLAfdcHSVDzhmr7mXFt9F",
+ "name": "Optimized Gif Dude",
+ "source": "rpc_logs",
+ "why": "delay 3.9s, others 2.09 SOL, dev 12.6 %, top10ex 17.9 %, same-slot None",
+ "fill": {
+  "delay_s": 3.86,
+  "curve_px": 4.0460448723175244e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 891959511272761,
+   "vs": 36089082069,
+   "rs": 6089082069
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.0460448723175244e-05,
+ "exit": {
+  "utc": "2026-12-08T16:53:56Z",
+  "stockholm": "2026-12-08 17:53:56",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.019050733,
+  "realised_pnl_pct": -37.72
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-011",
+ "strategy": "Sniper",
+ "mint": "Htazz7uBNySFAq16d8BzyBtBfYnnjYjZfH21Xuj1ps19",
+ "symbol": "VORTEX",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:41:04Z",
+ "entry_stockholm": "2026-12-08 17:41:04",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1233653683259,
+ "tokens_left_raw": 0,
+ "entry_px": 4.053001314592008e-05,
+ "peak_px": 4.053001314592008e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0328594,
+ "legs": [
+  {
+   "utc": "2026-12-08T16:42:17Z",
+   "stockholm": "2026-12-08 17:42:17",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1233653683259,
+   "proceeds_sol": 0.0328594,
+   "px": 2.7942276740215624e-05,
+   "multiple_vs_entry_px": 0.6894
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T16:42:17Z",
+  "multiple": 0.6894,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "4eJwaCCsSBLrSs9cqwEtPAvvJQ3SCLbLvA2D7piNZ2G1",
+ "creator": "331nEBz4i3XjyaUHVyHnpw9xBoW7D6P1qMPnUPd76Mth",
+ "name": "Vortex 600bp Liquidity Core",
+ "source": "rpc_logs",
+ "why": "delay 6.2s, others 5.32 SOL, dev 0.0 %, top10ex 16.2 %, same-slot None",
+ "fill": {
+  "delay_s": 6.19,
+  "curve_px": 3.876850046326065e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 911215265611768,
+   "vs": 35326449447,
+   "rs": 5326449447
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.876850046326065e-05,
+ "exit": {
+  "utc": "2026-12-08T16:42:17Z",
+  "stockholm": "2026-12-08 17:42:17",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.0176406,
+  "realised_pnl_pct": -34.93
+ }
+}

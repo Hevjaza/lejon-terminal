@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-060",
+ "strategy": "Sniper",
+ "mint": "C9ExjMWFBFsva7oSzgecN4GDnajDeCtRQeYeujqTpump",
+ "symbol": "BCFAN",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T17:59:38Z",
+ "entry_stockholm": "2026-12-08 18:59:38",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1573278954440,
+ "tokens_left_raw": 0,
+ "entry_px": 3.1780759450759466e-05,
+ "peak_px": 3.1780759450759466e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042028059,
+ "legs": [
+  {
+   "utc": "2026-12-08T18:21:03Z",
+   "stockholm": "2026-12-08 19:21:03",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1573278954440,
+   "proceeds_sol": 0.042028059,
+   "px": 2.793229661559162e-05,
+   "multiple_vs_entry_px": 0.8789
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T18:21:03Z",
+  "multiple": 0.8789,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "8se7ext7SwSeLMNezAZihYerkmyaxXb82KCv4ZZKfBmP",
+ "creator": "7HQ3aXZf9LzHmkbm6zKCfG2ZNfwn5mWmHehFX9cpuz94",
+ "name": "BLACK CLOVER FAN",
+ "source": "pumpportal",
+ "why": "delay 9.6s, others 0.49 SOL, dev 2.8 %, top10ex 4.4 %, same-slot 2",
+ "fill": {
+  "delay_s": 9.57,
+  "curve_px": 3.0394017121060677e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1029120990700700,
+   "vs": 31279121011,
+   "rs": 1279121011
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.0394017121060677e-05,
+ "exit": {
+  "utc": "2026-12-08T18:21:03Z",
+  "stockholm": "2026-12-08 19:21:03",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.008471941,
+  "realised_pnl_pct": -16.78
+ }
+}

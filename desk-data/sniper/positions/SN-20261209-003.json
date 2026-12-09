@@ -1,0 +1,44 @@
+{
+ "ticket": "SN-20261209-003",
+ "strategy": "Sniper",
+ "mint": "GdYr5GaZKD4fq7SfrArxWVFGExsJ7LXKkbmP7SGtz43p",
+ "symbol": "PUFFIN",
+ "status": "OPEN",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T07:53:34Z",
+ "entry_stockholm": "2026-12-09 08:53:34",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1672689799355,
+ "tokens_left_raw": 1672689799355,
+ "entry_px": 2.9891974004552622e-05,
+ "peak_px": 2.9891974004552622e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0,
+ "legs": [],
+ "last_mark": {
+  "utc": "2026-12-09T08:09:26Z",
+  "multiple": 0.9342,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "2JLR2wrKkopNEyudxX24atxuc4NKmz1PubL3M4u92oZj",
+ "creator": "JAY9PBMXbaYNbXbw8qYtFWCjU49ZqNhWNwL5eFghir4A",
+ "name": "Star Puffin",
+ "source": "rpc_logs",
+ "why": "delay 6.9s, others 0.33 SOL, dev 0.0 %, top10ex 1.2 %, same-slot 1",
+ "fill": {
+  "delay_s": 6.91,
+  "curve_px": 2.8586245443112358e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1061162585529710,
+   "vs": 30334654125,
+   "rs": 334654125
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8586245443112358e-05
+}

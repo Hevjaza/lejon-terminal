@@ -1,0 +1,275 @@
+{
+ "ticket": "SOL-20261208-013",
+ "mint": "Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump",
+ "status": "CLOSED",
+ "label": "SIMULATED (Jupiter quote, desk-side)",
+ "caveat": "optimistic: ignores bots/MEV, failed or delayed txs and quote drift; no real transaction",
+ "approved_method": "desk-side simulated fill approved by Hevar t22u (2026-10-28); repo paper path unavailable, repo untouched",
+ "risk_basis": "research/RISK-SOL-20261208-013.md",
+ "risk_verdict": "CLEAR",
+ "conditions_met_flag": false,
+ "entry_utc": "2026-12-08T17:49:54Z",
+ "entry_stockholm": "2026-12-08 18:49:54",
+ "size_sol": 0.05,
+ "entry_fee_sol": 1e-05,
+ "cost_sol": 0.05001,
+ "tokens_raw": 0,
+ "tokens_ui": 0.0,
+ "decimals": 6,
+ "entry_price_sol_per_token": 2.727714875469462e-07,
+ "stop_loss_frac": -0.3,
+ "stop_loss_price_sol_per_token": 1.9094004128286232e-07,
+ "stop_loss_value_sol": 0.035007,
+ "tokens_raw_initial": 183340276690,
+ "tokens_ui_initial": 183340.27669,
+ "max_loss_check": {
+  "loss_at_stop_sol": 0.01502,
+  "limit_sol": 0.15,
+  "ok": true,
+  "note": "a gap through the stop between marks can lose more; checked again on exit"
+ },
+ "entry_quote": {
+  "quote_utc": "2026-12-08T17:49:54Z",
+  "context_slot": 479082130,
+  "route": [
+   "Pump.fun Amm"
+  ],
+  "in_lamports": 50000000,
+  "out_tokens_raw": 183340276690,
+  "decimals": 6,
+  "decimals_source": "rpc",
+  "min_out_tokens_raw_at_tolerance": 177840068390,
+  "slippage_tolerance_bps": 300,
+  "measured_slippage_pct": 0.068,
+  "jupiter_priceImpactPct_raw": "0.0199386240315993992022447525",
+  "ref_quote_in_lamports": 1000000,
+  "ref_quote_out_raw": 3669301901,
+  "swap_usd_value": "2.983034906975540"
+ },
+ "checkpoints": {
+  "+5m": {
+   "due_utc": "2026-12-08T17:54:54Z",
+   "filled": true,
+   "utc": "2026-12-08T17:54:55Z",
+   "multiple": 1.1674,
+   "pct": 16.739,
+   "exit_value_sol": 0.058381168,
+   "price_sol_per_token": 3.1843067466683006e-07,
+   "lag_sec": 1,
+   "late": false
+  },
+  "+15m": {
+   "due_utc": "2026-12-08T18:04:54Z",
+   "filled": true,
+   "utc": "2026-12-08T18:04:55Z",
+   "multiple": 1.3249,
+   "pct": 32.486,
+   "exit_value_sol": 0.046379396,
+   "price_sol_per_token": 3.61384204257688e-07,
+   "lag_sec": 1,
+   "late": false
+  },
+  "+60m": {
+   "due_utc": "2026-12-08T18:49:54Z",
+   "filled": true,
+   "utc": "2026-12-08T19:17:44Z",
+   "multiple": 1.093,
+   "pct": 9.297,
+   "exit_value_sol": 0.038261477,
+   "price_sol_per_token": 2.981300881833138e-07,
+   "lag_sec": 1669,
+   "late": true
+  }
+ },
+ "marks": [
+  {
+   "utc": "2026-12-08T17:54:55Z",
+   "exit_value_sol": 0.058381168,
+   "remaining_cost_basis_sol": 0.05001,
+   "unrealised_pnl_sol": 0.008371168,
+   "realised_partial_pnl_sol": 0.0,
+   "trade_total_pnl_sol": 0.008371168,
+   "pct": 16.739,
+   "multiple": 1.1674,
+   "tokens_held_frac": 1.0,
+   "price_sol_per_token": 3.1843067466683006e-07,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 479083543
+  },
+  {
+   "utc": "2026-12-08T17:59:20Z",
+   "exit_value_sol": 0.075119349,
+   "remaining_cost_basis_sol": 0.05001,
+   "unrealised_pnl_sol": 0.025109349,
+   "realised_partial_pnl_sol": 0.0,
+   "trade_total_pnl_sol": 0.025109349,
+   "pct": 50.209,
+   "multiple": 1.5021,
+   "tokens_held_frac": 1.0,
+   "price_sol_per_token": 4.097263861285384e-07,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 479084771
+  },
+  {
+   "utc": "2026-12-08T18:04:55Z",
+   "exit_value_sol": 0.046379396,
+   "remaining_cost_basis_sol": 0.035007,
+   "unrealised_pnl_sol": 0.011372396,
+   "realised_partial_pnl_sol": 0.006508408,
+   "trade_total_pnl_sol": 0.017880804,
+   "pct": 32.486,
+   "multiple": 1.3249,
+   "tokens_held_frac": 0.7,
+   "price_sol_per_token": 3.61384204257688e-07,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 479086334
+  },
+  {
+   "utc": "2026-12-08T19:17:44Z",
+   "exit_value_sol": 0.038261477,
+   "remaining_cost_basis_sol": 0.035007,
+   "unrealised_pnl_sol": 0.003254477,
+   "realised_partial_pnl_sol": 0.006508408,
+   "trade_total_pnl_sol": 0.009762885,
+   "pct": 9.297,
+   "multiple": 1.093,
+   "tokens_held_frac": 0.7,
+   "price_sol_per_token": 2.981300881833138e-07,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 479106794
+  },
+  {
+   "utc": "2026-12-08T19:25:11Z",
+   "exit_value_sol": 0.034374966,
+   "remaining_cost_basis_sol": 0.035007,
+   "unrealised_pnl_sol": -0.000632034,
+   "realised_partial_pnl_sol": 0.006508408,
+   "trade_total_pnl_sol": 0.005876374,
+   "pct": -1.805,
+   "multiple": 0.9819,
+   "tokens_held_frac": 0.7,
+   "price_sol_per_token": 2.6784673380168816e-07,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 479108895
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T19:25:11Z",
+  "exit_value_sol": 0.034374966,
+  "remaining_cost_basis_sol": 0.035007,
+  "unrealised_pnl_sol": -0.000632034,
+  "realised_partial_pnl_sol": 0.006508408,
+  "trade_total_pnl_sol": 0.005876374,
+  "pct": -1.805,
+  "multiple": 0.9819,
+  "tokens_held_frac": 0.7,
+  "price_sol_per_token": 2.6784673380168816e-07,
+  "route": [
+   "Pump.fun Amm"
+  ],
+  "context_slot": 479108895
+ },
+ "exit": {
+  "utc": "2026-12-08T19:25:11Z",
+  "stockholm": "2026-12-08 20:25:11",
+  "reason": "STOP-LOSS +0 % vs entry (remainder after TP0 (break-even stop); simulated sell at token->SOL quote)",
+  "final_leg": "SL",
+  "proceeds_sol": 0.055886374,
+  "final_leg_proceeds_sol": 0.034374966,
+  "exit_fee_sol": 2e-05,
+  "legs": 2,
+  "realised_pnl_sol": 0.005876374,
+  "realised_pnl_pct": 11.75,
+  "multiple": 1.1175,
+  "route": [
+   "Pump.fun Amm"
+  ],
+  "context_slot": 479108895,
+  "label": "SIMULATED (Jupiter quote, desk-side)",
+  "max_loss_breached": false
+ },
+ "notes": "a3_loop (script, A-3 extrem, Hevar t465u)",
+ "rules_version": "A-3 (l\u00f6s) 2026-12-05 (TP0 +40 % sells 30 % then BE stop; TP1 +100 % sells 50 %; TP2 +1000 % sells rest; SL -30 %; time stop 6 h / 24 h after TP1)",
+ "take_profit_plan": "A-3: TP0 +40 % sells 30 % then break-even stop; TP1 +100 % sells 50 % of the original; TP2 +1000 % sells the rest; time stop 6 h without TP1 (24 h after TP1)",
+ "tp0_pct": 40,
+ "tp0_sell_frac": 0.3,
+ "tp0_price_sol_per_token": 3.8188008256572463e-07,
+ "tp0_done": true,
+ "stop_loss_after_tp0_frac": 0.0,
+ "time_stop_h": 6.0,
+ "time_stop_after_tp1_h": 24.0,
+ "tp1_pct": 100,
+ "tp1_sell_frac": 0.5,
+ "tp1_price_sol_per_token": 5.455429750938924e-07,
+ "tp1_value_full_holding_sol": 0.10002,
+ "tp1_expected_proceeds_sol": 0.05001,
+ "tp2_pct": 1000,
+ "tp2_sell_frac": 1.0,
+ "tp2_price_sol_per_token": 3.000486363016408e-06,
+ "tp2_expected_proceeds_sol": 0.110022,
+ "stop_loss_after_tp1_frac": 0.0,
+ "stop_loss_after_tp1_price_sol_per_token": 2.727714875469462e-07,
+ "tp1_done": false,
+ "tp2_done": false,
+ "stake_recovered": false,
+ "partial_exits": [
+  {
+   "leg": "TP0",
+   "utc": "2026-12-08T17:59:22Z",
+   "stockholm": "2026-12-08 18:59:22",
+   "reason": "TAKE-PROFIT 0 (+40 %, 30 %) triggered at fastwatch (1.5021x)",
+   "tokens_sold_raw": 55002083007,
+   "tokens_sold_ui": 55002.083007,
+   "frac_of_initial": 0.3,
+   "proceeds_sol": 0.021511408,
+   "exit_fee_sol": 1e-05,
+   "cost_basis_sol": 0.015003,
+   "realised_pnl_sol": 0.006508408,
+   "multiple": 1.4338,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 479084777,
+   "label": "SIMULATED (Jupiter quote, desk-side)",
+   "fill_source": "fresh token->SOL sell quote",
+   "trigger": {
+    "checkpoint": "fastwatch",
+    "multiple": 1.5021,
+    "pct": 50.209,
+    "utc": "2026-12-08T17:59:20Z"
+   }
+  },
+  {
+   "leg": "SL",
+   "utc": "2026-12-08T19:25:11Z",
+   "stockholm": "2026-12-08 20:25:11",
+   "reason": "STOP-LOSS +0 % vs entry (remainder after TP0 (break-even stop); simulated sell at token->SOL quote)",
+   "tokens_sold_raw": 128338193683,
+   "tokens_sold_ui": 128338.193683,
+   "frac_of_initial": 0.7,
+   "proceeds_sol": 0.034374966,
+   "exit_fee_sol": 1e-05,
+   "cost_basis_sol": 0.035007,
+   "realised_pnl_sol": -0.000632034,
+   "multiple": 0.9819,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 479108895,
+   "label": "SIMULATED (Jupiter quote, desk-side)",
+   "fill_source": "mark quote"
+  }
+ ],
+ "realised_partial_pnl_sol": 0.005876374,
+ "proceeds_so_far_sol": 0.055886374
+}

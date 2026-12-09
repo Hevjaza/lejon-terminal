@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-061",
+ "strategy": "Sniper",
+ "mint": "DitbvwAdBqHu5Ak1QyAdNHAR1nZBJwCeu8WRa7u73e5M",
+ "symbol": "MSW",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T18:00:16Z",
+ "entry_stockholm": "2026-12-08 19:00:16",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1697855697338,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9448910221518234e-05,
+ "peak_px": 2.9448910221518234e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.046013316,
+ "legs": [
+  {
+   "utc": "2026-12-08T18:21:03Z",
+   "stockholm": "2026-12-08 19:21:03",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1697855697338,
+   "proceeds_sol": 0.046013316,
+   "px": 2.8308271305399764e-05,
+   "multiple_vs_entry_px": 0.9613
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T18:21:03Z",
+  "multiple": 0.9613,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "D58uCbMnJ3UPDmSvGSsVaxm5Mfis2cYfVnmnvLTPCXr4",
+ "creator": "GWuVyU9k4s4mGmRvmtYwy114QTS84qRvKkDYkKu4Lvrm",
+ "name": "Mtg Star",
+ "source": "pumpportal",
+ "why": "delay 8.7s, others 0.11 SOL, dev 0.0 %, top10ex 0.4 %, same-slot 0",
+ "fill": {
+  "delay_s": 8.65,
+  "curve_px": 2.8162192122171842e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1069121984055197,
+   "vs": 30108818717,
+   "rs": 108818717
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.8162192122171842e-05,
+ "exit": {
+  "utc": "2026-12-08T18:21:03Z",
+  "stockholm": "2026-12-08 19:21:03",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.004486684,
+  "realised_pnl_pct": -8.88
+ }
+}

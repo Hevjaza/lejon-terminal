@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-008",
+ "strategy": "Sniper",
+ "mint": "EYT5dsFNfgMhQc5kVGsEKjdFkzekVixyPZgreWnypump",
+ "symbol": "JENSEN",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T13:29:25Z",
+ "entry_stockholm": "2026-12-08 14:29:25",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 949989484061,
+ "tokens_left_raw": 0,
+ "entry_px": 5.263216155431615e-05,
+ "peak_px": 5.263216155431615e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.025461521,
+ "legs": [
+  {
+   "utc": "2026-12-08T13:35:36Z",
+   "stockholm": "2026-12-08 14:35:36",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 949989484061,
+   "proceeds_sol": 0.025461521,
+   "px": 2.8238924348868152e-05,
+   "multiple_vs_entry_px": 0.5365
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T13:35:36Z",
+  "multiple": 0.5365,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "339JXcWNLKRvPhFLCqtnJTJKBcFfu3yqtXg1FE3HKrSG",
+ "creator": "9pZcWdYQMA3EHrGSwKwETm5reCTrCKapNmoiAWmoKQFN",
+ "name": "Jensen Is Back",
+ "source": "pumpportal",
+ "why": "delay 8.2s, others 10.26 SOL, dev 0.0 %, top10ex 27.3 %, same-slot 1",
+ "fill": {
+  "delay_s": 8.2,
+  "curve_px": 5.035327840249792e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 799551813154688,
+   "vs": 40260055045,
+   "rs": 10260055045
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.035327840249792e-05,
+ "exit": {
+  "utc": "2026-12-08T13:35:36Z",
+  "stockholm": "2026-12-08 14:35:36",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.025038479,
+  "realised_pnl_pct": -49.58
+ }
+}

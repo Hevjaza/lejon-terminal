@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-028",
+ "strategy": "Sniper",
+ "mint": "751m2VRmCcBVo1rnaRs7swLaDGTEy52WXgT1gxLWzSMw",
+ "symbol": "Neiromas",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:47:40Z",
+ "entry_stockholm": "2026-12-08 17:47:40",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1312710569882,
+ "tokens_left_raw": 0,
+ "entry_px": 3.808912729673116e-05,
+ "peak_px": 3.808912729673116e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.035389083,
+ "legs": [
+  {
+   "utc": "2026-12-08T16:47:44Z",
+   "stockholm": "2026-12-08 17:47:44",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1312710569882,
+   "proceeds_sol": 0.035389083,
+   "px": 2.8250764547294596e-05,
+   "multiple_vs_entry_px": 0.7417
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T16:47:44Z",
+  "multiple": 0.7417,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "Dr8KMg4uGFwh9Ms7v1jd7cmZyAuW1qZfsUTa4gc6S8f6",
+ "creator": "9pkJqJLtefuna3GLtKZyF5DBWwEGUdxZUSGCmf5jZhA9",
+ "name": "Neiromas",
+ "source": "rpc_logs",
+ "why": "delay 3.8s, others 1.28 SOL, dev 9.6 %, top10ex 14.6 %, same-slot None",
+ "fill": {
+  "delay_s": 3.76,
+  "curve_px": 3.643209507203652e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 939979571317190,
+   "vs": 34245425108,
+   "rs": 4245425108
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.643209507203652e-05,
+ "exit": {
+  "utc": "2026-12-08T16:47:44Z",
+  "stockholm": "2026-12-08 17:47:44",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.015110917,
+  "realised_pnl_pct": -29.92
+ }
+}

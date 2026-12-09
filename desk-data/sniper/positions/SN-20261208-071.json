@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-071",
+ "strategy": "Sniper",
+ "mint": "2XHqQZnErD2EL7429BMhkgMcVHVwcQwi7MiDd9yypump",
+ "symbol": "Sheep",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T19:25:14Z",
+ "entry_stockholm": "2026-12-08 20:25:14",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1597861062305,
+ "tokens_left_raw": 0,
+ "entry_px": 3.1291832049447607e-05,
+ "peak_px": 3.1291832049447607e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042831661,
+ "legs": [
+  {
+   "utc": "2026-12-08T19:45:16Z",
+   "stockholm": "2026-12-08 20:45:16",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1597861062305,
+   "proceeds_sol": 0.042831661,
+   "px": 2.8022259043516022e-05,
+   "multiple_vs_entry_px": 0.8955
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T19:45:16Z",
+  "multiple": 0.8955,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "6k4s8CgdDCAgXEggiGBzXW7epKSdASaP2xLDrmgTYirP",
+ "creator": "2FL9yDt2sMsrVRXgE1qrCaUDkD6TH4HkkkLbax89GdX6",
+ "name": "Sheep Coin",
+ "source": "pumpportal",
+ "why": "delay 3.8s, others 1.03 SOL, dev 0.0 %, top10ex 3.6 %, same-slot 1",
+ "fill": {
+  "delay_s": 3.76,
+  "curve_px": 2.992605656387844e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1037136078345283,
+   "vs": 31037392945,
+   "rs": 1037392945
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.992605656387844e-05,
+ "exit": {
+  "utc": "2026-12-08T19:45:16Z",
+  "stockholm": "2026-12-08 20:45:16",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.007668339,
+  "realised_pnl_pct": -15.18
+ }
+}

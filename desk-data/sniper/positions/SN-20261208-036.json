@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-036",
+ "strategy": "Sniper",
+ "mint": "4SCwCCoH8tRNjJky6YjoswuSUJ3G4YHwHqqHAeTApump",
+ "symbol": "doge ",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:52:45Z",
+ "entry_stockholm": "2026-12-08 17:52:45",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1628119989227,
+ "tokens_left_raw": 0,
+ "entry_px": 3.071026725968707e-05,
+ "peak_px": 3.071026725968707e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044211607,
+ "legs": [
+  {
+   "utc": "2026-12-08T17:12:45Z",
+   "stockholm": "2026-12-08 18:12:45",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1628119989227,
+   "proceeds_sol": 0.044211607,
+   "px": 2.837727520835078e-05,
+   "multiple_vs_entry_px": 0.924
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T17:12:45Z",
+  "multiple": 0.924,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "6YviwB7meNh3M7ZftE6RWUzyfhsLmTo6j8J9Zcp7jCgr",
+ "creator": "69brgP4CgZYNDNZx4s1gFRMriQfC3ZTZbPRcV2dPoBDp",
+ "name": "gettingrich ",
+ "source": "rpc_logs",
+ "why": "delay 4.5s, others 0.25 SOL, dev 1.7 %, top10ex 2.6 %, same-slot 0",
+ "fill": {
+  "delay_s": 4.47,
+  "curve_px": 2.936943501219714e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1046918061557214,
+   "vs": 30747391972,
+   "rs": 747391972
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.936943501219714e-05,
+ "exit": {
+  "utc": "2026-12-08T17:12:45Z",
+  "stockholm": "2026-12-08 18:12:45",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.006288393,
+  "realised_pnl_pct": -12.45
+ }
+}

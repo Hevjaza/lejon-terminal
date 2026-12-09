@@ -1,0 +1,44 @@
+{
+ "ticket": "SN-20261209-005",
+ "strategy": "Sniper",
+ "mint": "9DooAKRYGZef4TFgoCBaye8XnD5UtL8k5G6833QXpump",
+ "symbol": "MOATB",
+ "status": "OPEN",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T08:03:56Z",
+ "entry_stockholm": "2026-12-09 09:03:56",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1566169432411,
+ "tokens_left_raw": 1566169432411,
+ "entry_px": 3.192502609569436e-05,
+ "peak_px": 3.303203712856421e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0,
+ "legs": [],
+ "last_mark": {
+  "utc": "2026-12-09T08:09:26Z",
+  "multiple": 0.9107,
+  "peak_multiple": 1.0347,
+  "migrated": false
+ },
+ "curve": "HU5k2Hdmt3hCqQZKsc1r5BKJ4RGFhqwuqHVcbxivSoy9",
+ "creator": "24QHiFFcoUu1kHgL6Gojuix8HbUYSgMK6WkqEAyqLbQ6",
+ "name": "Costco Moat",
+ "source": "rpc_logs",
+ "why": "delay 8.6s, others 0.36 SOL, dev 3.4 %, top10ex 4.6 %, same-slot 0",
+ "fill": {
+  "delay_s": 8.61,
+  "curve_px": 3.053209767499057e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1026791268379816,
+   "vs": 31350091298,
+   "rs": 1350091298
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.053209767499057e-05
+}

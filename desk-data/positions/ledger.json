@@ -7,7 +7,7 @@
  "max_open": 20,
  "daily_loss_frac": 0.05,
  "equity_start_sol": 3.0,
- "realised_pnl_sol": 0.046570802,
+ "realised_pnl_sol": 0.02931912,
  "daily": {
   "2026-12-05": {
    "realised_pnl_sol": -0.070845673,
@@ -22,18 +22,22 @@
    "trades_closed": 6
   },
   "2026-12-08": {
-   "realised_pnl_sol": 0.080252254,
-   "trades_closed": 0
+   "realised_pnl_sol": 0.057458094,
+   "trades_closed": 3
+  },
+  "2026-12-09": {
+   "realised_pnl_sol": 0.005542478,
+   "trades_closed": 2
   }
  },
- "loss_streak": 3,
- "pause_until_utc": "2026-12-07T23:46:34Z",
+ "loss_streak": 1,
+ "pause_until_utc": "2026-12-08T20:17:27Z",
  "halted_dates": [],
- "trades_closed": 12,
- "wins": 4,
- "losses": 8,
+ "trades_closed": 17,
+ "wins": 6,
+ "losses": 11,
  "created_utc": "2026-12-05T12:20:41Z",
- "updated_utc": "2026-12-08T08:16:18Z",
+ "updated_utc": "2026-12-09T08:04:10Z",
  "note": "A-3 (l\u00f6s) epoch started 2026-12-05 (Hevar t445s1894; sizing for a later 2-3 SOL live budget, live sizing decided later). PAPER only. Old A epoch: positions/archive-A1-20261205/.",
  "limit_changes": [
   {

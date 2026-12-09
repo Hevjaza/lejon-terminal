@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261208-041",
+ "strategy": "Sniper",
+ "mint": "5VeA3WvhLaRf1yMe2Tqf6QM8fqytK7EU5tC5YHtrpump",
+ "symbol": "Poppy",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:54:07Z",
+ "entry_stockholm": "2026-12-08 17:54:07",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1551631746230,
+ "tokens_left_raw": 0,
+ "entry_px": 3.2224140890056554e-05,
+ "peak_px": 5.515625224443968e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.071914734,
+ "legs": [
+  {
+   "utc": "2026-12-08T16:54:09Z",
+   "stockholm": "2026-12-08 17:54:09",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 775815873115,
+   "proceeds_sol": 0.040953138,
+   "px": 5.515625224443968e-05,
+   "multiple_vs_entry_px": 1.7116
+  },
+  {
+   "utc": "2026-12-08T16:54:20Z",
+   "stockholm": "2026-12-08 17:54:20",
+   "reason": "TRAILING-STOP 20 % under peak (1.71x)",
+   "tokens_sold_raw": 775815873115,
+   "proceeds_sol": 0.030961596,
+   "px": 4.190433062542447e-05,
+   "multiple_vs_entry_px": 1.3004
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T16:54:20Z",
+  "multiple": 1.3004,
+  "peak_multiple": 1.7116,
+  "migrated": false
+ },
+ "curve": "2CcyRjokyDnvoTcBxaD5Tsd8sFNtbT4KeJQNauodLQHM",
+ "creator": "BmSV3m9eWrBmRbqZkHKNoKUmmhUXhqpLKF9AYPjbHHDG",
+ "name": "Justice For Poppy",
+ "source": "rpc_logs",
+ "why": "delay 3.2s, others 1.48 SOL, dev 0.1 %, top10ex 5.1 %, same-slot 0",
+ "fill": {
+  "delay_s": 3.24,
+  "curve_px": 3.081838733791029e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1022010914284774,
+   "vs": 31496728220,
+   "rs": 1496728220
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.081838733791029e-05,
+ "exit": {
+  "utc": "2026-12-08T16:54:20Z",
+  "stockholm": "2026-12-08 17:54:20",
+  "reason": "TRAILING-STOP 20 % under peak (1.71x)",
+  "realised_pnl_sol": 0.021414734,
+  "realised_pnl_pct": 42.41
+ }
+}

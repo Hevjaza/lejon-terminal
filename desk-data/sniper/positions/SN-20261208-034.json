@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-034",
+ "strategy": "Sniper",
+ "mint": "8V3f95piWjkmMnNdJBJcvy5qEgwgAXqwxRsh6Lfkpump",
+ "symbol": "BOUNCE",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:51:56Z",
+ "entry_stockholm": "2026-12-08 17:51:56",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1181640643682,
+ "tokens_left_raw": 0,
+ "entry_px": 4.231404891778238e-05,
+ "peak_px": 4.231404891778238e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.034909449,
+ "legs": [
+  {
+   "utc": "2026-12-08T16:51:59Z",
+   "stockholm": "2026-12-08 17:51:59",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1181640643682,
+   "proceeds_sol": 0.034909449,
+   "px": 3.0964963289207736e-05,
+   "multiple_vs_entry_px": 0.7318
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T16:51:59Z",
+  "multiple": 0.7318,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "GfScXWSQcENMHLuArDoizPtEVo3SXiNMBbcqWB7ePtE7",
+ "creator": "ExGh1NH3rW4R9jPmTucw7gfz77VKd4Mg71HmNrt4tcJ2",
+ "name": "Bounce or i cut it off",
+ "source": "rpc_logs",
+ "why": "delay 8.0s, others 1.36 SOL, dev 14.6 %, top10ex 16.0 %, same-slot None",
+ "fill": {
+  "delay_s": 8.0,
+  "curve_px": 4.0476203179310016e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 891785906699150,
+   "vs": 36096107552,
+   "rs": 6096107552
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.0476203179310016e-05,
+ "exit": {
+  "utc": "2026-12-08T16:51:59Z",
+  "stockholm": "2026-12-08 17:51:59",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.015590551,
+  "realised_pnl_pct": -30.87
+ }
+}

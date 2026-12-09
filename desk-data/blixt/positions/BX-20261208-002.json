@@ -1,0 +1,77 @@
+{
+ "ticket": "BX-20261208-002",
+ "strategy": "Blixt",
+ "mint": "GHmcqgFdh2KEQ1ZGoS7LB4QnKEw32hsAH2gMLr2ypump",
+ "symbol": "SpaceX",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Blixt SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:51:27Z",
+ "entry_stockholm": "2026-12-08 17:51:27",
+ "size_sol": 0.05,
+ "cost_sol": 0.0501,
+ "tokens_raw": 78565269119,
+ "tokens_left_raw": 0,
+ "entry_px": 3.644865774056968e-05,
+ "peak_px": 8.433836896839009e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.031833242,
+ "legs": [
+  {
+   "utc": "2026-12-08T17:07:04Z",
+   "stockholm": "2026-12-08 18:07:04",
+   "reason": "TAKE-PROFIT +30 % (sells 50 %)",
+   "tokens_sold_raw": 39282634559,
+   "proceeds_sol": 0.031083271,
+   "px": 4.780137683603243e-05,
+   "multiple_vs_entry_px": 1.3115
+  },
+  {
+   "utc": "2026-12-08T17:18:46Z",
+   "stockholm": "2026-12-08 18:18:46",
+   "reason": "STOP-LOSS -15 %",
+   "tokens_sold_raw": 39282634560,
+   "proceeds_sol": 0.000749971,
+   "px": 1.3783846107487183e-06,
+   "multiple_vs_entry_px": 0.0378
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T17:18:44Z",
+  "multiple": 0.0378,
+  "peak_multiple": 2.3139
+ },
+ "why": "SpaceX 5m +30 % (DS/GT +30, own 28), vol5 7,929 vs prior avg 943 (GT m30), liq 11,172, buys5 1144/1115 sells (prior avg 115), buyers5 1042, dex pumpswap",
+ "trigger": {
+  "m5": 30.08,
+  "v5": 7929.462033115,
+  "prior_vol": 943.4087327760401,
+  "liq": 11171.51,
+  "b5": 1144,
+  "s5": 1115,
+  "px": 3.567e-05
+ },
+ "gate": {
+  "verdict": "PASS",
+  "tags": null,
+  "sec": null
+ },
+ "fill": {
+  "jup_out_raw": "79761694538",
+  "extra_slippage": 0.015,
+  "price_impact_pct": "0.0141956907181893554611294172",
+  "route": [
+   "Pump.fun Amm"
+  ]
+ },
+ "fees_sol": 0.0001,
+ "pool": "B1uF78dXR5fZtcYoto4H72GqhSRJ4kZtQxS6FsugiM3o",
+ "dex": "pumpswap",
+ "exit": {
+  "utc": "2026-12-08T17:18:46Z",
+  "stockholm": "2026-12-08 18:18:46",
+  "reason": "STOP-LOSS -15 %",
+  "realised_pnl_sol": -0.018266758,
+  "realised_pnl_pct": -36.46
+ }
+}

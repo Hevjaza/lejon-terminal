@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-013",
+ "strategy": "Sniper",
+ "mint": "dQUSf28rXEHTx9GX5Sr7eXzRjqRZDbCtFCBqjdxpump",
+ "symbol": "PQP",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:42:40Z",
+ "entry_stockholm": "2026-12-08 17:42:40",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1039636793708,
+ "tokens_left_raw": 0,
+ "entry_px": 4.809371917443253e-05,
+ "peak_px": 4.809371917443253e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.035026604,
+ "legs": [
+  {
+   "utc": "2026-12-08T16:42:53Z",
+   "stockholm": "2026-12-08 17:42:53",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1039636793708,
+   "proceeds_sol": 0.035026604,
+   "px": 3.531090696151019e-05,
+   "multiple_vs_entry_px": 0.7342
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T16:42:53Z",
+  "multiple": 0.7342,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "5WdcxatMdUuPyXZTgGJT78EAcE9UPC3xh61Lt5NJnQNf",
+ "creator": "2p8r3g3ZVvUMtVbU9fY4uDan5dee4GP1KCxFiLM2XC4w",
+ "name": "Pretty Quantum Privacy",
+ "source": "rpc_logs",
+ "why": "delay 5.8s, others 7.99 SOL, dev 1.7 %, top10ex 23.4 %, same-slot None",
+ "fill": {
+  "delay_s": 5.83,
+  "curve_px": 4.6008742067421e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 836450622614408,
+   "vs": 38484040948,
+   "rs": 8484040948
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.6008742067421e-05,
+ "exit": {
+  "utc": "2026-12-08T16:42:53Z",
+  "stockholm": "2026-12-08 17:42:53",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.015473396,
+  "realised_pnl_pct": -30.64
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "ticket": "BX-20261208-008",
+ "strategy": "Blixt",
+ "mint": "4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA",
+ "symbol": "401K9",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Blixt SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T21:27:11Z",
+ "entry_stockholm": "2026-12-08 22:27:11",
+ "size_sol": 0.05,
+ "cost_sol": 0.0501,
+ "tokens_raw": 25662370145,
+ "tokens_left_raw": 0,
+ "entry_px": 0.00011969589763580761,
+ "peak_px": 0.00014161713881564927,
+ "tp_done": false,
+ "proceeds_sol": 0.050577901,
+ "legs": [
+  {
+   "utc": "2026-12-08T21:29:22Z",
+   "stockholm": "2026-12-08 22:29:22",
+   "reason": "TRAILING-STOP 18 % under peak (1.18x)",
+   "tokens_sold_raw": 25662370145,
+   "proceeds_sol": 0.050577901,
+   "px": 0.00011514449399608631,
+   "multiple_vs_entry_px": 0.962
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T21:29:21Z",
+  "multiple": 0.962,
+  "peak_multiple": 1.1831
+ },
+ "why": "401K9 5m +223 % (DS/GT +197, own 223), vol5 43,498 vs prior avg 1,309 (DS h1), liq 15,934, buys5 310/266 sells (prior avg 27), buyers5 None, dex pumpswap",
+ "trigger": {
+  "m5": 197.0,
+  "v5": 43497.6,
+  "prior_vol": 1309.2490909090907,
+  "liq": 15934.02,
+  "b5": 310,
+  "s5": 266,
+  "px": 6.701e-05
+ },
+ "gate": {
+  "verdict": "PASS",
+  "tags": [
+   "factory_check AVOID (history unverified): Gfdgdtqg.. AVOID (2 mints, max 2/7d); 5S9DezVy.. AVOID (0 mints, max 0/7d)",
+   "rule1-hit (informational)",
+   "vol1h 55630.38 buys/sells1h 581/501 (informational)",
+   "deployer has 1 dead prior launch (informational)"
+  ],
+  "sec": 161.1
+ },
+ "fill": {
+  "jup_out_raw": "26053167660",
+  "extra_slippage": 0.015,
+  "price_impact_pct": "0.0049672929579714555526989912",
+  "route": [
+   "Pump.fun Amm"
+  ]
+ },
+ "fees_sol": 0.0001,
+ "pool": "Bp7BdMt9en4Tp1CLA4tjGcKmZE7dfebm9Jd1nKdfVivi",
+ "dex": "pumpswap",
+ "exit": {
+  "utc": "2026-12-08T21:29:22Z",
+  "stockholm": "2026-12-08 22:29:22",
+  "reason": "TRAILING-STOP 18 % under peak (1.18x)",
+  "realised_pnl_sol": 0.000477901,
+  "realised_pnl_pct": 0.95
+ }
+}

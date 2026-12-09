@@ -1,0 +1,44 @@
+{
+ "ticket": "SN-20261209-002",
+ "strategy": "Sniper",
+ "mint": "EgoehTJbHqXJ9HhNUEMN2cfaima3qA3zAdKtBwZ2sFbM",
+ "symbol": "KitKat",
+ "status": "OPEN",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T07:53:33Z",
+ "entry_stockholm": "2026-12-09 08:53:33",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1491618090584,
+ "tokens_left_raw": 1491618090584,
+ "entry_px": 3.3520644671468116e-05,
+ "peak_px": 3.3520644671468116e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.0,
+ "legs": [],
+ "last_mark": {
+  "utc": "2026-12-09T08:09:26Z",
+  "multiple": 0.8329,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "EyzdCLu2CsmXbTY4i7QRFYPYKNU7LBox9ZjYCwniTX3a",
+ "creator": "BpCvQwWvh9UKEiDdpdTUSnxL7kFztVSRuHHADwAqcYp1",
+ "name": "Cat on tree",
+ "source": "rpc_logs",
+ "why": "delay 9.5s, others 0.62 SOL, dev 5.1 %, top10ex 7.1 %, same-slot None",
+ "fill": {
+  "delay_s": 9.54,
+  "curve_px": 3.205931284459455e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1002036136168042,
+   "vs": 32124589971,
+   "rs": 2124589971
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.205931284459455e-05
+}

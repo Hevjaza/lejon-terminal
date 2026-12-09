@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-062",
+ "strategy": "Sniper",
+ "mint": "6ZAGAMwkboxnr16T1VKxBrcRj7QkJr8g4XwxDmBcpump",
+ "symbol": "Aura",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T18:04:09Z",
+ "entry_stockholm": "2026-12-08 19:04:09",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1196526796786,
+ "tokens_left_raw": 0,
+ "entry_px": 4.178761406289052e-05,
+ "peak_px": 4.178761406289052e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.03546625,
+ "legs": [
+  {
+   "utc": "2026-12-08T18:05:43Z",
+   "stockholm": "2026-12-08 19:05:43",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1196526796786,
+   "proceeds_sol": 0.03546625,
+   "px": 3.10605793661792e-05,
+   "multiple_vs_entry_px": 0.7433
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T18:05:43Z",
+  "multiple": 0.7433,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "6EbXNtY2M972PEh5EKmM41iPFKVSXaqov6KcmhirmKxP",
+ "creator": "82T62fuSd2Fy5C5oAwpA8jWVQ3b9YnqB4avekWHniZQE",
+ "name": "Aura Leverage",
+ "source": "pumpportal",
+ "why": "delay 5.8s, others 5.87 SOL, dev 0.0 %, top10ex 14.6 %, same-slot None",
+ "fill": {
+  "delay_s": 5.79,
+  "curve_px": 3.9972290117424905e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 897389478026506,
+   "vs": 35870712564,
+   "rs": 5870712564
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.9972290117424905e-05,
+ "exit": {
+  "utc": "2026-12-08T18:05:43Z",
+  "stockholm": "2026-12-08 19:05:43",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.01503375,
+  "realised_pnl_pct": -29.77
+ }
+}

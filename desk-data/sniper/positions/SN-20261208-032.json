@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261208-032",
+ "strategy": "Sniper",
+ "mint": "ChC3qaYyzoNSzneJLyJ7Tk1JbT6ydNu4QHjcAjuqkfYb",
+ "symbol": "VETO",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:51:30Z",
+ "entry_stockholm": "2026-12-08 17:51:30",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1681406912319,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9737001575091596e-05,
+ "peak_px": 7.399260880697077e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.069154364,
+ "legs": [
+  {
+   "utc": "2026-12-08T16:54:30Z",
+   "stockholm": "2026-12-08 17:54:30",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 840703456159,
+   "proceeds_sol": 0.046094087,
+   "px": 5.720557311768174e-05,
+   "multiple_vs_entry_px": 1.9237
+  },
+  {
+   "utc": "2026-12-08T16:57:31Z",
+   "stockholm": "2026-12-08 17:57:31",
+   "reason": "TRAILING-STOP 20 % under peak (2.49x)",
+   "tokens_sold_raw": 840703456160,
+   "proceeds_sol": 0.023060277,
+   "px": 2.8958387565411983e-05,
+   "multiple_vs_entry_px": 0.9738
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T16:57:31Z",
+  "multiple": 0.9738,
+  "peak_multiple": 2.4882,
+  "migrated": false
+ },
+ "curve": "3t41Nu8GTdknM49KemrxkRELHXLaZKosCHFtna1J1WK1",
+ "creator": "oAudPEfHQ9Z8aEQTCDZn2YdBhCoodHxuNHwjw6TENa7",
+ "name": "Veto Corleone",
+ "source": "rpc_logs",
+ "why": "delay 4.7s, others 0.22 SOL, dev 0.1 %, top10ex 0.9 %, same-slot 1",
+ "fill": {
+  "delay_s": 4.65,
+  "curve_px": 2.843792209543099e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1063926333382181,
+   "vs": 30255854184,
+   "rs": 255854184
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.843792209543099e-05,
+ "exit": {
+  "utc": "2026-12-08T16:57:31Z",
+  "stockholm": "2026-12-08 17:57:31",
+  "reason": "TRAILING-STOP 20 % under peak (2.49x)",
+  "realised_pnl_sol": 0.018654364,
+  "realised_pnl_pct": 36.94
+ }
+}

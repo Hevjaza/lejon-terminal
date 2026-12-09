@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261209-001",
+ "strategy": "Sniper",
+ "mint": "H6GTUBoRB9Z91m3NLdZJr7j9oE3AHJEhQF3ivDDRpump",
+ "symbol": "egg",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T07:51:51Z",
+ "entry_stockholm": "2026-12-09 08:51:51",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 941687122498,
+ "tokens_left_raw": 0,
+ "entry_px": 5.309619172381344e-05,
+ "peak_px": 9.94558872901362e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.060261177,
+ "legs": [
+  {
+   "utc": "2026-12-09T07:52:24Z",
+   "stockholm": "2026-12-09 08:52:24",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 470843561249,
+   "proceeds_sol": 0.043404433,
+   "px": 9.627534062035347e-05,
+   "multiple_vs_entry_px": 1.8132
+  },
+  {
+   "utc": "2026-12-09T08:03:49Z",
+   "stockholm": "2026-12-09 09:03:49",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 470843561249,
+   "proceeds_sol": 0.016856744,
+   "px": 3.8091531378047593e-05,
+   "multiple_vs_entry_px": 0.7174
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T08:03:49Z",
+  "multiple": 0.7174,
+  "peak_multiple": 1.8731,
+  "migrated": false
+ },
+ "curve": "6YJVZrB8XHuzKn8GbZ8LkJjhcXZu1vCLFeSHq6Lc56zN",
+ "creator": "6bwfiso1Q4rEAnQfqUzVS7BqH9Yiyx9nWvktDwmYJwxf",
+ "name": "egg",
+ "source": "rpc_logs",
+ "why": "delay 7.7s, others 10.16 SOL, dev 1.0 %, top10ex 23.8 %, same-slot None",
+ "fill": {
+  "delay_s": 7.7,
+  "curve_px": 5.079748950860948e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 796048198565924,
+   "vs": 40437250015,
+   "rs": 10437250015
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.079748950860948e-05,
+ "exit": {
+  "utc": "2026-12-09T08:03:49Z",
+  "stockholm": "2026-12-09 09:03:49",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": 0.009761177,
+  "realised_pnl_pct": 19.33
+ }
+}

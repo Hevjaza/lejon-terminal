@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-056",
+ "strategy": "Sniper",
+ "mint": "D1TWhk8q4RGZHhCruBGE94xXL2Sd2My85KJeBWWTpump",
+ "symbol": "cuck",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T17:55:50Z",
+ "entry_stockholm": "2026-12-08 18:55:50",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1419875545245,
+ "tokens_left_raw": 0,
+ "entry_px": 3.521435393929014e-05,
+ "peak_px": 4.900473222372178e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.039725057,
+ "legs": [
+  {
+   "utc": "2026-12-08T18:15:53Z",
+   "stockholm": "2026-12-08 19:15:53",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1419875545245,
+   "proceeds_sol": 0.039725057,
+   "px": 2.927407689341596e-05,
+   "multiple_vs_entry_px": 0.8313
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T18:15:53Z",
+  "multiple": 0.8313,
+  "peak_multiple": 1.3916,
+  "migrated": false
+ },
+ "curve": "8pFSroYD7qnAiECdUWvC2nopDz5fcxcHiDdRmpcXoA87",
+ "creator": "6yPpZGAW1XYN8TyvDr9pJETU1Rdg7ssjk5cSps4AbeiU",
+ "name": "cuckold",
+ "source": "pumpportal",
+ "why": "delay 8.1s, others 2.64 SOL, dev 1.0 %, top10ex 9.5 %, same-slot None",
+ "fill": {
+  "delay_s": 8.12,
+  "curve_px": 3.368044414585513e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 977623389478138,
+   "vs": 32926789965,
+   "rs": 2926789965
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.368044414585513e-05,
+ "exit": {
+  "utc": "2026-12-08T18:15:53Z",
+  "stockholm": "2026-12-08 19:15:53",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.010774943,
+  "realised_pnl_pct": -21.34
+ }
+}

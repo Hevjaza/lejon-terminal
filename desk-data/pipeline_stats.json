@@ -1,17 +1,17 @@
 {
-  "generated_at_stockholm": "2026-12-08 09:18",
+  "generated_at_stockholm": "2026-12-09 09:09",
   "timezone": "Europe/Stockholm",
   "paper": true,
   "disclaimer": "PAPER – inte riktiga pengar. Inte finansiell rådgivning.",
   "windows": {
     "24h": {
-      "from": "2026-12-07 09:18",
-      "to": "2026-12-08 09:18",
+      "from": "2026-12-08 09:09",
+      "to": "2026-12-09 09:09",
       "timezone": "Europe/Stockholm",
-      "cycles": 0,
+      "cycles": 1,
       "journal_days_present": [
-        "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
       "journal_days_missing": [],
       "discovered": {
@@ -40,6 +40,36 @@
       "passed_to_buy": 4,
       "tokens": [
         {
+          "symbol": "SOL-20261208-026",
+          "mint_prefix": "seih88PkJUA1",
+          "kind": "bought",
+          "rules": [],
+          "color": "green",
+          "label": "köpt (paper)",
+          "cycle": null,
+          "time": "2026-12-08 22:26"
+        },
+        {
+          "symbol": "SOL-20261208-012",
+          "mint_prefix": "3fWp9A3QXU5k",
+          "kind": "bought",
+          "rules": [],
+          "color": "green",
+          "label": "köpt (paper)",
+          "cycle": null,
+          "time": "2026-12-08 18:49"
+        },
+        {
+          "symbol": "SOL-20261208-013",
+          "mint_prefix": "Ammyox1oLHUT",
+          "kind": "bought",
+          "rules": [],
+          "color": "green",
+          "label": "köpt (paper)",
+          "cycle": null,
+          "time": "2026-12-08 18:49"
+        },
+        {
           "symbol": "SOL-20261208-001",
           "mint_prefix": "CnBnq2K5PYGo",
           "kind": "bought",
@@ -48,36 +78,6 @@
           "label": "köpt (paper)",
           "cycle": null,
           "time": "2026-12-08 09:15"
-        },
-        {
-          "symbol": "SOL-20261207-006",
-          "mint_prefix": "GjbAHfxzbpCT",
-          "kind": "bought",
-          "rules": [],
-          "color": "green",
-          "label": "köpt (paper)",
-          "cycle": null,
-          "time": "2026-12-07 23:37"
-        },
-        {
-          "symbol": "SOL-20261207-005",
-          "mint_prefix": "DL5ArTF4A4oM",
-          "kind": "bought",
-          "rules": [],
-          "color": "green",
-          "label": "köpt (paper)",
-          "cycle": null,
-          "time": "2026-12-07 23:29"
-        },
-        {
-          "symbol": "SOL-20261207-004",
-          "mint_prefix": "7tbuLDPa5RFZ",
-          "kind": "bought",
-          "rules": [],
-          "color": "green",
-          "label": "köpt (paper)",
-          "cycle": null,
-          "time": "2026-12-07 21:24"
         }
       ],
       "unknowns": [
@@ -85,24 +85,24 @@
       ]
     },
     "7d": {
-      "from": "2026-12-01 09:18",
-      "to": "2026-12-08 09:18",
+      "from": "2026-12-02 09:09",
+      "to": "2026-12-09 09:09",
       "timezone": "Europe/Stockholm",
-      "cycles": 6,
+      "cycles": 7,
       "journal_days_present": [
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
       "journal_days_missing": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04"
       ],
       "discovered": {
-        "new_tokens": 14,
+        "new_tokens": 17,
         "eligible_appearances": null,
         "eligible_cycles_measured": 0,
         "sources": {
@@ -124,8 +124,38 @@
         "risk_other": 0,
         "skipped_unverified": 0
       },
-      "passed_to_buy": 14,
+      "passed_to_buy": 17,
       "tokens": [
+        {
+          "symbol": "SOL-20261208-026",
+          "mint_prefix": "seih88PkJUA1",
+          "kind": "bought",
+          "rules": [],
+          "color": "green",
+          "label": "köpt (paper)",
+          "cycle": null,
+          "time": "2026-12-08 22:26"
+        },
+        {
+          "symbol": "SOL-20261208-012",
+          "mint_prefix": "3fWp9A3QXU5k",
+          "kind": "bought",
+          "rules": [],
+          "color": "green",
+          "label": "köpt (paper)",
+          "cycle": null,
+          "time": "2026-12-08 18:49"
+        },
+        {
+          "symbol": "SOL-20261208-013",
+          "mint_prefix": "Ammyox1oLHUT",
+          "kind": "bought",
+          "rules": [],
+          "color": "green",
+          "label": "köpt (paper)",
+          "cycle": null,
+          "time": "2026-12-08 18:49"
+        },
         {
           "symbol": "SOL-20261208-001",
           "mint_prefix": "CnBnq2K5PYGo",
@@ -328,15 +358,15 @@
         }
       ],
       "unknowns": [
-        "Ingen journal för 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04 — 7-dagars-/dygnssiffror är bara från dagar som finns.",
+        "Ingen journal för 2026-12-02, 2026-12-03, 2026-12-04 — 7-dagars-/dygnssiffror är bara från dagar som finns.",
         "Uppdelning mellan DexScreener och GeckoTerminal går inte att läsa ut ur journalen."
       ]
     }
   },
   "equity": {
     "start_sol": 3.0,
-    "realised_pnl_sol": 0.046570802,
-    "equity_sol": 3.046570802,
+    "realised_pnl_sol": 0.02931912,
+    "equity_sol": 3.02931912,
     "series": [
       {
         "t": "2026-12-05 18:03",
@@ -357,13 +387,13 @@
   },
   "strategy": {
     "A": {
-      "equity": 3.046570802,
-      "pnl": 0.046570802,
-      "closed": 12,
-      "wins": 4,
-      "losses": 8,
-      "open": 2,
-      "win_rate_pct": 33.333333333333336,
+      "equity": 3.02931912,
+      "pnl": 0.02931912,
+      "closed": 17,
+      "wins": 6,
+      "losses": 11,
+      "open": 0,
+      "win_rate_pct": 35.294117647058826,
       "label": "A-3 (lös)",
       "epoch": "A-3",
       "epoch_started_utc": "2026-12-05T12:20:41Z",
@@ -452,24 +482,112 @@
       }
     },
     "Blixt": {
-      "equity": 2.94965982,
-      "pnl": -0.05034018,
-      "closed": 14,
-      "wins": 4,
-      "losses": 10,
+      "equity": 2.860317081,
+      "pnl": -0.139682919,
+      "closed": 22,
+      "wins": 7,
+      "losses": 15,
       "open": 0,
-      "win_rate_pct": 28.571428571428573,
+      "win_rate_pct": 31.818181818181817,
       "label": "PAPER – inte riktiga pengar",
       "counts_toward_live_goals": false,
       "equity_start_sol": 3.0,
-      "buys": 14,
-      "partial_exits": 5,
+      "buys": 22,
+      "partial_exits": 9,
       "size_sol": 0.05,
       "max_open": 20,
       "rules_version": "Blixt-2 extrem 2026-12-05 (m5 >= +15 %, vol5 >= 2x prior 30-min avg, liq >= 8k, buys5 >= 10 rising 1.2x; A-3 hard kills; 0.05 SOL, max 20 open, daily 10 %; SL -15 %, TP +30 % sells 50 %, trail 18 %, time 50 min)",
       "epoch_started_utc": "2026-12-05T12:35:35Z",
       "label_sv": "Blixt – jagar coins som plötsligt rusar (paper)",
       "recent": [
+        {
+          "ticket": "BX-20261208-008",
+          "symbol": "401K9",
+          "status": "CLOSED",
+          "entry_stockholm": "2026-12-08 22:27:11",
+          "multiple": 0.962,
+          "exit_reason": "TRAILING-STOP 18 % under peak (1.18x)",
+          "realised_pnl_sol": 0.000477901,
+          "realised_pnl_pct": 0.95,
+          "exit_stockholm": "2026-12-08 22:29:22"
+        },
+        {
+          "ticket": "BX-20261208-007",
+          "symbol": "MINAJ",
+          "status": "CLOSED",
+          "entry_stockholm": "2026-12-08 22:20:43",
+          "multiple": 0.7597,
+          "exit_reason": "STOP-LOSS -15 %",
+          "realised_pnl_sol": -0.016568603,
+          "realised_pnl_pct": -33.07,
+          "exit_stockholm": "2026-12-08 22:21:15"
+        },
+        {
+          "ticket": "BX-20261208-006",
+          "symbol": "ECCHI",
+          "status": "CLOSED",
+          "entry_stockholm": "2026-12-08 19:15:46",
+          "multiple": 0.3622,
+          "exit_reason": "STOP-LOSS -15 %",
+          "realised_pnl_sol": -0.031876182,
+          "realised_pnl_pct": -63.63,
+          "exit_stockholm": "2026-12-08 20:17:29"
+        },
+        {
+          "ticket": "BX-20261208-005",
+          "symbol": "Poppy",
+          "status": "CLOSED",
+          "entry_stockholm": "2026-12-08 19:14:08",
+          "multiple": 0.0283,
+          "exit_reason": "STOP-LOSS -15 %",
+          "realised_pnl_sol": -0.020123123,
+          "realised_pnl_pct": -40.17,
+          "exit_stockholm": "2026-12-08 20:17:28"
+        },
+        {
+          "ticket": "BX-20261208-004",
+          "symbol": "SHIPORDIE",
+          "status": "CLOSED",
+          "entry_stockholm": "2026-12-08 18:09:30",
+          "multiple": 0.6576,
+          "exit_reason": "STOP-LOSS -15 %",
+          "realised_pnl_sol": -0.015229347,
+          "realised_pnl_pct": -30.4,
+          "exit_stockholm": "2026-12-08 18:10:29"
+        },
+        {
+          "ticket": "BX-20261208-003",
+          "symbol": "POPDOG",
+          "status": "CLOSED",
+          "entry_stockholm": "2026-12-08 18:00:20",
+          "multiple": 1.2169,
+          "exit_reason": "TRAILING-STOP 18 % under peak (1.52x)",
+          "realised_pnl_sol": 0.006669536,
+          "realised_pnl_pct": 13.31,
+          "exit_stockholm": "2026-12-08 18:11:24"
+        },
+        {
+          "ticket": "BX-20261208-002",
+          "symbol": "SpaceX",
+          "status": "CLOSED",
+          "entry_stockholm": "2026-12-08 17:51:27",
+          "multiple": 0.0378,
+          "exit_reason": "STOP-LOSS -15 %",
+          "realised_pnl_sol": -0.018266758,
+          "realised_pnl_pct": -36.46,
+          "exit_stockholm": "2026-12-08 18:18:46"
+        },
+        {
+          "ticket": "BX-20261208-001",
+          "symbol": "FIREGOAT",
+          "status": "CLOSED",
+          "entry_stockholm": "2026-12-08 09:19:14",
+          "multiple": 1.0667,
+          "exit_reason": "TRAILING-STOP 18 % under peak (1.30x)",
+          "realised_pnl_sol": 0.005573837,
+          "realised_pnl_pct": 11.13,
+          "exit_stockholm": "2026-12-08 09:26:47"
+        },
         {
           "ticket": "BX-20261207-009",
           "symbol": "QUANTANA",
@@ -491,142 +609,56 @@
           "realised_pnl_sol": -0.013246588,
           "realised_pnl_pct": -26.44,
           "exit_stockholm": "2026-12-08 09:11:01"
-        },
-        {
-          "ticket": "BX-20261207-007",
-          "symbol": "CWB",
-          "status": "CLOSED",
-          "entry_stockholm": "2026-12-07 23:31:17",
-          "multiple": 0.8267,
-          "exit_reason": "STOP-LOSS -15 %",
-          "realised_pnl_sol": -0.011083072,
-          "realised_pnl_pct": -22.12,
-          "exit_stockholm": "2026-12-07 23:34:44"
-        },
-        {
-          "ticket": "BX-20261207-006",
-          "symbol": "GOV WASTE",
-          "status": "CLOSED",
-          "entry_stockholm": "2026-12-07 23:22:12",
-          "multiple": 0.0316,
-          "exit_reason": "STOP-LOSS -15 %",
-          "realised_pnl_sol": -0.017657044,
-          "realised_pnl_pct": -35.24,
-          "exit_stockholm": "2026-12-08 09:10:59"
-        },
-        {
-          "ticket": "BX-20261207-005",
-          "symbol": "ZAP",
-          "status": "CLOSED",
-          "entry_stockholm": "2026-12-07 23:03:16",
-          "multiple": 3.3176,
-          "exit_reason": "TRAILING-STOP 18 % under peak (4.05x)",
-          "realised_pnl_sol": 0.059134864,
-          "realised_pnl_pct": 118.03,
-          "exit_stockholm": "2026-12-07 23:09:13"
-        },
-        {
-          "ticket": "BX-20261207-004",
-          "symbol": "Zhdun",
-          "status": "CLOSED",
-          "entry_stockholm": "2026-12-07 23:02:52",
-          "multiple": 0.985,
-          "exit_reason": "TRAILING-STOP 18 % under peak (1.30x)",
-          "realised_pnl_sol": -0.00300357,
-          "realised_pnl_pct": -6.0,
-          "exit_stockholm": "2026-12-07 23:07:28"
-        },
-        {
-          "ticket": "BX-20261207-003",
-          "symbol": "Delmar",
-          "status": "CLOSED",
-          "entry_stockholm": "2026-12-07 22:38:19",
-          "multiple": 0.7004,
-          "exit_reason": "STOP-LOSS -15 %",
-          "realised_pnl_sol": -0.010546337,
-          "realised_pnl_pct": -21.05,
-          "exit_stockholm": "2026-12-07 22:38:34"
-        },
-        {
-          "ticket": "BX-20261207-002",
-          "symbol": "SHUTPOLL",
-          "status": "CLOSED",
-          "entry_stockholm": "2026-12-07 22:36:44",
-          "multiple": 0.0446,
-          "exit_reason": "STOP-LOSS -15 %",
-          "realised_pnl_sol": -0.018161583,
-          "realised_pnl_pct": -36.25,
-          "exit_stockholm": "2026-12-07 23:00:39"
-        },
-        {
-          "ticket": "BX-20261207-001",
-          "symbol": "GFT",
-          "status": "CLOSED",
-          "entry_stockholm": "2026-12-07 22:25:33",
-          "multiple": 0.8478,
-          "exit_reason": "STOP-LOSS -15 %",
-          "realised_pnl_sol": -0.009408586,
-          "realised_pnl_pct": -18.78,
-          "exit_stockholm": "2026-12-07 22:34:29"
-        },
-        {
-          "ticket": "BX-20261206-002",
-          "symbol": "QPANIC",
-          "status": "CLOSED",
-          "entry_stockholm": "2026-12-06 14:11:03",
-          "multiple": 0.6296,
-          "exit_reason": "STOP-LOSS -15 %",
-          "realised_pnl_sol": -0.020336058,
-          "realised_pnl_pct": -40.59,
-          "exit_stockholm": "2026-12-06 14:13:54"
         }
       ],
       "process": {
         "alive": true,
-        "heartbeat_stockholm": "2026-12-08 09:18:20",
-        "session_minutes": 560.2,
+        "heartbeat_stockholm": "2026-12-09 09:09:19",
+        "session_minutes": 616.6,
         "session": {
-          "watch_added": 416,
-          "pairs_refreshed": 6932,
-          "exits": 2,
-          "candidates": 18,
-          "gated": 18,
-          "near_miss": 384,
-          "kills": 15
+          "watch_added": 549,
+          "pairs_refreshed": 9814,
+          "near_miss": 305,
+          "candidates": 26,
+          "gated": 26,
+          "kills": 25
         },
         "per_minute": {
-          "watch_added": 0.74,
-          "pairs_refreshed": 12.37,
-          "exits": 0.0,
-          "candidates": 0.03,
-          "gated": 0.03,
-          "near_miss": 0.69,
-          "kills": 0.03
+          "watch_added": 0.89,
+          "pairs_refreshed": 15.92,
+          "near_miss": 0.49,
+          "candidates": 0.04,
+          "gated": 0.04,
+          "kills": 0.04
         },
         "lifetime": {
-          "watch_added": 13193,
-          "pairs_refreshed": 454285,
-          "near_miss": 15632,
-          "candidates": 524,
-          "gated": 507,
-          "kills": 465,
-          "kills_cached": 16,
-          "gate_pass": 20,
-          "buys": 14,
-          "partials": 5,
-          "exits": 14,
-          "skips": 9
+          "watch_added": 18630,
+          "pairs_refreshed": 649666,
+          "near_miss": 21895,
+          "candidates": 745,
+          "gated": 721,
+          "kills": 667,
+          "kills_cached": 23,
+          "gate_pass": 30,
+          "buys": 22,
+          "partials": 9,
+          "exits": 22,
+          "skips": 12
         },
         "kills_by_reason": {
-          "LP measurably removable/unlocked": 14,
-          "Rule #": 1,
-          "extreme launch bundle": 1,
-          "liquidity # USD < #": 1,
-          "top-# ex-pool # % > # %": 1
+          "extreme launch bundle": 5,
+          "LP measurably removable/unlocked": 18,
+          "launch factory": 2,
+          "deployer has # prior launches now dead": 2,
+          "Rule #": 5,
+          "top-# ex-pool # % > # %": 7,
+          "desk notes show hidden/pass-through/sybil/factory/honeypot e": 1,
+          "no sell route for the bought amount": 3,
+          "liquidity # USD < #": 2
         },
         "skips_by_reason": {},
         "source_active": null,
-        "watchlist": 340,
+        "watchlist": 400,
         "thresholds": {
           "price_up_5m_pct": 15.0,
           "vol5_vs_prior30_avg_x": 2.0,
@@ -644,30 +676,30 @@
           "daily_loss_pct": 10.0
         },
         "last_events": [
-          "2026-12-08 09:18:12 kandidat USFF 5m +434 %",
-          "2026-12-08 09:16:34 KILL QC LP measurably removable/unlocked (RugCheck lpLockedPct 6.988155315323621e-10; PumpSwap LP mint 2gXYLuAG.. supply 1445302",
-          "2026-12-08 09:16:13 kandidat QC 5m +17 %",
-          "2026-12-08 09:16:13 kandidat 平安幸福 5m +60 %",
-          "2026-12-08 09:16:13 kandidat FIREGOAT 5m +27 %",
-          "2026-12-08 09:15:37 KILL QRL LP measurably removable/unlocked (RugCheck lpLockedPct 7.141778489984105e-10; PumpSwap LP mint GzheW22d.. supply 1414213",
-          "2026-12-08 09:15:12 kandidat QRL 5m +15 %",
-          "2026-12-08 09:15:12 KILL KIMBELL LP measurably removable/unlocked (RugCheck lpLockedPct 1.7810941337402854e-06; PumpSwap LP mint GGjMoMmJ.. supply 793500"
+          "2026-12-09 09:09:11 kandidat ALM 5m +19 %",
+          "2026-12-09 09:08:19 KILL ASAMI launch factory (factory_check KILL): 8ZN71XTd.. KILL (3 mints, max 3/7d); FSiTUwry.. PASS (0 mints, max 0/7d); deployer ",
+          "2026-12-09 09:08:11 kandidat ASAMI 5m +33 %",
+          "2026-12-09 09:07:34 KILL Brentg LP measurably removable/unlocked (RugCheck lpLockedPct 2.812990976163935e-07; PumpSwap LP mint 3GyfEVe4.. supply 5620352",
+          "2026-12-09 09:07:11 kandidat Brentg 5m +112 %",
+          "2026-12-09 09:06:49 KILL ASAMI LP measurably removable/unlocked (RugCheck lpLockedPct 1.0955632587772948e-09; PumpSwap LP mint C3ZNVYxe.. supply 921900",
+          "2026-12-09 09:06:49 KILL miao Rule 2: creator co-signed a same-slot migration with coordinated buys (insider); extreme launch bundle: <= 10 wallets bo",
+          "2026-12-09 09:06:25 kandidat ASAMI 5m +154 %"
         ]
       }
     },
     "Sniper": {
-      "equity": 2.042786515,
-      "pnl": -0.957213485,
-      "closed": 169,
-      "wins": 11,
-      "losses": 158,
-      "open": 2,
-      "win_rate_pct": 6.508875739644971,
+      "equity": 1.790031133,
+      "pnl": -1.209968867,
+      "closed": 254,
+      "wins": 24,
+      "losses": 230,
+      "open": 4,
+      "win_rate_pct": 9.448818897637794,
       "label": "PAPER – inte riktiga pengar",
       "counts_toward_live_goals": false,
       "equity_start_sol": 3.0,
-      "buys": 171,
-      "partial_exits": 10,
+      "buys": 258,
+      "partial_exits": 21,
       "size_sol": 0.05,
       "max_open": 20,
       "rules_version": "Sniper-2 extrem 2026-12-05 (delay 3-10 s, pump.fun fee 1.25 %, slip 3 %, traction >= 0.1 SOL; 0.05 SOL, max 20 open, max 40 buys/h, daily 10 %; TP +50 % sells half, trail 20 %, SL -25 %, time 20 min)",
@@ -675,140 +707,140 @@
       "label_sv": "Sniper – köper nya pump.fun-coins inom sekunder (paper)",
       "recent": [
         {
-          "ticket": "SN-20261208-004",
-          "symbol": "chin",
+          "ticket": "SN-20261209-005",
+          "symbol": "MOATB",
           "status": "OPEN",
-          "entry_stockholm": "2026-12-08 09:17:09",
-          "multiple": 0.7831,
+          "entry_stockholm": "2026-12-09 09:03:56",
+          "multiple": 0.9107,
           "exit_reason": null,
           "realised_pnl_sol": null,
           "realised_pnl_pct": null,
           "exit_stockholm": null
         },
         {
-          "ticket": "SN-20261208-003",
-          "symbol": "TREE",
-          "status": "CLOSED",
-          "entry_stockholm": "2026-12-08 09:17:05",
-          "multiple": 0.7198,
-          "exit_reason": "STOP-LOSS -25 %",
-          "realised_pnl_sol": -0.016170675,
-          "realised_pnl_pct": -32.02,
-          "exit_stockholm": "2026-12-08 09:17:22"
-        },
-        {
-          "ticket": "SN-20261208-002",
-          "symbol": "whitepill",
-          "status": "CLOSED",
-          "entry_stockholm": "2026-12-08 09:14:38",
-          "multiple": 0.749,
-          "exit_reason": "STOP-LOSS -25 %",
-          "realised_pnl_sol": -0.014759161,
-          "realised_pnl_pct": -29.23,
-          "exit_stockholm": "2026-12-08 09:15:52"
-        },
-        {
-          "ticket": "SN-20261208-001",
-          "symbol": "Pois",
+          "ticket": "SN-20261209-004",
+          "symbol": "TEMPCAT",
           "status": "OPEN",
-          "entry_stockholm": "2026-12-08 09:14:07",
-          "multiple": 6.235,
+          "entry_stockholm": "2026-12-09 09:03:49",
+          "multiple": 0.9424,
           "exit_reason": null,
           "realised_pnl_sol": null,
           "realised_pnl_pct": null,
           "exit_stockholm": null
         },
         {
-          "ticket": "SN-20261207-110",
-          "symbol": "QSOL",
+          "ticket": "SN-20261209-003",
+          "symbol": "PUFFIN",
+          "status": "OPEN",
+          "entry_stockholm": "2026-12-09 08:53:34",
+          "multiple": 0.9342,
+          "exit_reason": null,
+          "realised_pnl_sol": null,
+          "realised_pnl_pct": null,
+          "exit_stockholm": null
+        },
+        {
+          "ticket": "SN-20261209-002",
+          "symbol": "KitKat",
+          "status": "OPEN",
+          "entry_stockholm": "2026-12-09 08:53:33",
+          "multiple": 0.8329,
+          "exit_reason": null,
+          "realised_pnl_sol": null,
+          "realised_pnl_pct": null,
+          "exit_stockholm": null
+        },
+        {
+          "ticket": "SN-20261209-001",
+          "symbol": "egg",
           "status": "CLOSED",
-          "entry_stockholm": "2026-12-07 23:26:43",
-          "multiple": 0.7792,
+          "entry_stockholm": "2026-12-09 08:51:51",
+          "multiple": 0.7174,
+          "exit_reason": "STOP-LOSS -25 %",
+          "realised_pnl_sol": 0.009761177,
+          "realised_pnl_pct": 19.33,
+          "exit_stockholm": "2026-12-09 09:03:49"
+        },
+        {
+          "ticket": "SN-20261208-086",
+          "symbol": "PQM",
+          "status": "CLOSED",
+          "entry_stockholm": "2026-12-08 20:38:54",
+          "multiple": 0.8023,
           "exit_reason": "TIME-STOP 20 min",
-          "realised_pnl_sol": -0.013295325,
-          "realised_pnl_pct": -26.33,
-          "exit_stockholm": "2026-12-07 23:46:45"
+          "realised_pnl_sol": -0.012177792,
+          "realised_pnl_pct": -24.11,
+          "exit_stockholm": "2026-12-08 22:20:00"
         },
         {
-          "ticket": "SN-20261207-109",
-          "symbol": "LAMP",
+          "ticket": "SN-20261208-085",
+          "symbol": "SATOSHI",
           "status": "CLOSED",
-          "entry_stockholm": "2026-12-07 23:26:41",
-          "multiple": 0.6513,
-          "exit_reason": "STOP-LOSS -25 %",
-          "realised_pnl_sol": -0.019483733,
-          "realised_pnl_pct": -38.58,
-          "exit_stockholm": "2026-12-07 23:26:45"
-        },
-        {
-          "ticket": "SN-20261207-108",
-          "symbol": "QLAT",
-          "status": "CLOSED",
-          "entry_stockholm": "2026-12-07 23:26:11",
-          "multiple": 0.5008,
-          "exit_reason": "STOP-LOSS -25 %",
-          "realised_pnl_sol": -0.02676618,
-          "realised_pnl_pct": -53.0,
-          "exit_stockholm": "2026-12-07 23:27:32"
-        },
-        {
-          "ticket": "SN-20261207-107",
-          "symbol": "Xmas",
-          "status": "CLOSED",
-          "entry_stockholm": "2026-12-07 23:26:07",
-          "multiple": 0.584,
-          "exit_reason": "STOP-LOSS -25 %",
-          "realised_pnl_sol": -0.022740272,
-          "realised_pnl_pct": -45.03,
-          "exit_stockholm": "2026-12-07 23:27:32"
-        },
-        {
-          "ticket": "SN-20261207-106",
-          "symbol": "Santa",
-          "status": "CLOSED",
-          "entry_stockholm": "2026-12-07 23:26:06",
-          "multiple": 0.7345,
-          "exit_reason": "STOP-LOSS -25 %",
-          "realised_pnl_sol": -0.015458543,
-          "realised_pnl_pct": -30.61,
-          "exit_stockholm": "2026-12-07 23:26:16"
-        },
-        {
-          "ticket": "SN-20261207-105",
-          "symbol": "Choice",
-          "status": "CLOSED",
-          "entry_stockholm": "2026-12-07 23:25:48",
-          "multiple": 0.8746,
+          "entry_stockholm": "2026-12-08 20:38:51",
+          "multiple": 0.9517,
           "exit_reason": "TIME-STOP 20 min",
-          "realised_pnl_sol": -0.008679758,
-          "realised_pnl_pct": -17.19,
-          "exit_stockholm": "2026-12-07 23:45:50"
+          "realised_pnl_sol": -0.004949916,
+          "realised_pnl_pct": -9.8,
+          "exit_stockholm": "2026-12-08 22:20:00"
+        },
+        {
+          "ticket": "SN-20261208-084",
+          "symbol": "SJONES",
+          "status": "CLOSED",
+          "entry_stockholm": "2026-12-08 20:38:26",
+          "multiple": 1.1644,
+          "exit_reason": "TRAILING-STOP 20 % under peak (1.52x)",
+          "realised_pnl_sol": 0.013430869,
+          "realised_pnl_pct": 26.6,
+          "exit_stockholm": "2026-12-08 20:40:42"
+        },
+        {
+          "ticket": "SN-20261208-083",
+          "symbol": "FIGHT",
+          "status": "CLOSED",
+          "entry_stockholm": "2026-12-08 20:38:24",
+          "multiple": 0.7366,
+          "exit_reason": "STOP-LOSS -25 %",
+          "realised_pnl_sol": -0.015359581,
+          "realised_pnl_pct": -30.42,
+          "exit_stockholm": "2026-12-08 22:20:00"
+        },
+        {
+          "ticket": "SN-20261208-082",
+          "symbol": "LASTSOL",
+          "status": "CLOSED",
+          "entry_stockholm": "2026-12-08 20:38:21",
+          "multiple": 1.7238,
+          "exit_reason": "TRAILING-STOP 20 % under peak (2.23x)",
+          "realised_pnl_sol": 0.028879844,
+          "realised_pnl_pct": 57.19,
+          "exit_stockholm": "2026-12-08 20:46:39"
         }
       ],
       "process": {
         "alive": true,
-        "heartbeat_stockholm": "2026-12-08 09:18:27",
-        "session_minutes": 2890.1,
+        "heartbeat_stockholm": "2026-12-09 09:09:20",
+        "session_minutes": 4321.0,
         "session": {
-          "events": 3343,
-          "events_pump": 3310,
-          "candidates": 1182,
-          "checked_full": 889,
-          "skips": 802,
-          "kills": 2375,
-          "non_pump_ignored": 21,
-          "buys": 133,
-          "exits": 131,
-          "duplicate_events": 12,
-          "partials": 10
+          "events": 6972,
+          "events_pump": 6902,
+          "candidates": 1988,
+          "checked_full": 1354,
+          "skips": 1348,
+          "kills": 5334,
+          "non_pump_ignored": 53,
+          "buys": 220,
+          "exits": 216,
+          "duplicate_events": 17,
+          "partials": 21
         },
         "per_minute": {
-          "events": 1.16,
-          "events_pump": 1.15,
-          "candidates": 0.41,
+          "events": 1.61,
+          "events_pump": 1.6,
+          "candidates": 0.46,
           "checked_full": 0.31,
-          "skips": 0.28,
-          "kills": 0.82,
+          "skips": 0.31,
+          "kills": 1.23,
           "non_pump_ignored": 0.01,
           "buys": 0.05,
           "exits": 0.05,
@@ -816,38 +848,39 @@
           "partials": 0.0
         },
         "lifetime": {
-          "events": 5192,
-          "events_pump": 5003,
-          "candidates": 1975,
-          "checked_full": 996,
-          "kills": 3310,
-          "skips": 1516,
-          "buys": 170,
-          "non_pump_ignored": 32,
-          "exits": 169,
-          "duplicate_events": 12,
-          "partials": 10
+          "events": 8821,
+          "events_pump": 8595,
+          "candidates": 2781,
+          "checked_full": 1461,
+          "kills": 6269,
+          "skips": 2062,
+          "buys": 257,
+          "non_pump_ignored": 64,
+          "exits": 254,
+          "duplicate_events": 17,
+          "partials": 21
         },
         "kills_by_reason": {
-          "launch factory (creator stream count)": 1494,
-          "dev buy share": 124,
-          "name/symbol blacklist": 42,
-          "extreme early bundle (top-10 ex-curve)": 243,
-          "launch factory (factory_check cache)": 36,
-          "metadata missing": 432,
+          "launch factory (creator stream count)": 2891,
+          "dev buy share": 241,
+          "name/symbol blacklist": 104,
+          "extreme early bundle (top-10 ex-curve)": 414,
+          "launch factory (factory_check cache)": 46,
+          "metadata missing": 1632,
           "dangerous Token-2022 extension": 1,
-          "first-block bundle": 1,
-          "mint authority active": 2
+          "first-block bundle": 2,
+          "mint authority active": 3
         },
         "skips_by_reason": {
-          "bundling not measurable": 30,
-          "mint read failed": 13,
+          "bundling not measurable": 38,
+          "mint read failed": 14,
           "curve read failed": 15,
-          "no traction after delay": 421,
-          "already pumped": 28,
+          "no traction after delay": 585,
+          "already pumped": 60,
           "curve already complete": 2,
-          "no slot: max 40 buys/hour": 152,
-          "no slot: daily loss limit": 141
+          "no slot: max 40 buys/hour": 203,
+          "no slot: daily loss limit": 426,
+          "no slot: max 20 open": 5
         },
         "source_active": "pumpportal",
         "watchlist": null,
@@ -872,32 +905,32 @@
           "traction_sol": 0.1
         },
         "last_events": [
-          "2026-12-08 09:17:22 PAPER EXIT SN-20261208-003 TREE STOP-LOSS -25 % 0.72x",
-          "2026-12-08 09:17:09 PAPER BUY SN-20261208-004 chin 0.05 SOL (delay 8.9s)",
-          "2026-12-08 09:17:05 PAPER BUY SN-20261208-003 TREE 0.05 SOL (delay 6.1s)",
-          "2026-12-08 09:15:52 PAPER EXIT SN-20261208-002 whitepill STOP-LOSS -25 % 0.75x",
-          "2026-12-08 09:15:48 PAPER PARTIAL SN-20261208-001 Pois TAKE-PROFIT +50 % (sells half) 6.16x",
-          "2026-12-08 09:14:38 PAPER BUY SN-20261208-002 whitepill 0.05 SOL (delay 4.6s)",
-          "2026-12-08 09:14:07 PAPER BUY SN-20261208-001 Pois 0.05 SOL (delay 9.8s)",
-          "2026-12-07 23:46:45 PAPER EXIT SN-20261207-110 QSOL TIME-STOP 20 min 0.78x"
+          "2026-12-09 09:03:56 PAPER BUY SN-20261209-005 MOATB 0.05 SOL (delay 8.6s)",
+          "2026-12-09 09:03:49 PAPER EXIT SN-20261209-001 egg STOP-LOSS -25 % 0.72x",
+          "2026-12-09 09:03:49 PAPER BUY SN-20261209-004 TEMPCAT 0.05 SOL (delay 8.6s)",
+          "2026-12-09 08:53:34 PAPER BUY SN-20261209-003 PUFFIN 0.05 SOL (delay 6.9s)",
+          "2026-12-09 08:53:33 PAPER BUY SN-20261209-002 KitKat 0.05 SOL (delay 9.5s)",
+          "2026-12-09 08:52:24 PAPER PARTIAL SN-20261209-001 egg TAKE-PROFIT +50 % (sells half) 1.81x",
+          "2026-12-09 08:51:51 PAPER BUY SN-20261209-001 egg 0.05 SOL (delay 7.7s)",
+          "2026-12-08 22:20:00 PAPER EXIT SN-20261208-086 PQM TIME-STOP 20 min 0.80x"
         ]
       }
     }
   },
   "goals": {
-    "closed": 12,
+    "closed": 17,
     "closed_target": 20,
-    "wins": 4,
-    "losses": 8,
-    "win_rate_pct": 33.333333333333336,
-    "goal_pnl_sol": 0.046570802,
+    "wins": 6,
+    "losses": 11,
+    "win_rate_pct": 35.294117647058826,
+    "goal_pnl_sol": 0.02931912,
     "worst_day_pct": -2.3615224333333336,
     "excluded": [],
-    "book_closed": 12,
-    "book_wins": 4,
-    "book_losses": 8,
-    "book_pnl_sol": 0.046570802,
-    "book_equity_sol": 3.046570802,
+    "book_closed": 17,
+    "book_wins": 6,
+    "book_losses": 11,
+    "book_pnl_sol": 0.02931912,
+    "book_equity_sol": 3.02931912,
     "equity_start_sol": 3.0
   },
   "screened_txt": {

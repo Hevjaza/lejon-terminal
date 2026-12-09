@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261208-023",
+ "strategy": "Sniper",
+ "mint": "BNTBsTHxszRcjFk3CpX9dvjwog5aRPAHjMbvAsCtpump",
+ "symbol": "OI",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-08T16:45:44Z",
+ "entry_stockholm": "2026-12-08 17:45:44",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1305228188292,
+ "tokens_left_raw": 0,
+ "entry_px": 3.8307477917274505e-05,
+ "peak_px": 3.8307477917274505e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.03697353,
+ "legs": [
+  {
+   "utc": "2026-12-08T17:05:46Z",
+   "stockholm": "2026-12-08 18:05:46",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1305228188292,
+   "proceeds_sol": 0.03697353,
+   "px": 2.966709220833477e-05,
+   "multiple_vs_entry_px": 0.7744
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-08T17:05:46Z",
+  "multiple": 0.7744,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "5YMDS7QX1L8pUoAZB5vq1S3JZpavXd7n7snLT1J7Tcq7",
+ "creator": "ATQpMDYVkjABUvtmw8aoAq6Q3EQyZoxsf512bkpZqT1r",
+ "name": "Olive Inu",
+ "source": "rpc_logs",
+ "why": "delay 4.0s, others 0.39 SOL, dev 12.5 %, top10ex 14.6 %, same-slot None",
+ "fill": {
+  "delay_s": 3.95,
+  "curve_px": 3.6641097218650506e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 937294898841593,
+   "vs": 34343513511,
+   "rs": 4343513511
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.6641097218650506e-05,
+ "exit": {
+  "utc": "2026-12-08T17:05:46Z",
+  "stockholm": "2026-12-08 18:05:46",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.01352647,
+  "realised_pnl_pct": -26.79
+ }
+}

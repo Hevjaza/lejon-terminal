@@ -1,7 +1,7 @@
 {
  "ticket": "SOL-20261207-005",
  "mint": "DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump",
- "status": "OPEN",
+ "status": "CLOSED",
  "label": "SIMULATED (Jupiter quote, desk-side)",
  "caveat": "optimistic: ignores bots/MEV, failed or delayed txs and quote drift; no real transaction",
  "approved_method": "desk-side simulated fill approved by Hevar t22u (2026-10-28); repo paper path unavailable, repo untouched",
@@ -13,8 +13,8 @@
  "size_sol": 0.05,
  "entry_fee_sol": 1e-05,
  "cost_sol": 0.05001,
- "tokens_raw": 10279759992,
- "tokens_ui": 10279.759992,
+ "tokens_raw": 0,
+ "tokens_ui": 0.0,
  "decimals": 6,
  "entry_price_sol_per_token": 9.729799147419422e-07,
  "stop_loss_frac": -0.3,
@@ -161,25 +161,59 @@
     "Pump.fun Amm"
    ],
    "context_slot": 478920903
+  },
+  {
+   "utc": "2026-12-09T07:50:44Z",
+   "exit_value_sol": 0.016160957,
+   "remaining_cost_basis_sol": 0.010002,
+   "unrealised_pnl_sol": 0.006158957,
+   "realised_partial_pnl_sol": 0.080252254,
+   "trade_total_pnl_sol": 0.086411211,
+   "pct": 61.577,
+   "multiple": 1.6158,
+   "tokens_held_frac": 0.2,
+   "price_sol_per_token": 1.572114233462349e-06,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 479318403
   }
  ],
  "last_mark": {
-  "utc": "2026-12-08T08:16:19Z",
-  "exit_value_sol": 0.030905243,
+  "utc": "2026-12-09T07:50:44Z",
+  "exit_value_sol": 0.016160957,
   "remaining_cost_basis_sol": 0.010002,
-  "unrealised_pnl_sol": 0.020903243,
+  "unrealised_pnl_sol": 0.006158957,
   "realised_partial_pnl_sol": 0.080252254,
-  "trade_total_pnl_sol": 0.101155497,
-  "pct": 208.991,
-  "multiple": 3.0899,
+  "trade_total_pnl_sol": 0.086411211,
+  "pct": 61.577,
+  "multiple": 1.6158,
   "tokens_held_frac": 0.2,
-  "price_sol_per_token": 3.006416786389112e-06,
+  "price_sol_per_token": 1.572114233462349e-06,
   "route": [
    "Pump.fun Amm"
   ],
-  "context_slot": 478920903
+  "context_slot": 479318403
  },
- "exit": null,
+ "exit": {
+  "utc": "2026-12-09T07:50:46Z",
+  "stockholm": "2026-12-09 08:50:46",
+  "reason": "TIME-STOP 24.0 h (after TP1; remainder closed at 1.6158x, A-3)",
+  "final_leg": "TIME",
+  "proceeds_sol": 0.136421211,
+  "final_leg_proceeds_sol": 0.016160957,
+  "exit_fee_sol": 3.0000000000000004e-05,
+  "legs": 3,
+  "realised_pnl_sol": 0.086411211,
+  "realised_pnl_pct": 172.788,
+  "multiple": 2.7279,
+  "route": [
+   "Pump.fun Amm"
+  ],
+  "context_slot": 479318415,
+  "label": "SIMULATED (Jupiter quote, desk-side)",
+  "max_loss_breached": false
+ },
  "notes": "a3_loop (script, A-3 extrem, Hevar t465u)",
  "rules_version": "A-3 (l\u00f6s) 2026-12-05 (TP0 +40 % sells 30 % then BE stop; TP1 +100 % sells 50 %; TP2 +1000 % sells rest; SL -30 %; time stop 6 h / 24 h after TP1)",
  "take_profit_plan": "A-3: TP0 +40 % sells 30 % then break-even stop; TP1 +100 % sells 50 % of the original; TP2 +1000 % sells the rest; time stop 6 h without TP1 (24 h after TP1)",
@@ -256,10 +290,30 @@
     "pct": 200.512,
     "utc": "2026-12-08T08:10:57Z"
    }
+  },
+  {
+   "leg": "TIME",
+   "utc": "2026-12-09T07:50:46Z",
+   "stockholm": "2026-12-09 08:50:46",
+   "reason": "TIME-STOP 24.0 h (after TP1; remainder closed at 1.6158x, A-3)",
+   "tokens_sold_raw": 10279759992,
+   "tokens_sold_ui": 10279.759992,
+   "frac_of_initial": 0.2,
+   "proceeds_sol": 0.016160957,
+   "exit_fee_sol": 1e-05,
+   "cost_basis_sol": 0.010002,
+   "realised_pnl_sol": 0.006158957,
+   "multiple": 1.6158,
+   "route": [
+    "Pump.fun Amm"
+   ],
+   "context_slot": 479318415,
+   "label": "SIMULATED (Jupiter quote, desk-side)",
+   "fill_source": "fresh token->SOL sell quote"
   }
  ],
- "realised_partial_pnl_sol": 0.080252254,
- "proceeds_so_far_sol": 0.120260254,
+ "realised_partial_pnl_sol": 0.086411211,
+ "proceeds_so_far_sol": 0.136421211,
  "stake_recovered_ratio": 1.5029,
  "risk_free_note": "stake recovered: TP1 proceeds >= full cost; remaining 50 % is house money"
 }
