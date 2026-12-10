@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261209-011",
+ "strategy": "Sniper",
+ "mint": "6XmPsTQFZJo35EVeZHvi6vJrLfYNWmsxqUKt1iWHpump",
+ "symbol": "updawg",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T08:19:35Z",
+ "entry_stockholm": "2026-12-09 09:19:35",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1582763758154,
+ "tokens_left_raw": 0,
+ "entry_px": 3.1590311404600085e-05,
+ "peak_px": 3.2746025328987945e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042262261,
+ "legs": [
+  {
+   "utc": "2026-12-09T09:00:16Z",
+   "stockholm": "2026-12-09 10:00:16",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1582763758154,
+   "proceeds_sol": 0.042262261,
+   "px": 2.791781240570111e-05,
+   "multiple_vs_entry_px": 0.8837
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T09:00:16Z",
+  "multiple": 0.8837,
+  "peak_multiple": 1.0366,
+  "migrated": false
+ },
+ "curve": "3kaUeHBKtiMvBLU4YTtBniDnLgqbbcxCSbsEaZkYnxLg",
+ "creator": "CiTfTJr6f4KjnYRiR7uAgCkJaFyuCHyvfaMS5fV1o3Hi",
+ "name": "updawg",
+ "source": "pumpportal",
+ "why": "delay 3.1s, others 0.20 SOL, dev 3.4 %, top10ex 4.1 %, same-slot 0",
+ "fill": {
+  "delay_s": 3.12,
+  "curve_px": 3.0211735783374216e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1032220902718257,
+   "vs": 31185185183,
+   "rs": 1185185183
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.0211735783374216e-05,
+ "exit": {
+  "utc": "2026-12-09T09:00:16Z",
+  "stockholm": "2026-12-09 10:00:16",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.008237739,
+  "realised_pnl_pct": -16.31
+ }
+}

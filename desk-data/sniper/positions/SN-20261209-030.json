@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261209-030",
+ "strategy": "Sniper",
+ "mint": "5Phovb5BEXoMtQZq57Be8iNcabwBAnmQoj2u5BZPpump",
+ "symbol": "PPV",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T12:41:27Z",
+ "entry_stockholm": "2026-12-09 13:41:27",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1600936831784,
+ "tokens_left_raw": 0,
+ "entry_px": 3.123171321149668e-05,
+ "peak_px": 3.123171321149668e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042752704,
+ "legs": [
+  {
+   "utc": "2026-12-09T13:03:57Z",
+   "stockholm": "2026-12-09 14:03:57",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1600936831784,
+   "proceeds_sol": 0.042752704,
+   "px": 2.791745891600371e-05,
+   "multiple_vs_entry_px": 0.8939
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T13:03:57Z",
+  "multiple": 0.8939,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "GPRefQu9Q6j8ttTxckTgWyuf6icAwhD6dj3ZQTcS2DJc",
+ "creator": "26fbrwfDAxePeJH2QWFA3XvzoMgUkwNjCrpGksCZhDd2",
+ "name": "PayPerView",
+ "source": "rpc_logs",
+ "why": "delay 4.2s, others 0.41 SOL, dev 2.1 %, top10ex 3.5 %, same-slot None",
+ "fill": {
+  "delay_s": 4.22,
+  "curve_px": 2.9868516022421166e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1038134599212221,
+   "vs": 31007539910,
+   "rs": 1007539910
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.9868516022421166e-05,
+ "exit": {
+  "utc": "2026-12-09T13:03:57Z",
+  "stockholm": "2026-12-09 14:03:57",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.007747296,
+  "realised_pnl_pct": -15.34
+ }
+}

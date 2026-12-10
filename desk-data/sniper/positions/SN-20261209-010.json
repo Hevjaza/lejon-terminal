@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261209-010",
+ "strategy": "Sniper",
+ "mint": "A3zH3KE58ijgJnxBSdqAmz5DoDNyQpiufbQTtqtdpump",
+ "symbol": "KULTS",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T08:19:07Z",
+ "entry_stockholm": "2026-12-09 09:19:07",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1122131947908,
+ "tokens_left_raw": 0,
+ "entry_px": 4.455803980379974e-05,
+ "peak_px": 4.455803980379974e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.033060969,
+ "legs": [
+  {
+   "utc": "2026-12-09T08:20:05Z",
+   "stockholm": "2026-12-09 09:20:05",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 1122131947908,
+   "proceeds_sol": 0.033060969,
+   "px": 3.0904903021371025e-05,
+   "multiple_vs_entry_px": 0.6936
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T08:20:05Z",
+  "multiple": 0.6936,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "APoivddSPbx119yRYBehQkDsnw7dNvb5BZVRm3jouv3Y",
+ "creator": "BpXAnQK8WzpfhkWZ5Pic4GYmDs67MQSziTB18DBWZp4e",
+ "name": "Kults",
+ "source": "pumpportal",
+ "why": "delay 8.9s, others 5.58 SOL, dev 5.0 %, top10ex 15.3 %, same-slot None",
+ "fill": {
+  "delay_s": 8.88,
+  "curve_px": 4.262421583200859e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 869025034243181,
+   "vs": 37041510623,
+   "rs": 7041510623
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.262421583200859e-05,
+ "exit": {
+  "utc": "2026-12-09T08:20:05Z",
+  "stockholm": "2026-12-09 09:20:05",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.017439031,
+  "realised_pnl_pct": -34.53
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261209-006",
+ "strategy": "Sniper",
+ "mint": "67ztg45EDn8iNnTTATufnvUrHu53jyaVuc3WEqWLpump",
+ "symbol": "VEVOA",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T08:12:10Z",
+ "entry_stockholm": "2026-12-09 09:12:10",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1575454888382,
+ "tokens_left_raw": 0,
+ "entry_px": 3.17368655673475e-05,
+ "peak_px": 3.6875712513663896e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.055722425,
+ "legs": [
+  {
+   "utc": "2026-12-09T09:00:16Z",
+   "stockholm": "2026-12-09 10:00:16",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1575454888382,
+   "proceeds_sol": 0.055722425,
+   "px": 3.6875712513663896e-05,
+   "multiple_vs_entry_px": 1.1619
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T09:00:16Z",
+  "multiple": 1.1619,
+  "peak_multiple": 1.1619,
+  "migrated": false
+ },
+ "curve": "GwmKzJYXPYNQT5cdoXVo8VPsTF6RpJ64C3i9xJQWc45B",
+ "creator": "8ZDUkcNheA4fUzUzFD5KbnwDrpTabpEjinYHx51oh21y",
+ "name": "Vevo Sign-Off",
+ "source": "pumpportal",
+ "why": "delay 7.2s, others 0.27 SOL, dev 3.4 %, top10ex 4.3 %, same-slot 1",
+ "fill": {
+  "delay_s": 7.19,
+  "curve_px": 3.0352005437266028e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1029832972572620,
+   "vs": 31257495983,
+   "rs": 1257495983
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.0352005437266028e-05,
+ "exit": {
+  "utc": "2026-12-09T09:00:16Z",
+  "stockholm": "2026-12-09 10:00:16",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": 0.005222425,
+  "realised_pnl_pct": 10.34
+ }
+}

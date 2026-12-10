@@ -1,56 +1,50 @@
 {
  "label": "PAPER ledger - SIMULATED (Jupiter quote, desk-side)",
- "epoch": "A-3",
- "strategy_label": "A-3 (l\u00f6s)",
- "rules_version": "A-3 (l\u00f6s) 2026-12-05 (TP0 +40 % sells 30 % then BE stop; TP1 +100 % sells 50 %; TP2 +1000 % sells rest; SL -30 %; time stop 6 h / 24 h after TP1)",
+ "epoch": "A-3 v2",
+ "strategy_label": "A-3 v2 (\u00e4rlig modell)",
+ "cost_model": {
+  "extra_slip_per_side": 0.02,
+  "fee_sol_per_tx": 0.001,
+  "pump_curve_fee_per_side": 0.0125,
+  "gap_sec": 120,
+  "unsellable_min": 30
+ },
+ "gap_trades": 1,
+ "unsellable_trades": 0,
+ "rules_version": "A-3 v2 2026-12-09 (A-3 exits: TP0 +40 % sells 30 % then BE stop; TP1 +100 % sells 50 %; TP2 +1000 % sells rest; SL -30 %; time stop 6 h / 24 h after TP1; costs 2 %/side + 0.001 SOL/tx + pump.fun 1.25 % on curve; gap-capped fills; unsellable 30 min = total loss)",
  "size_sol": 0.05,
  "max_open": 20,
  "daily_loss_frac": 0.05,
  "equity_start_sol": 3.0,
- "realised_pnl_sol": 0.02931912,
+ "realised_pnl_sol": -0.013362051,
  "daily": {
-  "2026-12-05": {
-   "realised_pnl_sol": -0.070845673,
-   "trades_closed": 3
-  },
-  "2026-12-06": {
-   "realised_pnl_sol": 0.067142551,
-   "trades_closed": 3
-  },
-  "2026-12-07": {
-   "realised_pnl_sol": -0.02997833,
-   "trades_closed": 6
-  },
-  "2026-12-08": {
-   "realised_pnl_sol": 0.057458094,
-   "trades_closed": 3
-  },
   "2026-12-09": {
-   "realised_pnl_sol": 0.005542478,
+   "realised_pnl_sol": -0.013362051,
    "trades_closed": 2
   }
  },
- "loss_streak": 1,
- "pause_until_utc": "2026-12-08T20:17:27Z",
+ "loss_streak": 2,
+ "pause_until_utc": null,
  "halted_dates": [],
- "trades_closed": 17,
- "wins": 6,
- "losses": 11,
- "created_utc": "2026-12-05T12:20:41Z",
- "updated_utc": "2026-12-09T08:04:10Z",
- "note": "A-3 (l\u00f6s) epoch started 2026-12-05 (Hevar t445s1894; sizing for a later 2-3 SOL live budget, live sizing decided later). PAPER only. Old A epoch: positions/archive-A1-20261205/.",
- "limit_changes": [
+ "trades_closed": 2,
+ "wins": 0,
+ "losses": 2,
+ "created_utc": "2026-12-09T14:25:48Z",
+ "updated_utc": "2026-12-10T08:08:45Z",
+ "note": "A-3 v2 epoch started 2026-12-09 (Hevar 'K\u00f6r p\u00e5' t662u after robusthetstest-2026-12-09). PAPER only. Same gate and exit levels as A-3; honest costs (2 %/side slippage, 0.001 SOL/tx, pump.fun 1.25 % on curve), gap rule (>120 s without price = 'gap', 1-min replay, level-capped fills), unsellable 30 min = total loss. Old A-3 history (18 trades, realised +0.013882595 SOL): positions/archive-A3-20261209/. Older A-1: positions/archive-A1-20261205/.",
+ "previous_epochs": [
   {
-   "utc": "2026-12-05T13:15:00Z",
-   "by": "Hevar t465u 'g\u00f6r botten vara extrem aktiv' (PAPER)",
-   "from": {
-    "size_sol": 0.1,
-    "max_open": 10
-   },
-   "to": {
-    "size_sol": 0.05,
-    "max_open": 20
-   }
+   "epoch": "A-3",
+   "archive": "positions/archive-A3-20261209/",
+   "trades_closed": 18,
+   "wins": 6,
+   "losses": 12,
+   "realised_pnl_sol": 0.013882595
+  },
+  {
+   "epoch": "A-1",
+   "archive": "positions/archive-A1-20261205/"
   }
- ]
+ ],
+ "limit_changes": []
 }

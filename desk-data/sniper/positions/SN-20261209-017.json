@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261209-017",
+ "strategy": "Sniper",
+ "mint": "GAsmbzrzjdinQx3FoPp6QWP8xNs33dTwHRV9ubRRPkMb",
+ "symbol": "CLOWN",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T12:25:33Z",
+ "entry_stockholm": "2026-12-09 13:25:33",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1667383976959,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9987093969315184e-05,
+ "peak_px": 2.9987093969315184e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044632918,
+ "legs": [
+  {
+   "utc": "2026-12-09T13:03:57Z",
+   "stockholm": "2026-12-09 14:03:57",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1667383976959,
+   "proceeds_sol": 0.044632918,
+   "px": 2.7970138206877432e-05,
+   "multiple_vs_entry_px": 0.9327
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T13:03:57Z",
+  "multiple": 0.9327,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "5YotQpCamPVBm7dPBCKVCpS925x2ebsfxP9rwV22FrEt",
+ "creator": "EoHijNjS9FKAiRjfCsvbjS1nbCgU58ZG6Kg7igdLQE72",
+ "name": "CLOWNFLARE",
+ "source": "pumpportal",
+ "why": "delay 9.6s, others 0.28 SOL, dev 0.4 %, top10ex 1.4 %, same-slot 0",
+ "fill": {
+  "delay_s": 9.6,
+  "curve_px": 2.867728444724094e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1059476861412628,
+   "vs": 30382919320,
+   "rs": 382919320
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.867728444724094e-05,
+ "exit": {
+  "utc": "2026-12-09T13:03:57Z",
+  "stockholm": "2026-12-09 14:03:57",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005867082,
+  "realised_pnl_pct": -11.62
+ }
+}

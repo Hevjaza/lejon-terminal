@@ -10,21 +10,22 @@
  "size_sol": 0.05,
  "max_open": 20,
  "daily_loss_frac": 0.1,
- "realised_pnl_sol": -1.209968867,
- "trades_closed": 254,
- "wins": 24,
- "losses": 230,
- "buys": 258,
- "partial_exits": 21,
- "fees_sol": 0.2665,
+ "realised_pnl_sol": -1.447517838,
+ "trades_closed": 283,
+ "wins": 28,
+ "losses": 255,
+ "buys": 283,
+ "partial_exits": 24,
+ "fees_sol": 0.295,
  "day": {
   "date": "2026-12-09",
   "start_equity_sol": 1.780269956,
-  "realised_sol": 0.009761177,
-  "halted": false
+  "realised_sol": -0.227787794,
+  "halted": true,
+  "halted_utc": "2026-12-09T13:04:34Z"
  },
  "note": "SIMULATED / PAPER only. No wallet, no keys, no real money. Not counted toward go-live.",
- "updated_utc": "2026-12-09T08:03:56Z",
+ "updated_utc": "2026-12-09T13:04:34Z",
  "limit_changes": [
   {
    "utc": "2026-12-05T13:11:21Z",

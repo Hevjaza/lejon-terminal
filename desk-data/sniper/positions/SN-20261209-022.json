@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261209-022",
+ "strategy": "Sniper",
+ "mint": "Akf5k31StuwW3mfRf7kBrNKD7acQfUCQSvjSZoCHpump",
+ "symbol": "Rockstar",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T12:32:38Z",
+ "entry_stockholm": "2026-12-09 13:32:38",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 958750114404,
+ "tokens_left_raw": 0,
+ "entry_px": 5.2151232368907864e-05,
+ "peak_px": 5.2151232368907864e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.026049988,
+ "legs": [
+  {
+   "utc": "2026-12-09T12:33:21Z",
+   "stockholm": "2026-12-09 13:33:21",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 958750114404,
+   "proceeds_sol": 0.026049988,
+   "px": 2.861512992843781e-05,
+   "multiple_vs_entry_px": 0.5487
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T12:33:21Z",
+  "multiple": 0.5487,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "4RKhiX8yc9jopLCLTBMLKA9tzihZM8KoMfWbXcUu54Fn",
+ "creator": "BgBizHaXUrbhcECHXEREcfXqVFGegpisHHt9x6L3yRoU",
+ "name": "Rockstar Games",
+ "source": "rpc_logs",
+ "why": "delay 6.6s, others 10.08 SOL, dev 0.0 %, top10ex 27.0 %, same-slot 3",
+ "fill": {
+  "delay_s": 6.56,
+  "curve_px": 4.989289131703751e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 803232277847865,
+   "vs": 40075580741,
+   "rs": 10075580741
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.989289131703751e-05,
+ "exit": {
+  "utc": "2026-12-09T12:33:21Z",
+  "stockholm": "2026-12-09 13:33:21",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.024450012,
+  "realised_pnl_pct": -48.42
+ }
+}

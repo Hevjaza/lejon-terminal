@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261209-023",
+ "strategy": "Sniper",
+ "mint": "22QjAvGRPCDp49xEoTd26FVnqV86wwEJtAmjLR9pygrA",
+ "symbol": "AHE",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T12:32:59Z",
+ "entry_stockholm": "2026-12-09 13:32:59",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1670491943970,
+ "tokens_left_raw": 0,
+ "entry_px": 2.9931302680318667e-05,
+ "peak_px": 2.9931302680318667e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.044839241,
+ "legs": [
+  {
+   "utc": "2026-12-09T13:03:57Z",
+   "stockholm": "2026-12-09 14:03:57",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1670491943970,
+   "proceeds_sol": 0.044839241,
+   "px": 2.804572579986098e-05,
+   "multiple_vs_entry_px": 0.937
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T13:03:57Z",
+  "multiple": 0.937,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "BG7CJxEx5M6jpFS3rKBtLDwgRpqgqHmzdaPx8zBZ9LQp",
+ "creator": "8ZC954dzpUBcbnpuP6hnxQwqk2tSTQvhP1eypN9zwe8L",
+ "name": "Arpit Head Ecosystem",
+ "source": "rpc_logs",
+ "why": "delay 3.7s, others 0.25 SOL, dev 0.4 %, top10ex 1.3 %, same-slot 0",
+ "fill": {
+  "delay_s": 3.73,
+  "curve_px": 2.862388677452538e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1060464624497290,
+   "vs": 30354619340,
+   "rs": 354619340
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.862388677452538e-05,
+ "exit": {
+  "utc": "2026-12-09T13:03:57Z",
+  "stockholm": "2026-12-09 14:03:57",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.005660759,
+  "realised_pnl_pct": -11.21
+ }
+}

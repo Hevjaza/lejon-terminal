@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261209-015",
+ "strategy": "Sniper",
+ "mint": "4GcaViYdRuHd465JSUtbtzGomfUrcFS7vspLSXw1pump",
+ "symbol": "Kumar",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T12:24:18Z",
+ "entry_stockholm": "2026-12-09 13:24:18",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1609236961989,
+ "tokens_left_raw": 0,
+ "entry_px": 3.107062612966615e-05,
+ "peak_px": 3.107062612966615e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042976429,
+ "legs": [
+  {
+   "utc": "2026-12-09T13:03:57Z",
+   "stockholm": "2026-12-09 14:03:57",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1609236961989,
+   "proceeds_sol": 0.042976429,
+   "px": 2.791712463389222e-05,
+   "multiple_vs_entry_px": 0.8985
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T13:03:57Z",
+  "multiple": 0.8985,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "4aq9YZof25t77x2RP63p47ju44mDfJ2maYYp1huC5kXw",
+ "creator": "8KdDPVitoxLLmdhYx6kKXMQMHKtzJcKzRqr3ojvFcsdL",
+ "name": "Tiger Kumar",
+ "source": "pumpportal",
+ "why": "delay 7.4s, others 0.93 SOL, dev 0.0 %, top10ex 3.2 %, same-slot 1",
+ "fill": {
+  "delay_s": 7.38,
+  "curve_px": 2.971433764603218e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1040824391726928,
+   "vs": 30927407406,
+   "rs": 927407406
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 2.971433764603218e-05,
+ "exit": {
+  "utc": "2026-12-09T13:03:57Z",
+  "stockholm": "2026-12-09 14:03:57",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.007523571,
+  "realised_pnl_pct": -14.9
+ }
+}

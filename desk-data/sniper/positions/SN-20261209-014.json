@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261209-014",
+ "strategy": "Sniper",
+ "mint": "4jARxQ5J3TmKmmyAePqdBndFDZzfhE15KKoRWDD4pump",
+ "symbol": "ratoshi",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T12:24:12Z",
+ "entry_stockholm": "2026-12-09 13:24:12",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1008845483625,
+ "tokens_left_raw": 0,
+ "entry_px": 4.9561603646516e-05,
+ "peak_px": 9.628373435648464e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.065119459,
+ "legs": [
+  {
+   "utc": "2026-12-09T12:24:29Z",
+   "stockholm": "2026-12-09 13:24:29",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 504422741812,
+   "proceeds_sol": 0.03825529,
+   "px": 7.932852743489967e-05,
+   "multiple_vs_entry_px": 1.6006
+  },
+  {
+   "utc": "2026-12-09T12:25:35Z",
+   "stockholm": "2026-12-09 13:25:35",
+   "reason": "TRAILING-STOP 20 % under peak (1.94x)",
+   "tokens_sold_raw": 504422741813,
+   "proceeds_sol": 0.026864169,
+   "px": 5.6056298682251254e-05,
+   "multiple_vs_entry_px": 1.131
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T12:25:35Z",
+  "multiple": 1.131,
+  "peak_multiple": 1.9427,
+  "migrated": false
+ },
+ "curve": "8GpSEAMcYFsg19VRNFfEegJU119VpcSp2mEZDiY9iZuH",
+ "creator": "4fvrZrpw2shiuPMDbsNtGV4n3sfCggwLEuqWsGyAKsVN",
+ "name": "ratoshi",
+ "source": "pumpportal",
+ "why": "delay 7.6s, others 5.12 SOL, dev 12.5 %, top10ex 22.1 %, same-slot None",
+ "fill": {
+  "delay_s": 7.65,
+  "curve_px": 4.74138972788401e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 823962907209380,
+   "vs": 39067292644,
+   "rs": 9067292644
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 4.74138972788401e-05,
+ "exit": {
+  "utc": "2026-12-09T12:25:35Z",
+  "stockholm": "2026-12-09 13:25:35",
+  "reason": "TRAILING-STOP 20 % under peak (1.94x)",
+  "realised_pnl_sol": 0.014619459,
+  "realised_pnl_pct": 28.95
+ }
+}

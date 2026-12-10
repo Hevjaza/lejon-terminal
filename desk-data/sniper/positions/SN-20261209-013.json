@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261209-013",
+ "strategy": "Sniper",
+ "mint": "9Ajx4mYR4zDJATw9m13mVnPUFxWg3DCndudSQD3xpump",
+ "symbol": "fomo",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T12:21:44Z",
+ "entry_stockholm": "2026-12-09 13:21:44",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 955030850629,
+ "tokens_left_raw": 0,
+ "entry_px": 5.23543296712029e-05,
+ "peak_px": 5.23543296712029e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.025985655,
+ "legs": [
+  {
+   "utc": "2026-12-09T12:22:22Z",
+   "stockholm": "2026-12-09 13:22:22",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 955030850629,
+   "proceeds_sol": 0.025985655,
+   "px": 2.8656961598843054e-05,
+   "multiple_vs_entry_px": 0.5474
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T12:22:22Z",
+  "multiple": 0.5474,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "Gj7xUDi23BqduJxLhmM7sgsyWzLApHDa7KRChrB8gK1f",
+ "creator": "HQUxTW4CSep1uiwtVj9GeY9GCD8QBmz1vQwVXYnRue5E",
+ "name": "fomo",
+ "source": "pumpportal",
+ "why": "delay 8.7s, others 10.15 SOL, dev 0.0 %, top10ex 27.1 %, same-slot None",
+ "fill": {
+  "delay_s": 8.75,
+  "curve_px": 5.008731349326297e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 801671822754097,
+   "vs": 40153587905,
+   "rs": 10153587905
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.008731349326297e-05,
+ "exit": {
+  "utc": "2026-12-09T12:22:22Z",
+  "stockholm": "2026-12-09 13:22:22",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.024514345,
+  "realised_pnl_pct": -48.54
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "ticket": "BX-20261209-003",
+ "strategy": "Blixt",
+ "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+ "symbol": "TWO",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Blixt SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T12:21:18Z",
+ "entry_stockholm": "2026-12-09 13:21:18",
+ "size_sol": 0.05,
+ "cost_sol": 0.0501,
+ "tokens_raw": 44485365699,
+ "tokens_left_raw": 0,
+ "entry_px": 6.995282037372828e-05,
+ "peak_px": 7.047560444896761e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.042651484,
+ "legs": [
+  {
+   "utc": "2026-12-09T12:23:18Z",
+   "stockholm": "2026-12-09 13:23:18",
+   "reason": "STOP-LOSS -15 %",
+   "tokens_sold_raw": 44485365699,
+   "proceeds_sol": 0.042651484,
+   "px": 5.9163490600814364e-05,
+   "multiple_vs_entry_px": 0.8458
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T12:23:17Z",
+  "multiple": 0.8458,
+  "peak_multiple": 1.0075
+ },
+ "why": "TWO 5m +29 % (DS/GT +29, own None), vol5 55,774 vs prior avg 11,371 (GT m30), liq 16,740, buys5 903/714 sells (prior avg 78), buyers5 380, dex pumpswap",
+ "trigger": {
+  "m5": 29.41,
+  "v5": 55774.37,
+  "prior_vol": 11370.77892616068,
+  "liq": 16740.38,
+  "b5": 903,
+  "s5": 714,
+  "px": 6.993e-05
+ },
+ "gate": {
+  "verdict": "PASS",
+  "tags": [
+   "vol1h 112692.21 buys/sells1h 1756/1418 (informational)",
+   "Rule 12: no socials on DexScreener (informational)"
+  ],
+  "sec": 46.8
+ },
+ "fill": {
+  "jup_out_raw": "45162807817",
+  "extra_slippage": 0.015,
+  "price_impact_pct": "0.0215672328680385519862662093",
+  "route": [
+   "Pump.fun Amm"
+  ]
+ },
+ "fees_sol": 0.0001,
+ "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+ "dex": "pumpswap",
+ "exit": {
+  "utc": "2026-12-09T12:23:18Z",
+  "stockholm": "2026-12-09 13:23:18",
+  "reason": "STOP-LOSS -15 %",
+  "realised_pnl_sol": -0.007448516,
+  "realised_pnl_pct": -14.87
+ }
+}

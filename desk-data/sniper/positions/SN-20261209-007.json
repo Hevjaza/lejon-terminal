@@ -1,0 +1,70 @@
+{
+ "ticket": "SN-20261209-007",
+ "strategy": "Sniper",
+ "mint": "9uMX5dJVuNTcz5HqCGhngqNXHLEbSizRf8JKBNvrpump",
+ "symbol": "GENEVAC",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T08:14:08Z",
+ "entry_stockholm": "2026-12-09 09:14:08",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1526223623531,
+ "tokens_left_raw": 0,
+ "entry_px": 3.276059892476459e-05,
+ "peak_px": 5.6661583997392944e-05,
+ "tp_done": true,
+ "proceeds_sol": 0.082689324,
+ "legs": [
+  {
+   "utc": "2026-12-09T09:00:16Z",
+   "stockholm": "2026-12-09 10:00:16",
+   "reason": "TAKE-PROFIT +50 % (sells half)",
+   "tokens_sold_raw": 763111811765,
+   "proceeds_sol": 0.041344662,
+   "px": 5.660430417679873e-05,
+   "multiple_vs_entry_px": 1.7278
+  },
+  {
+   "utc": "2026-12-09T09:00:20Z",
+   "stockholm": "2026-12-09 10:00:20",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 763111811766,
+   "proceeds_sol": 0.041344662,
+   "px": 5.6661583997392944e-05,
+   "multiple_vs_entry_px": 1.7296
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T09:00:20Z",
+  "multiple": 1.7296,
+  "peak_multiple": 1.7296,
+  "migrated": false
+ },
+ "curve": "M3Rw78aBE13E5jKVMX3VNUQLSprocvZ6wrh8daKBzBe",
+ "creator": "8yjFbMBsLgC5Aa45fYnbKACyYeJeAimCZLNqjEuAGdXo",
+ "name": "Geneva Gambit",
+ "source": "pumpportal",
+ "why": "delay 9.4s, others 0.77 SOL, dev 3.4 %, top10ex 6.8 %, same-slot 0",
+ "fill": {
+  "delay_s": 9.37,
+  "curve_px": 3.133184628532544e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 1013602083892329,
+   "vs": 31758024687,
+   "rs": 1758024687
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.133184628532544e-05,
+ "exit": {
+  "utc": "2026-12-09T09:00:20Z",
+  "stockholm": "2026-12-09 10:00:20",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": 0.032189324,
+  "realised_pnl_pct": 63.74
+ }
+}

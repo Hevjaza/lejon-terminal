@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261209-024",
+ "strategy": "Sniper",
+ "mint": "D5N5GwHHL1CHG6654SNRRsRvQKxDyCsFLE3RExddiJJB",
+ "symbol": "杏香",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T12:33:10Z",
+ "entry_stockholm": "2026-12-09 13:33:10",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 884536167642,
+ "tokens_left_raw": 0,
+ "entry_px": 5.652680108410965e-05,
+ "peak_px": 6.948044212849269e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.03526944,
+ "legs": [
+  {
+   "utc": "2026-12-09T12:33:59Z",
+   "stockholm": "2026-12-09 13:33:59",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 884536167642,
+   "proceeds_sol": 0.03526944,
+   "px": 4.178624718551605e-05,
+   "multiple_vs_entry_px": 0.7392
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T12:33:59Z",
+  "multiple": 0.7392,
+  "peak_multiple": 1.2292,
+  "migrated": false
+ },
+ "curve": "51fNqyoy96i1vbz5aSB3opUYAqnCvKbqgtgbaSJRx1Kn",
+ "creator": "9rDMVCH7mQ9N2PkyHw8KT8wraMhF8tyMz9R631yyL1df",
+ "name": "Kyoka the Red Panda",
+ "source": "rpc_logs",
+ "why": "delay 6.4s, others 7.72 SOL, dev 12.6 %, top10ex 29.1 %, same-slot None",
+ "fill": {
+  "delay_s": 6.42,
+  "curve_px": 5.4081610847558116e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 771499553454664,
+   "vs": 41723938619,
+   "rs": 11723938619
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.4081610847558116e-05,
+ "exit": {
+  "utc": "2026-12-09T12:33:59Z",
+  "stockholm": "2026-12-09 13:33:59",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.01523056,
+  "realised_pnl_pct": -30.16
+ }
+}

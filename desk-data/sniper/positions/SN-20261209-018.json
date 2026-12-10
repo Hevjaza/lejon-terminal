@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261209-018",
+ "strategy": "Sniper",
+ "mint": "fRAmjXmhFV432Jf6h4BNiMZASSbAVkWAvrJMQLFpump",
+ "symbol": "BDS",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T12:26:15Z",
+ "entry_stockholm": "2026-12-09 13:26:15",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1328178325653,
+ "tokens_left_raw": 0,
+ "entry_px": 3.76455473141511e-05,
+ "peak_px": 3.76455473141511e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.037263129,
+ "legs": [
+  {
+   "utc": "2026-12-09T13:03:57Z",
+   "stockholm": "2026-12-09 14:03:57",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1328178325653,
+   "proceeds_sol": 0.037263129,
+   "px": 2.9379771110538925e-05,
+   "multiple_vs_entry_px": 0.7804
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T13:03:57Z",
+  "multiple": 0.7804,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "6T3YKe4DXe4qubUT17qYXsCHWnSuFmrcjSfYhtWwCPge",
+ "creator": "C3TDVHCK9pEVkEdhE9XpwD1nbPcvS5WzqkLGqs6iuTA3",
+ "name": "Baby Doge Support ",
+ "source": "pumpportal",
+ "why": "delay 5.9s, others 3.95 SOL, dev 0.4 %, top10ex 12.6 %, same-slot None",
+ "fill": {
+  "delay_s": 5.91,
+  "curve_px": 3.600750787781587e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 945505275303299,
+   "vs": 34045288649,
+   "rs": 4045288649
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.600750787781587e-05,
+ "exit": {
+  "utc": "2026-12-09T13:03:57Z",
+  "stockholm": "2026-12-09 14:03:57",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.013236871,
+  "realised_pnl_pct": -26.21
+ }
+}

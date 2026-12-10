@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261209-027",
+ "strategy": "Sniper",
+ "mint": "5M7TEayWBymrg7UyDnrumjDtJK5RKqUcSbELSt1tr6w9",
+ "symbol": "SANTAHAT",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T12:37:58Z",
+ "entry_stockholm": "2026-12-09 13:37:58",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 1449711884104,
+ "tokens_left_raw": 0,
+ "entry_px": 3.448961172785218e-05,
+ "peak_px": 3.448961172785218e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.039486684,
+ "legs": [
+  {
+   "utc": "2026-12-09T13:03:57Z",
+   "stockholm": "2026-12-09 14:03:57",
+   "reason": "TIME-STOP 20 min",
+   "tokens_sold_raw": 1449711884104,
+   "proceeds_sol": 0.039486684,
+   "px": 2.850168363110539e-05,
+   "multiple_vs_entry_px": 0.8264
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T13:03:57Z",
+  "multiple": 0.8264,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "HFT3A9dEYZBr3VD61MAW5tct7NZSvVKJnaY3nd26a3TJ",
+ "creator": "GYqquu829MpASfCgWQtYLo4GLoQHgT7Lr7dYuvVY9eJX",
+ "name": "Santa Hat",
+ "source": "rpc_logs",
+ "why": "delay 8.1s, others 0.32 SOL, dev 7.5 %, top10ex 8.6 %, same-slot 3",
+ "fill": {
+  "delay_s": 8.07,
+  "curve_px": 3.2986754513351414e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 987849294807430,
+   "vs": 32585942184,
+   "rs": 2585942184
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 3.2986754513351414e-05,
+ "exit": {
+  "utc": "2026-12-09T13:03:57Z",
+  "stockholm": "2026-12-09 14:03:57",
+  "reason": "TIME-STOP 20 min",
+  "realised_pnl_sol": -0.011013316,
+  "realised_pnl_pct": -21.81
+ }
+}

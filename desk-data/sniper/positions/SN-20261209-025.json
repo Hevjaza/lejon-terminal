@@ -1,0 +1,61 @@
+{
+ "ticket": "SN-20261209-025",
+ "strategy": "Sniper",
+ "mint": "7aWa3iDmUxXwE2KArdNP4nepa2oNQjmJ1MxL2yNjpump",
+ "symbol": "20",
+ "status": "CLOSED",
+ "paper": true,
+ "label": "Sniper SIMULATED - PAPER, inte riktiga pengar",
+ "entry_utc": "2026-12-09T12:34:07Z",
+ "entry_stockholm": "2026-12-09 13:34:07",
+ "size_sol": 0.05,
+ "cost_sol": 0.0505,
+ "tokens_raw": 837525367096,
+ "tokens_left_raw": 0,
+ "entry_px": 5.9699684289405927e-05,
+ "peak_px": 5.9699684289405927e-05,
+ "tp_done": false,
+ "proceeds_sol": 0.033895379,
+ "legs": [
+  {
+   "utc": "2026-12-09T12:34:10Z",
+   "stockholm": "2026-12-09 13:34:10",
+   "reason": "STOP-LOSS -25 %",
+   "tokens_sold_raw": 837525367096,
+   "proceeds_sol": 0.033895379,
+   "px": 4.243644043379531e-05,
+   "multiple_vs_entry_px": 0.7108
+  }
+ ],
+ "last_mark": {
+  "utc": "2026-12-09T12:34:10Z",
+  "multiple": 0.7108,
+  "peak_multiple": 1.0,
+  "migrated": false
+ },
+ "curve": "9hSB4ULpWEN9gLJr4vqZwbcx81bpLqV9chRhwLwbUULm",
+ "creator": "BhJNVYWEgvVoxtcKP7dpmGu3UMR5rKhioi1aUBgR94Bq",
+ "name": "Justice for the 20",
+ "source": "rpc_logs",
+ "why": "delay 8.1s, others 8.93 SOL, dev 12.5 %, top10ex 27.3 %, same-slot None",
+ "fill": {
+  "delay_s": 8.14,
+  "curve_px": 5.711906367745783e-05,
+  "fee": 0.0125,
+  "slippage": 0.03,
+  "curve": {
+   "vt": 750706106776091,
+   "vs": 42879629916,
+   "rs": 12879629916
+  }
+ },
+ "fees_sol": 0.0005,
+ "mark_px_ref": 5.711906367745783e-05,
+ "exit": {
+  "utc": "2026-12-09T12:34:10Z",
+  "stockholm": "2026-12-09 13:34:10",
+  "reason": "STOP-LOSS -25 %",
+  "realised_pnl_sol": -0.016604621,
+  "realised_pnl_pct": -32.88
+ }
+}

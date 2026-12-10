@@ -1,5 +1,14 @@
 # PumpGrok Desk Record
 
+## AMENDMENT 2026-12-09 A-3 v2 + Blixt/Sniper PAUSED (Hevar "Kör på" t662u, after robusthetstest-2026-12-09) - PAPER ONLY, supersedes the A-3 sections below where they differ
+- Robustness test (/workspace/PumpGrok/results/robusthetstest-2026-12-09/README.md): no strategy showed an edge. Blixt and Sniper rejected; A-3's +0.0139 SOL came from two trades booked late during monitoring gaps.
+- **Blixt and Sniper are PAUSED** since 2026-12-09 15:17 Stockholm (both flat, no open paper positions). Pause files var/bs/PAUSED-blixt and var/bs/PAUSED-sniper make start_bs.sh / bs_watchdog.sh / any routine never start them. Final ledgers kept: Blixt 26 closed, -0.210334441 SOL; Sniper 283 closed, -1.447517838 SOL. Restart only on Hevar's request: runbook-blixt-sniper.md "Pause / restart".
+- **A-3 v2** (paperfill.py RULES_VERSION "A-3 v2 2026-12-09"): same gate (a3_gate.py) and exit levels (SL -30 %, TP0 +40 %/30 % then BE stop, TP1 +100 %/50 %, TP2 +1000 %, time stop 6 h / 24 h after TP1), 0.05 SOL, max 20 open, daily halt 5 %. New honest fills: Jupiter quote minus 2 % slippage per side, 0.001 SOL per transaction, plus pump.fun 1.25 % per side when routed via the bonding curve; > 120 s without a price observation = "gap" (flagged on the position and counted in ledger gap_trades); the 1-min GeckoTerminal closes inside a gap are replayed and a stop/TP crossed in the gap is booked at the level (stop: min(level, first close after crossing)); TP fills in a gap mark are capped at the level; no sell route for 30 min = total loss (ledger unsellable_trades).
+- **Fresh ledger**: positions/ledger.json = epoch "A-3 v2", 3 SOL, counted from zero (go-live counting restarts on A-3 v2 trades). Old A-3 (18 closed, 6 W / 12 L, +0.013882595 SOL) archived in positions/archive-A3-20261209/; A-1 in positions/archive-A1-20261205/.
+- fastwatch.py: polls every open position every ~3 s (interval capped at 30 s), writes var/fastwatch/obs.json, forces a GAP mark after > 120 s without observation, errors handled per position, "no route" forces a mark (unsellable timer). bs_watchdog.sh (via start_bs.sh --procs-only) now restarts fastwatch if it dies or its heartbeat is > 180 s old.
+- baseline_collect.py (started by the watchdog every 30 min) saves 1-min price history (var/baseline/ohlcv/) for scanner candidates and gate verdicts logged by a3_loop.py (var/baseline/candidates.jsonl) and for A-3 v2 positions; baseline_weekly.py runs every Sunday from 08:00 (research/BASELINE-<date>.md): A-3 v2 vs random tokens from the same scanner.
+- Tests: tests-a3v2/test_a3v2.py and tests-a3v2/test_fastwatch_v2.py (temp desk, fake quotes; refused on the real desk). Backups *.bak-20261209-v2.
+
 ## AMENDMENT 2026-12-05 A-3 (lös) - SUPERSEDES older A thresholds in this file (Hevar t445s1894; sizing per Hevar 2026-12-05)
 - Main paper strategy is now **A-3 (lös)**, effective 2026-12-05 13:20 Stockholm (CET), PAPER ONLY. Full cycle text: runbook-hourly-cycle.md "AMENDMENT 2026-12-05 A-3 (lös)" (top of file). Tools: `disc.py --profile a3`, `a3_gate.py`, `paperfill.py` (rules_version "A-3 (lös) 2026-12-05 ...").
 - New clean ledger epoch: positions/ledger.json = epoch A-3, **equity start 3 SOL**, **0.1 SOL per buy**, **max 10 open**, **daily loss limit 5 %** (0.15 SOL) on paper. Sized for Hevar's planned later live budget of 2-3 SOL; **live sizing is decided later**. **All limits must be tightened again before any live mode.**
@@ -105,3 +114,9 @@ Paper only: still no live mode, no wallet, no keys, no real money. Phase 2 Ancho
 - Unresolved funding of the deployer/create-signer remains AVOID (already in the check 8 funding clause; BRAVO c667, ANT c692, Calypso c695). Hidden / pass-through / sybil / identical-amount funding remains a hard KILL (t39u). All other A rules and hard kills stay as they are.
 - Shadow D: untraced/unverified top-10 funding is not D's soft reason (b). Reason (b) is only a funding chain that was traced and ends at a large hub (≥ 1,000 txs) with no pass-through and no sybil/identical amounts. Shadows B and C follow A's verdicts as before.
 - paperfill.py refuses to simulate a buy when the RISK file notes untraced/unverified top-10 holder funding, even if the heading says CLEAR.
+
+## 2026-12-09 KOL Watch shadow bot (PAPER ONLY, Hevar t676u/t677u)
+Paper copy of the ch3nweiii "KOL Watch" X post, next to A-3 v2, own ledger `positions/kol_ledger.json` (3.0 SOL), own
+watchdog. Signal = PROXY (DexScreener boost/profile/CTO + 7x volume), NOT real KOL tweets. 0.1 SOL fixed (post: ~55 %).
+SL 0.70x, TP 2.0x, sell into next spike, max hold 4 h, A-3 v2 costs. See runbook-kol-watch.md. Start/status/stop:
+`./start_kol.sh [status|stop]`, pause `var/kol/PAUSED-kol`.

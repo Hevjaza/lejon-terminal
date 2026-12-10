@@ -1,5 +1,5 @@
-Ögonblicksbild Europe/Stockholm 2026-12-09 09:09
-KILLED-noter i denna snapshot: 80 (av 908 på desken).
+Ögonblicksbild Europe/Stockholm 2026-12-10 09:17
+KILLED-noter i denna snapshot: 80 (av 940 på desken).
 Shadow-B, Shadow-C och Shadow-D ledger ingår om present (paper only).
 Blixt och Sniper (paper, ej mål för live) ingår: ledger, stats, positioner.
 pipeline_stats.json = 24h/7d-pipeline (inga nycklar).
